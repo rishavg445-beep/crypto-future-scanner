@@ -1,14 +1,3 @@
-2026-11-23 02:31:03 instruments: 505, sample ['B-LIT_USDT', 'B-ESP_USDT', 'B-MANTRA_USDT']
-2026-11-23 02:31:03 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.801, 'l': 3.726, 'v': 9654547.6757, 'ls': 3.742, 'pc': -1.526, 'mkt': 'NATGASUSDT', 'btST': 1795381223485, 'ctRT': 1795381224496, 'skw': -4, 'mp': 3.742, 'efr': 0, 'bmST': 1795381262686, 'cmRT': 1795381262790}
-2026-11-23 02:35:07 coins with usable candles: 505 of 505
-2026-11-23 02:35:07 REAL PUMP BULLA +76% (picked first: None)
-2026-11-23 07:31:57 instruments: 505, sample ['B-NEIRO_USDT', 'B-BR_USDT', 'B-MANTRA_USDT']
-2026-11-23 07:31:57 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.796, 'l': 3.621, 'v': 20848299.5928, 'ls': 3.624, 'pc': -4.481, 'mkt': 'NATGASUSDT', 'btST': 1795399314247, 'ctRT': 1795399315491, 'skw': 13, 'mp': 3.624, 'efr': 0, 'bmST': 1795399316685, 'cmRT': 1795399316791}
-2026-11-23 07:36:39 coins with usable candles: 505 of 505
-2026-11-23 07:36:39 REAL PUMP ACE +175% (picked first: False)
-2026-11-23 07:36:39 graded CLO: MISS peak 2.8% dip -4.9% plan OPEN
-2026-11-23 07:36:39 graded TOWNS: MISS peak 0.3% dip -0.7% plan OPEN
-2026-11-23 07:36:39 graded CYBER: MISS peak 4.2% dip -1.0% plan OPEN
 2026-11-23 07:36:39 graded ORCA: MISS peak 7.0% dip 0.2% plan OPEN
 2026-11-23 07:36:39 graded CAP: MISS peak 6.6% dip -0.1% plan OPEN
 2026-11-23 07:36:39 graded BULLA: HIT peak 53.9% dip -12.6% plan STOP
@@ -259,3 +248,18 @@
 2026-11-29 16:22:54 graded XPIN: MISS peak 8.4% dip -4.2% plan OPEN
 2026-11-29 16:22:54 graded HAEDAL: MISS peak 0.5% dip -12.3% plan OPEN
 2026-11-29 16:22:54 graded AKE: PARTIAL peak 17.2% dip -18.5% plan OPEN
+2026-11-30 00:57:35 instruments: 505, sample ['B-OPG_USDT', 'B-O_USDT', 'B-MANA_USDT']
+2026-11-30 00:57:35 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.511, 'l': 3.462, 'v': 3423873.8742, 'ls': 3.491, 'pc': -0.456, 'mkt': 'NATGASUSDT', 'btST': 1795980370801, 'ctRT': 1795980371489, 'skw': 39, 'mp': 3.49062127, 'efr': 0, 'bmST': 1795980454361, 'cmRT': 1795980454579}
+2026-11-30 01:02:10 coins with usable candles: 505 of 505
+2026-11-30 01:02:10 REAL PUMP EVAA +366% (picked first: True)
+2026-11-30 01:02:10 REAL PUMP ROBO +71% (picked first: True)
+2026-11-30 01:02:10 REAL PUMP TAG +53% (picked first: True)
+2026-11-30 01:02:10 REAL PUMP BULLA +53% (picked first: False)
+2026-11-30 01:02:10 REAL PUMP FIGHT +306% (picked first: False)
+2026-11-30 01:02:10 graded TAG: PARTIAL peak 37.9% dip -7.2% plan OPEN
+2026-11-30 01:02:10 graded LAB: PARTIAL peak 23.7% dip 2.2% plan OPEN
+2026-11-30 01:02:10 graded TLM: MISS peak 1.8% dip -3.6% plan OPEN
+2026-11-30 01:02:10 graded CVC: PARTIAL peak 16.3% dip -7.8% plan OPEN
+2026-11-30 01:02:10 graded ROBO: PARTIAL peak 16.4% dip 0.8% plan OPEN
+2026-11-30 01:02:10 graded EVAA: HIT peak 82.3% dip -33.8% plan OPEN
+2026-11-30 01:02:10 graded TRUMP: MISS peak 2.6% dip -4.1% plan OPEN
