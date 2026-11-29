@@ -1,15 +1,3 @@
-2026-11-22 20:34:27 REAL PUMP IDOL +52% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP AKE +107% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP EVAA +52% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP YB +52% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP PIEVERSE +74% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP PIEVERSE +79% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP MMT +103% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP MMT +65% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP BTW +57% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP BLESS +60% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP BLESS +89% (picked first: None)
-2026-11-22 20:34:27 REAL PUMP IRYS +76% (picked first: None)
 2026-11-22 20:34:27 backfill done: 17 pumps found in the last ~7 days, 1500 quiet samples
 2026-11-22 20:34:27 graded SKYAI: PARTIAL peak 27.2% dip -2.2% plan OPEN
 2026-11-22 20:34:27 graded SAPIEN: MISS peak -3.0% dip -6.2% plan OPEN
@@ -260,3 +248,14 @@
 2026-11-29 02:43:55 graded KAVA: PARTIAL peak 16.7% dip -4.2% plan OPEN
 2026-11-29 02:43:55 graded BSB: MISS peak 3.0% dip -4.3% plan OPEN
 2026-11-29 02:43:55 graded BLUR: MISS peak 4.7% dip -8.9% plan OPEN
+2026-11-29 07:51:39 instruments: 505, sample ['B-CGPT_USDT', 'B-HIVE_USDT', 'B-GRIFFAIN_USDT']
+2026-11-29 07:51:39 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.511, 'l': 3.489, 'v': 2456748.8975, 'ls': 3.505, 'pc': 0.114, 'mkt': 'NATGASUSDT', 'btST': 1795918897369, 'ctRT': 1795918898483, 'skw': -3, 'mp': 3.50450012, 'efr': 0, 'bmST': 1795918898361, 'cmRT': 1795918898570}
+2026-11-29 07:56:14 coins with usable candles: 505 of 505
+2026-11-29 07:56:14 graded HEI: MISS peak 3.1% dip -7.3% plan OPEN
+2026-11-29 07:56:14 graded TA: MISS peak 5.2% dip 0.6% plan OPEN
+2026-11-29 07:56:14 graded WLFI: MISS peak 0.5% dip -2.9% plan STOP
+2026-11-29 07:56:14 graded BANK: MISS peak 1.1% dip -2.4% plan STOP
+2026-11-29 07:56:14 graded ACT: MISS peak 4.8% dip 1.3% plan OPEN
+2026-11-29 07:56:14 graded GUN: MISS peak 4.9% dip -4.0% plan OPEN
+2026-11-29 07:56:14 graded AVA: MISS peak 4.0% dip 0.5% plan OPEN
+2026-11-29 07:56:14 graded SCR: MISS peak 0.3% dip -1.5% plan OPEN
