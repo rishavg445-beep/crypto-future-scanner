@@ -1,18 +1,3 @@
-2026-11-23 07:36:39 graded ORCA: MISS peak 7.0% dip 0.2% plan OPEN
-2026-11-23 07:36:39 graded CAP: MISS peak 6.6% dip -0.1% plan OPEN
-2026-11-23 07:36:39 graded BULLA: HIT peak 53.9% dip -12.6% plan STOP
-2026-11-23 07:36:39 graded MAGMA: MISS peak 9.9% dip -3.8% plan OPEN
-2026-11-23 07:36:39 graded KAVA: MISS peak 3.1% dip -5.6% plan STOP
-2026-11-23 07:36:39 graded BARD: MISS peak 2.8% dip 0.2% plan OPEN
-2026-11-23 07:36:39 graded PIEVERSE: HIT peak 57.4% dip -3.1% plan T1
-2026-11-23 07:36:39 graded COOKIE: MISS peak 5.6% dip -5.0% plan OPEN
-2026-11-23 07:36:39 graded ENSO: MISS peak 5.8% dip -2.4% plan OPEN
-2026-11-23 07:36:39 graded ESPORTS: PARTIAL peak 17.2% dip 1.0% plan OPEN
-2026-11-23 07:36:39 graded OG: MISS peak 1.2% dip -2.1% plan OPEN
-2026-11-23 07:36:39 graded INIT: MISS peak 3.6% dip -2.4% plan OPEN
-2026-11-23 07:36:39 graded RARE: MISS peak 8.3% dip -5.0% plan OPEN
-2026-11-23 12:52:01 instruments: 505, sample ['B-YGG_USDT', 'B-DODOX_USDT', 'B-SEI_USDT']
-2026-11-23 12:52:01 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.784, 'l': 3.567, 'v': 25752508.6293, 'ls': 3.57, 'pc': -5.053, 'mkt': 'NATGASUSDT', 'btST': 1795418515757, 'ctRT': 1795418516495, 'skw': 53, 'mp': 3.57034625, 'efr': 0, 'bmST': 1795418520685, 'cmRT': 1795418520796}
 2026-11-23 12:56:56 coins with usable candles: 505 of 505
 2026-11-23 18:09:15 instruments: 505, sample ['B-XVS_USDT', 'B-BLUR_USDT', 'B-SUI_USDT']
 2026-11-23 18:09:15 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.772, 'l': 3.476, 'v': 39248235.6773, 'ls': 3.515, 'pc': -6.714, 'mkt': 'NATGASUSDT', 'btST': 1795437554907, 'ctRT': 1795437555507, 'skw': 27, 'mp': 3.5141042, 'efr': 0, 'bmST': 1795437554685, 'cmRT': 1795437554792}
@@ -263,3 +248,13 @@
 2026-11-30 01:02:10 graded ROBO: PARTIAL peak 16.4% dip 0.8% plan OPEN
 2026-11-30 01:02:10 graded EVAA: HIT peak 82.3% dip -33.8% plan OPEN
 2026-11-30 01:02:10 graded TRUMP: MISS peak 2.6% dip -4.1% plan OPEN
+2026-11-30 07:33:40 instruments: 505, sample ['B-SKR_USDT', 'B-AZTEC_USDT', 'B-CFG_USDT']
+2026-11-30 07:33:40 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.508, 'l': 3.411, 'v': 15306174.1494, 'ls': 3.434, 'pc': -1.998, 'mkt': 'NATGASUSDT', 'btST': 1796004203730, 'ctRT': 1796004204490, 'skw': 35, 'mp': 3.43311171, 'efr': 0, 'bmST': 1796004219362, 'cmRT': 1796004219581}
+2026-11-30 07:37:49 coins with usable candles: 505 of 505
+2026-11-30 07:37:49 graded GRVT: MISS peak 1.5% dip -7.4% plan STOP
+2026-11-30 07:37:49 graded WCT: MISS peak 1.0% dip -5.7% plan STOP
+2026-11-30 07:37:49 graded XNY: MISS peak 9.0% dip -3.8% plan OPEN
+2026-11-30 07:37:49 graded FLUX: MISS peak 2.0% dip -4.1% plan OPEN
+2026-11-30 07:37:49 graded BB: MISS peak 0.3% dip -4.2% plan STOP
+2026-11-30 07:37:49 graded M: MISS peak 9.7% dip -1.4% plan OPEN
+2026-11-30 07:37:49 graded BTR: MISS peak 6.6% dip -0.8% plan OPEN
