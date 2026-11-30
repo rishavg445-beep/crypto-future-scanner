@@ -1,13 +1,3 @@
-2026-11-23 12:56:56 coins with usable candles: 505 of 505
-2026-11-23 18:09:15 instruments: 505, sample ['B-XVS_USDT', 'B-BLUR_USDT', 'B-SUI_USDT']
-2026-11-23 18:09:15 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.772, 'l': 3.476, 'v': 39248235.6773, 'ls': 3.515, 'pc': -6.714, 'mkt': 'NATGASUSDT', 'btST': 1795437554907, 'ctRT': 1795437555507, 'skw': 27, 'mp': 3.5141042, 'efr': 0, 'bmST': 1795437554685, 'cmRT': 1795437554792}
-2026-11-23 18:13:29 coins with usable candles: 505 of 505
-2026-11-23 18:13:29 REAL PUMP PROM +69% (picked first: True)
-2026-11-23 18:13:29 REAL PUMP ARIA +55% (picked first: None)
-2026-11-23 18:13:29 REAL PUMP BLESS +56% (picked first: None)
-2026-11-23 18:13:29 graded O: MISS peak 4.6% dip -2.5% plan OPEN
-2026-11-23 18:13:29 graded ELSA: PARTIAL peak 43.3% dip -1.7% plan T1
-2026-11-23 18:13:29 graded BMT: MISS peak 6.4% dip -4.1% plan OPEN
 2026-11-23 18:13:29 graded BSB: MISS peak 4.1% dip -0.2% plan OPEN
 2026-11-23 18:13:29 graded 1000000MOG: MISS peak 3.0% dip -1.0% plan OPEN
 2026-11-23 18:13:29 graded DOS: MISS peak 6.0% dip -0.9% plan OPEN
@@ -258,3 +248,23 @@
 2026-11-30 07:37:49 graded BB: MISS peak 0.3% dip -4.2% plan STOP
 2026-11-30 07:37:49 graded M: MISS peak 9.7% dip -1.4% plan OPEN
 2026-11-30 07:37:49 graded BTR: MISS peak 6.6% dip -0.8% plan OPEN
+2026-11-30 17:25:45 instruments: 505, sample ['B-MOVE_USDT', 'B-FOGO_USDT', 'B-TRX_USDT']
+2026-11-30 17:25:45 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.499, 'l': 3.411, 'v': 22898896.9786, 'ls': 3.452, 'pc': -1.315, 'mkt': 'NATGASUSDT', 'btST': 1796039728801, 'ctRT': 1796039729484, 'skw': -3, 'mp': 3.45198893, 'efr': 0, 'bmST': 1796039745362, 'cmRT': 1796039745599}
+2026-11-30 17:30:30 coins with usable candles: 505 of 505
+2026-11-30 17:30:30 REAL PUMP EUL +128% (picked first: False)
+2026-11-30 17:30:30 REAL PUMP SWARMS +70% (picked first: False)
+2026-11-30 17:30:30 graded ESP: MISS peak 5.0% dip -6.4% plan OPEN
+2026-11-30 17:30:30 graded OP: MISS peak 10.3% dip 0.0% plan OPEN
+2026-11-30 17:30:30 graded XAI: PARTIAL peak 18.5% dip -2.9% plan OPEN
+2026-11-30 17:30:30 graded BANANA: MISS peak 1.4% dip -4.3% plan OPEN
+2026-11-30 17:30:30 graded ONDO: MISS peak 1.3% dip -2.0% plan STOP
+2026-11-30 17:30:30 graded PEOPLE: MISS peak 12.5% dip 2.5% plan OPEN
+2026-11-30 17:30:30 graded PNUT: MISS peak 3.6% dip 0.8% plan OPEN
+2026-11-30 17:30:30 graded T: MISS peak 1.2% dip -3.4% plan OPEN
+2026-11-30 17:30:30 graded CFG: MISS peak 3.3% dip -4.0% plan OPEN
+2026-11-30 17:30:30 graded THE: MISS peak 7.0% dip -2.3% plan OPEN
+2026-11-30 17:30:30 graded FIGHT: HIT peak 405.3% dip -0.4% plan T1
+2026-11-30 17:30:30 graded O: MISS peak 2.4% dip -2.3% plan OPEN
+2026-11-30 17:30:30 graded ARX: MISS peak 10.1% dip -1.5% plan OPEN
+2026-11-30 17:30:30 graded LDO: MISS peak 5.9% dip -0.1% plan OPEN
+2026-11-30 17:30:30 graded RAVE: MISS peak 2.3% dip -0.5% plan OPEN
