@@ -1,26 +1,3 @@
-2026-11-24 12:01:55 graded BZ: MISS peak 0.8% dip -0.4% plan STOP
-2026-11-24 12:01:55 graded STEEM: MISS peak 5.4% dip -0.2% plan OPEN
-2026-11-24 12:01:55 graded XPL: MISS peak 10.3% dip -0.2% plan OPEN
-2026-11-24 12:01:55 graded CL: MISS peak 0.9% dip -0.3% plan STOP
-2026-11-24 16:29:06 instruments: 505, sample ['B-GRAM_USDT', 'B-MYX_USDT', 'B-MERL_USDT']
-2026-11-24 16:29:06 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.621, 'l': 3.446, 'v': 48400186.984, 'ls': 3.586, 'pc': 2.574, 'mkt': 'NATGASUSDT', 'btST': 1795517942535, 'ctRT': 1795517943491, 'skw': 23, 'mp': 3.58614694, 'efr': 0, 'bmST': 1795517945361, 'cmRT': 1795517945532}
-2026-11-24 16:33:30 coins with usable candles: 505 of 505
-2026-11-24 16:33:30 REAL PUMP AIOT +51% (picked first: False)
-2026-11-24 16:33:30 graded HMSTR: MISS peak 2.1% dip -1.3% plan OPEN
-2026-11-24 16:33:30 graded LQTY: MISS peak 3.0% dip -2.9% plan OPEN
-2026-11-24 16:33:30 graded GRIFFAIN: MISS peak 3.3% dip -2.0% plan OPEN
-2026-11-24 16:33:30 graded H: MISS peak 8.8% dip -0.8% plan OPEN
-2026-11-24 16:33:30 graded Q: MISS peak 5.5% dip -1.8% plan OPEN
-2026-11-24 16:33:30 graded SWARMS: MISS peak 5.4% dip -1.8% plan OPEN
-2026-11-24 16:39:05 instruments: 505, sample ['B-BANANAS31_USDT', 'B-BR_USDT', 'B-TRUTH_USDT']
-2026-11-24 16:39:05 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.621, 'l': 3.446, 'v': 48346445.4417, 'ls': 3.582, 'pc': 2.314, 'mkt': 'NATGASUSDT', 'btST': 1795518517720, 'ctRT': 1795518518495, 'skw': 48, 'mp': 3.5825366, 'efr': 0, 'bmST': 1795518543362, 'cmRT': 1795518543632}
-2026-11-24 16:43:07 coins with usable candles: 505 of 505
-2026-11-24 16:43:07 REAL PUMP BLESS +59% (picked first: False)
-2026-11-25 02:53:45 instruments: 505, sample ['B-LA_USDT', 'B-ESPORTS_USDT', 'B-BTC_USDT']
-2026-11-25 02:53:45 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.753, 'l': 3.527, 'v': 54646994.9428, 'ls': 3.69, 'pc': 4.621, 'mkt': 'NATGASUSDT', 'btST': 1795555420229, 'ctRT': 1795555421479, 'skw': 18, 'mp': 3.68906135, 'efr': 0, 'bmST': 1795555424362, 'cmRT': 1795555424580}
-2026-11-25 02:58:26 coins with usable candles: 505 of 505
-2026-11-25 02:58:26 graded TA: MISS peak 8.9% dip -5.9% plan OPEN
-2026-11-25 02:58:26 graded DOS: MISS peak 11.2% dip -2.1% plan OPEN
 2026-11-25 02:58:26 graded CYS: PARTIAL peak 37.9% dip -0.8% plan OPEN
 2026-11-25 02:58:26 graded MUBARAK: MISS peak 12.2% dip -2.6% plan OPEN
 2026-11-25 02:58:26 graded SKY: PARTIAL peak 15.3% dip -6.8% plan OPEN
@@ -271,3 +248,20 @@
 2026-12-02 03:13:34 graded SPACE: PARTIAL peak 27.8% dip -2.4% plan OPEN
 2026-12-02 03:13:34 graded ORDER: MISS peak 0.7% dip -4.1% plan OPEN
 2026-12-02 03:13:34 graded TAC: MISS peak 5.1% dip -1.1% plan OPEN
+2026-12-02 23:08:28 instruments: 506, sample ['B-ALLO_USDT', 'B-WET_USDT', 'B-XAG_USDT']
+2026-12-02 23:08:29 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.555, 'l': 3.464, 'v': 43120283.3254, 'ls': 3.501, 'pc': -1.158, 'mkt': 'NATGASUSDT', 'btST': 1796233104828, 'ctRT': 1796233105508, 'skw': 33, 'mp': 3.50055866, 'efr': 0, 'bmST': 1796233107361, 'cmRT': 1796233107620}
+2026-12-02 23:13:00 coins with usable candles: 505 of 506
+2026-12-02 23:13:00 REAL PUMP EVAA +67% (picked first: False)
+2026-12-02 23:13:00 REAL PUMP AGT +61% (picked first: False)
+2026-12-02 23:13:00 REAL PUMP MEME +152% (picked first: False)
+2026-12-02 23:13:00 graded QTUM: MISS peak 11.4% dip -5.3% plan OPEN
+2026-12-02 23:13:00 graded GAS: MISS peak 5.1% dip -1.0% plan OPEN
+2026-12-02 23:13:00 graded ONG: MISS peak 0.2% dip -1.2% plan OPEN
+2026-12-02 23:13:00 graded AWE: MISS peak 0.4% dip -2.8% plan OPEN
+2026-12-02 23:13:00 graded ORCA: MISS peak 0.7% dip -0.3% plan OPEN
+2026-12-02 23:13:00 graded VANA: HIT peak 50.7% dip -0.4% plan OPEN
+2026-12-02 23:13:00 graded XTZ: MISS peak 0.2% dip -2.4% plan OPEN
+2026-12-02 23:13:00 graded NIL: MISS peak 11.9% dip -1.4% plan OPEN
+2026-12-02 23:13:00 graded DEXE: MISS peak 1.5% dip -1.7% plan OPEN
+2026-12-02 23:13:00 graded SUN: MISS peak 1.2% dip -0.2% plan OPEN
+2026-12-02 23:13:00 review: learning data: 63 pumps, 1925 quiet samples; weights kept (test score old 0.54, new 0.55; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -11.0 -> -11.0)
