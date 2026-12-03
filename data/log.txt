@@ -1,20 +1,3 @@
-2026-11-25 02:58:26 graded CYS: PARTIAL peak 37.9% dip -0.8% plan OPEN
-2026-11-25 02:58:26 graded MUBARAK: MISS peak 12.2% dip -2.6% plan OPEN
-2026-11-25 02:58:26 graded SKY: PARTIAL peak 15.3% dip -6.8% plan OPEN
-2026-11-25 02:58:26 graded LSK: MISS peak 10.0% dip -2.3% plan OPEN
-2026-11-25 02:58:26 graded ALGO: MISS peak 6.0% dip 0.3% plan OPEN
-2026-11-25 02:58:26 graded MON: PARTIAL peak 20.0% dip -2.8% plan OPEN
-2026-11-25 02:58:26 graded ELSA: MISS peak 11.4% dip -1.1% plan OPEN
-2026-11-25 02:58:26 graded INX: PARTIAL peak 20.7% dip -3.7% plan OPEN
-2026-11-25 02:58:26 graded STBL: MISS peak 9.5% dip -2.8% plan OPEN
-2026-11-25 10:26:48 instruments: 505, sample ['B-C_USDT', 'B-4_USDT', 'B-ENSO_USDT']
-2026-11-25 10:26:48 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.753, 'l': 3.536, 'v': 55002847.9646, 'ls': 3.723, 'pc': 4.903, 'mkt': 'NATGASUSDT', 'btST': 1795582601254, 'ctRT': 1795582602495, 'skw': 44, 'mp': 3.723, 'efr': 0, 'bmST': 1795582607362, 'cmRT': 1795582607580}
-2026-11-25 10:31:25 coins with usable candles: 505 of 505
-2026-11-25 10:31:25 REAL PUMP EVAA +55% (picked first: False)
-2026-11-25 10:31:25 REAL PUMP BIGTIME +61% (picked first: False)
-2026-11-25 10:31:25 graded RVN: MISS peak 2.6% dip -3.1% plan OPEN
-2026-11-25 10:31:25 graded SAHARA: PARTIAL peak 19.3% dip 0.7% plan OPEN
-2026-11-25 10:31:25 graded BARD: MISS peak 0.6% dip -3.2% plan STOP
 2026-11-25 10:31:25 graded BREV: MISS peak 3.9% dip 0.3% plan OPEN
 2026-11-25 10:31:25 graded ONE: MISS peak -0.3% dip -4.5% plan OPEN
 2026-11-25 10:31:25 graded USUAL: MISS peak 6.5% dip -1.1% plan OPEN
@@ -265,3 +248,27 @@
 2026-12-02 23:13:00 graded DEXE: MISS peak 1.5% dip -1.7% plan OPEN
 2026-12-02 23:13:00 graded SUN: MISS peak 1.2% dip -0.2% plan OPEN
 2026-12-02 23:13:00 review: learning data: 63 pumps, 1925 quiet samples; weights kept (test score old 0.54, new 0.55; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -11.0 -> -11.0)
+2026-12-04 01:14:49 instruments: 506, sample ['B-AGT_USDT', 'B-A_USDT', 'B-NOM_USDT']
+2026-12-04 01:14:49 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.706, 'l': 3.459, 'v': 51844111.8853, 'ls': 3.661, 'pc': 3.74, 'mkt': 'NATGASUSDT', 'btST': 1796327082848, 'ctRT': 1796327083520, 'skw': 28, 'mp': 3.661, 'efr': 0, 'bmST': 1796327088650, 'cmRT': 1796327088771}
+2026-12-04 01:18:58 coins with usable candles: 506 of 506
+2026-12-04 01:18:58 REAL PUMP AGT +59% (picked first: False)
+2026-12-04 01:18:58 REAL PUMP RIVER +60% (picked first: False)
+2026-12-04 01:18:58 REAL PUMP STRK +81% (picked first: False)
+2026-12-04 01:18:58 graded BLUAI: MISS peak 3.5% dip -2.9% plan OPEN
+2026-12-04 01:18:58 graded H: MISS peak 11.7% dip -14.6% plan OPEN
+2026-12-04 01:18:58 graded BILL: PARTIAL peak 17.1% dip -9.6% plan OPEN
+2026-12-04 01:18:58 graded AT: MISS peak 8.8% dip -11.4% plan OPEN
+2026-12-04 01:18:58 graded TRUMP: MISS peak 1.0% dip -3.2% plan OPEN
+2026-12-04 01:18:58 graded CGPT: MISS peak 0.4% dip -3.2% plan OPEN
+2026-12-04 01:18:58 graded MOVR: MISS peak 1.3% dip -1.5% plan OPEN
+2026-12-04 01:18:58 graded COAI: MISS peak 3.8% dip -3.9% plan OPEN
+2026-12-04 01:18:58 graded MMT: MISS peak 8.1% dip -7.9% plan OPEN
+2026-12-04 01:18:58 graded RESOLV: MISS peak 13.9% dip -0.6% plan OPEN
+2026-12-04 01:18:58 graded SAHARA: MISS peak 10.3% dip -2.2% plan OPEN
+2026-12-04 01:18:58 graded ANIME: MISS peak 3.1% dip -2.3% plan OPEN
+2026-12-04 01:18:58 graded 1000RATS: PARTIAL peak 20.1% dip -5.6% plan OPEN
+2026-12-04 01:18:58 graded XAN: MISS peak 4.8% dip -5.2% plan OPEN
+2026-12-04 01:18:58 graded DOGS: MISS peak 13.0% dip -4.5% plan OPEN
+2026-12-04 01:18:58 graded C: MISS peak 3.0% dip -2.1% plan OPEN
+2026-12-04 01:18:58 graded ETHW: MISS peak 0.9% dip -2.4% plan STOP
+2026-12-04 01:18:58 graded RARE: MISS peak 3.6% dip -1.2% plan OPEN
