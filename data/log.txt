@@ -1,27 +1,3 @@
-2026-11-25 10:31:25 graded BREV: MISS peak 3.9% dip 0.3% plan OPEN
-2026-11-25 10:31:25 graded ONE: MISS peak -0.3% dip -4.5% plan OPEN
-2026-11-25 10:31:25 graded USUAL: MISS peak 6.5% dip -1.1% plan OPEN
-2026-11-25 10:31:25 graded WLFI: MISS peak -0.0% dip -3.4% plan OPEN
-2026-11-25 10:31:25 graded RARE: MISS peak -0.2% dip -1.6% plan OPEN
-2026-11-25 10:31:25 graded HUMA: MISS peak 5.8% dip -2.2% plan OPEN
-2026-11-25 13:02:46 instruments: 505, sample ['B-HAEDAL_USDT', 'B-ASR_USDT', 'B-AWE_USDT']
-2026-11-25 13:02:46 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.753, 'l': 3.568, 'v': 58362538.3582, 'ls': 3.635, 'pc': 1.423, 'mkt': 'NATGASUSDT', 'btST': 1795591965064, 'ctRT': 1795591965499, 'skw': 11, 'mp': 3.6358839, 'efr': 0, 'bmST': 1795591965362, 'cmRT': 1795591965622}
-2026-11-25 13:07:45 coins with usable candles: 505 of 505
-2026-11-25 13:07:45 graded ON: MISS peak 13.2% dip 0.7% plan OPEN
-2026-11-25 13:07:45 graded RPL: MISS peak 3.8% dip -3.7% plan OPEN
-2026-11-25 13:07:45 graded SQD: MISS peak 1.5% dip -3.3% plan OPEN
-2026-11-25 13:07:45 graded BIGTIME: HIT peak 76.1% dip -3.1% plan T1
-2026-11-25 13:07:45 graded 0G: MISS peak 0.5% dip -1.9% plan STOP
-2026-11-25 13:07:45 graded RE: MISS peak -0.6% dip -2.6% plan OPEN
-2026-11-25 13:07:45 graded ACU: MISS peak 0.3% dip -1.5% plan OPEN
-2026-11-25 13:07:45 graded BABY: MISS peak 4.3% dip -2.1% plan OPEN
-2026-11-25 21:19:41 instruments: 505, sample ['B-ZEREBRO_USDT', 'B-ARPA_USDT', 'B-GMT_USDT']
-2026-11-25 21:19:41 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.753, 'l': 3.591, 'v': 65808189.8885, 'ls': 3.686, 'pc': 0.218, 'mkt': 'NATGASUSDT', 'btST': 1795621777049, 'ctRT': 1795621777488, 'skw': 54, 'mp': 3.686, 'efr': 0, 'bmST': 1795621780361, 'cmRT': 1795621780682}
-2026-11-25 21:24:21 coins with usable candles: 505 of 505
-2026-11-25 21:24:21 REAL PUMP MANTRA +62% (picked first: False)
-2026-11-25 21:24:21 graded ONG: MISS peak 4.0% dip -1.8% plan OPEN
-2026-11-25 21:24:21 graded ASR: MISS peak 10.1% dip -1.7% plan OPEN
-2026-11-25 21:24:21 graded HMSTR: MISS peak 4.4% dip -3.9% plan OPEN
 2026-11-25 21:24:21 graded GLM: MISS peak 2.3% dip -1.1% plan OPEN
 2026-11-26 06:03:03 instruments: 505, sample ['B-PEOPLE_USDT', 'B-ROSE_USDT', 'B-JELLYJELLY_USDT']
 2026-11-26 06:03:03 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.736, 'l': 3.591, 'v': 59672365.3219, 'ls': 3.692, 'pc': 0.19, 'mkt': 'NATGASUSDT', 'btST': 1795653171000, 'ctRT': 1795653171528, 'skw': 35, 'mp': 3.692, 'efr': 0, 'bmST': 1795653182361, 'cmRT': 1795653182606}
@@ -272,3 +248,6 @@
 2026-12-04 01:18:58 graded C: MISS peak 3.0% dip -2.1% plan OPEN
 2026-12-04 01:18:58 graded ETHW: MISS peak 0.9% dip -2.4% plan STOP
 2026-12-04 01:18:58 graded RARE: MISS peak 3.6% dip -1.2% plan OPEN
+2026-12-04 15:52:55 instruments: 0, sample []
+2026-12-04 15:52:55 price sample B-NATGAS_USDT: {'fr': -0.00034052, 'h': 3.73, 'l': 3.459, 'v': 59727527.1121, 'ls': 3.648, 'pc': 3.725, 'mkt': 'NATGASUSDT', 'btST': 1796379768193, 'ctRT': 1796379769501, 'skw': 11, 'mp': 3.64916686, 'efr': -0.00048282, 'bmST': 1796379774649, 'cmRT': 1796379774772}
+2026-12-04 15:52:55 coins with usable candles: 0 of 0
