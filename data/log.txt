@@ -1,9 +1,3 @@
-2026-11-26 06:07:14 coins with usable candles: 505 of 505
-2026-11-26 06:07:14 REAL PUMP MMT +53% (picked first: False)
-2026-11-26 06:07:14 REAL PUMP BULLA +52% (picked first: False)
-2026-11-26 06:07:14 REAL PUMP SSV +56% (picked first: False)
-2026-11-26 06:07:14 REAL PUMP MOVE +52% (picked first: False)
-2026-11-26 06:07:14 graded OPG: MISS peak 14.0% dip -0.5% plan OPEN
 2026-11-26 06:07:14 graded ZEREBRO: MISS peak 0.5% dip -0.6% plan STOP
 2026-11-26 06:07:14 graded AT: PARTIAL peak 23.2% dip -10.5% plan OPEN
 2026-11-26 06:07:14 graded MON: PARTIAL peak 28.2% dip -1.4% plan OPEN
@@ -254,3 +248,16 @@
 2026-12-05 01:22:12 REAL PUMP BULLA +119% (picked first: False)
 2026-12-05 01:22:12 REAL PUMP BTW +80% (picked first: False)
 2026-12-05 01:22:12 REAL PUMP STABLE +53% (picked first: True)
+2026-12-05 08:02:20 instruments: 0, sample []
+2026-12-05 08:02:20 price sample B-NATGAS_USDT: {'fr': -0.00031545, 'h': 3.713, 'l': 3.518, 'v': 48387779.9843, 'ls': 3.545, 'pc': -4.396, 'mkt': 'NATGASUSDT', 'btST': 1796437907732, 'ctRT': 1796437908509, 'skw': 35, 'mp': 3.545, 'efr': 0, 'bmST': 1796437939649, 'cmRT': 1796437939770}
+2026-12-05 08:02:20 coins with usable candles: 0 of 0
+2026-12-05 08:02:21 graded MAGMA: MISS peak 6.8% dip -1.5% plan OPEN
+2026-12-05 08:02:21 graded CKB: MISS peak 13.0% dip -1.6% plan OPEN
+2026-12-05 08:02:22 graded AIN: MISS peak 6.7% dip -4.4% plan OPEN
+2026-12-05 08:02:22 graded ALLO: MISS peak 4.2% dip -1.3% plan OPEN
+2026-12-05 08:02:22 graded TRIA: MISS peak 6.8% dip -0.2% plan OPEN
+2026-12-05 08:02:23 graded GRIFFAIN: PARTIAL peak 17.2% dip -0.6% plan OPEN
+2026-12-05 08:02:23 graded M: MISS peak 8.6% dip -0.9% plan OPEN
+2026-12-05 08:02:24 graded US: MISS peak 5.1% dip -1.2% plan OPEN
+2026-12-05 08:02:25 graded STABLE: PARTIAL peak 49.6% dip -2.3% plan T1
+2026-12-05 08:02:25 graded NAORIS: MISS peak 8.2% dip -1.9% plan OPEN
