@@ -1,13 +1,3 @@
-2026-11-26 15:14:31 graded WAXP: MISS peak 10.3% dip -1.0% plan OPEN
-2026-11-26 15:14:31 graded MANTA: MISS peak 14.1% dip -2.2% plan OPEN
-2026-11-26 15:14:31 graded STBL: MISS peak 8.4% dip -1.8% plan OPEN
-2026-11-26 15:14:31 graded MANTRA: HIT peak 98.1% dip 0.3% plan T1
-2026-11-26 15:14:31 graded CHILLGUY: MISS peak 5.6% dip -3.3% plan OPEN
-2026-11-26 15:14:31 graded MOODENG: PARTIAL peak 25.6% dip 0.8% plan OPEN
-2026-11-26 15:14:31 graded ALICE: MISS peak 3.3% dip -2.1% plan OPEN
-2026-11-26 15:14:31 graded CKB: MISS peak 11.7% dip -2.2% plan OPEN
-2026-11-27 01:13:08 instruments: 505, sample ['B-LINK_USDT', 'B-MANA_USDT', 'B-DOT_USDT']
-2026-11-27 01:13:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.7, 'l': 3.582, 'v': 26167237.443, 'ls': 3.603, 'pc': -1.504, 'mkt': 'NATGASUSDT', 'btST': 1795722152791, 'ctRT': 1795722153489, 'skw': -22, 'mp': 3.60250087, 'efr': 0, 'bmST': 1795722187361, 'cmRT': 1795722187623}
 2026-11-27 01:17:23 coins with usable candles: 505 of 505
 2026-11-27 01:17:23 REAL PUMP INIT +79% (picked first: False)
 2026-11-27 01:17:23 graded MOVE: PARTIAL peak 36.6% dip -2.9% plan OPEN
@@ -258,3 +248,14 @@
 2026-12-05 17:52:51 REAL PUMP TAKE +148% (picked first: False)
 2026-12-05 17:52:51 REAL PUMP ZEREBRO +68% (picked first: False)
 2026-12-05 17:52:51 REAL PUMP MEME +60% (picked first: False)
+2026-12-06 02:14:38 instruments: 506, sample ['B-BLUAI_USDT', 'B-APR_USDT', 'B-JCT_USDT']
+2026-12-06 02:14:39 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.576, 'l': 3.518, 'v': 10587496.0095, 'ls': 3.553, 'pc': 0.085, 'mkt': 'NATGASUSDT', 'btST': 1796503477038, 'ctRT': 1796503477524, 'skw': 2, 'mp': 3.55251169, 'efr': 0, 'bmST': 1796503478649, 'cmRT': 1796503478774}
+2026-12-06 02:19:19 coins with usable candles: 506 of 506
+2026-12-06 02:19:19 REAL PUMP POWER +86% (picked first: False)
+2026-12-06 02:19:19 REAL PUMP ALGO +51% (picked first: False)
+2026-12-06 02:19:19 REAL PUMP CKB +127% (picked first: False)
+2026-12-06 02:19:19 REAL PUMP IDOL +66% (picked first: False)
+2026-12-06 02:19:19 REAL PUMP EVAA +231% (picked first: False)
+2026-12-06 02:19:19 REAL PUMP FIGHT +54% (picked first: False)
+2026-12-06 02:19:19 REAL PUMP STRK +84% (picked first: False)
+2026-12-06 02:19:19 REAL PUMP LYN +116% (picked first: False)
