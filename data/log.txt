@@ -1,17 +1,3 @@
-2026-11-27 08:32:29 REAL PUMP BULLA +184% (picked first: True)
-2026-11-27 08:32:29 graded CFG: MISS peak 5.0% dip -3.5% plan OPEN
-2026-11-27 08:32:29 graded ME: MISS peak 13.1% dip -5.9% plan OPEN
-2026-11-27 08:32:29 graded SYN: MISS peak 3.5% dip -0.9% plan OPEN
-2026-11-27 08:32:29 graded STO: MISS peak 9.9% dip -0.4% plan OPEN
-2026-11-27 08:32:29 graded AT: MISS peak 3.2% dip -2.9% plan OPEN
-2026-11-27 08:32:29 graded AKE: PARTIAL peak 17.1% dip -21.2% plan STOP
-2026-11-27 18:19:55 instruments: 505, sample ['B-SXT_USDT', 'B-OPEN_USDT', 'B-PROM_USDT']
-2026-11-27 18:19:56 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.643, 'l': 3.52, 'v': 20413210.9043, 'ls': 3.521, 'pc': -2.627, 'mkt': 'NATGASUSDT', 'btST': 1795783795040, 'ctRT': 1795783795484, 'skw': 47, 'mp': 3.5204746, 'efr': 0, 'bmST': 1795783795362, 'cmRT': 1795783795574}
-2026-11-27 18:24:28 coins with usable candles: 505 of 505
-2026-11-27 18:24:28 REAL PUMP PORTAL +108% (picked first: False)
-2026-11-27 18:24:28 REAL PUMP HAEDAL +63% (picked first: False)
-2026-11-27 18:24:28 graded B2: MISS peak 4.7% dip -0.3% plan OPEN
-2026-11-27 18:24:28 graded B: MISS peak 4.8% dip -4.4% plan OPEN
 2026-11-27 18:24:28 graded BABY: MISS peak 5.3% dip -2.6% plan OPEN
 2026-11-27 18:24:28 graded MOODENG: MISS peak 7.9% dip -1.3% plan OPEN
 2026-11-27 18:24:28 graded HMSTR: MISS peak 2.8% dip -1.7% plan OPEN
@@ -262,3 +248,8 @@
 2026-12-06 08:03:00 graded ESPORTS: MISS peak -0.2% dip -4.6% plan STOP
 2026-12-06 08:03:00 graded SPELL: MISS peak 0.6% dip -2.2% plan STOP
 2026-12-06 08:03:00 graded AXL: MISS peak 0.4% dip -2.1% plan STOP
+2026-12-06 17:45:49 instruments: 506, sample ['B-LINK_USDT', 'B-XLM_USDT', 'B-XMR_USDT']
+2026-12-06 17:45:49 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.576, 'l': 3.528, 'v': 5566328.694, 'ls': 3.558, 'pc': 0.537, 'mkt': 'NATGASUSDT', 'btST': 1796559333464, 'ctRT': 1796559334512, 'skw': -26, 'mp': 3.558, 'efr': 0, 'bmST': 1796559347649, 'cmRT': 1796559347841}
+2026-12-06 17:49:52 coins with usable candles: 506 of 506
+2026-12-06 17:49:52 REAL PUMP AVAAI +82% (picked first: False)
+2026-12-06 17:49:52 REAL PUMP 1000XEC +55% (picked first: False)
