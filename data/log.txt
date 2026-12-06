@@ -1,8 +1,3 @@
-2026-11-27 18:24:28 graded BABY: MISS peak 5.3% dip -2.6% plan OPEN
-2026-11-27 18:24:28 graded MOODENG: MISS peak 7.9% dip -1.3% plan OPEN
-2026-11-27 18:24:28 graded HMSTR: MISS peak 2.8% dip -1.7% plan OPEN
-2026-11-27 18:24:28 graded PLAY: MISS peak 0.5% dip -2.6% plan OPEN
-2026-11-28 03:39:15 instruments: 505, sample ['B-WAL_USDT', 'B-ETC_USDT', 'B-LINK_USDT']
 2026-11-28 03:39:16 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.643, 'l': 3.459, 'v': 38871026.7598, 'ls': 3.487, 'pc': -3.166, 'mkt': 'NATGASUSDT', 'btST': 1795817342378, 'ctRT': 1795817343484, 'skw': -1, 'mp': 3.48656939, 'efr': 0, 'bmST': 1795817355362, 'cmRT': 1795817355568}
 2026-11-28 03:43:59 coins with usable candles: 505 of 505
 2026-11-28 03:43:59 REAL PUMP THE +66% (picked first: False)
@@ -253,3 +248,21 @@
 2026-12-06 17:49:52 coins with usable candles: 506 of 506
 2026-12-06 17:49:52 REAL PUMP AVAAI +82% (picked first: False)
 2026-12-06 17:49:52 REAL PUMP 1000XEC +55% (picked first: False)
+2026-12-07 02:14:32 instruments: 506, sample ['B-SXT_USDT', 'B-PORTAL_USDT', 'B-METIS_USDT']
+2026-12-07 02:14:32 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.571, 'l': 3.528, 'v': 3818576.5602, 'ls': 3.537, 'pc': -0.45, 'mkt': 'NATGASUSDT', 'btST': 1796589855979, 'ctRT': 1796589856508, 'skw': 13, 'mp': 3.5365963, 'efr': 0, 'bmST': 1796589871649, 'cmRT': 1796589871777}
+2026-12-07 02:18:41 coins with usable candles: 506 of 506
+2026-12-07 02:18:41 REAL PUMP WOO +53% (picked first: False)
+2026-12-07 02:18:41 REAL PUMP JELLYJELLY +66% (picked first: True)
+2026-12-07 02:18:41 REAL PUMP BULLA +63% (picked first: False)
+2026-12-07 02:18:41 REAL PUMP ESPORTS +112% (picked first: False)
+2026-12-07 02:18:41 REAL PUMP ERA +50% (picked first: False)
+2026-12-07 02:18:41 graded TAKE: MISS peak 10.7% dip -2.9% plan OPEN
+2026-12-07 02:18:41 graded USUAL: MISS peak 3.0% dip -3.9% plan OPEN
+2026-12-07 02:18:41 graded ZETA: PARTIAL peak 27.7% dip -6.1% plan OPEN
+2026-12-07 02:18:41 graded BIRB: MISS peak 11.0% dip -4.1% plan OPEN
+2026-12-07 02:18:41 graded CKB: HIT peak 101.6% dip -3.1% plan OPEN
+2026-12-07 02:18:41 graded ARKM: MISS peak 8.4% dip -7.3% plan OPEN
+2026-12-07 02:18:41 graded CLO: MISS peak 7.7% dip -3.7% plan OPEN
+2026-12-07 02:18:41 graded NEWT: MISS peak 7.2% dip -5.8% plan OPEN
+2026-12-07 02:18:41 graded POLYX: PARTIAL peak 19.4% dip -5.3% plan OPEN
+2026-12-07 02:18:41 graded ETC: MISS peak 9.0% dip -5.5% plan OPEN
