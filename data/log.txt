@@ -1,18 +1,3 @@
-2026-11-29 16:22:54 graded XPIN: MISS peak 8.4% dip -4.2% plan OPEN
-2026-11-29 16:22:54 graded HAEDAL: MISS peak 0.5% dip -12.3% plan OPEN
-2026-11-29 16:22:54 graded AKE: PARTIAL peak 17.2% dip -18.5% plan OPEN
-2026-11-30 00:57:35 instruments: 505, sample ['B-OPG_USDT', 'B-O_USDT', 'B-MANA_USDT']
-2026-11-30 00:57:35 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.511, 'l': 3.462, 'v': 3423873.8742, 'ls': 3.491, 'pc': -0.456, 'mkt': 'NATGASUSDT', 'btST': 1795980370801, 'ctRT': 1795980371489, 'skw': 39, 'mp': 3.49062127, 'efr': 0, 'bmST': 1795980454361, 'cmRT': 1795980454579}
-2026-11-30 01:02:10 coins with usable candles: 505 of 505
-2026-11-30 01:02:10 REAL PUMP EVAA +366% (picked first: True)
-2026-11-30 01:02:10 REAL PUMP ROBO +71% (picked first: True)
-2026-11-30 01:02:10 REAL PUMP TAG +53% (picked first: True)
-2026-11-30 01:02:10 REAL PUMP BULLA +53% (picked first: False)
-2026-11-30 01:02:10 REAL PUMP FIGHT +306% (picked first: False)
-2026-11-30 01:02:10 graded TAG: PARTIAL peak 37.9% dip -7.2% plan OPEN
-2026-11-30 01:02:10 graded LAB: PARTIAL peak 23.7% dip 2.2% plan OPEN
-2026-11-30 01:02:10 graded TLM: MISS peak 1.8% dip -3.6% plan OPEN
-2026-11-30 01:02:10 graded CVC: PARTIAL peak 16.3% dip -7.8% plan OPEN
 2026-11-30 01:02:10 graded ROBO: PARTIAL peak 16.4% dip 0.8% plan OPEN
 2026-11-30 01:02:10 graded EVAA: HIT peak 82.3% dip -33.8% plan OPEN
 2026-11-30 01:02:10 graded TRUMP: MISS peak 2.6% dip -4.1% plan OPEN
@@ -263,3 +248,29 @@
 2026-12-08 09:13:51 graded CATI: MISS peak 7.7% dip -1.9% plan OPEN
 2026-12-08 09:13:51 graded LYN: PARTIAL peak 25.4% dip -3.6% plan OPEN
 2026-12-08 09:13:51 graded MEME: MISS peak 4.1% dip -1.3% plan OPEN
+2026-12-08 21:14:09 instruments: 506, sample ['B-BNT_USDT', 'B-BIGTIME_USDT', 'B-POLYX_USDT']
+2026-12-08 21:14:09 price sample B-NATGAS_USDT: {'fr': -0.005, 'h': 3.484, 'l': 3.392, 'v': 168041089.9149, 'ls': 3.454, 'pc': -0.058, 'mkt': 'NATGASUSDT', 'btST': 1796744647402, 'ctRT': 1796744648513, 'skw': 24, 'mp': 3.45541138, 'efr': -0.005, 'bmST': 1796744648649, 'cmRT': 1796744648759}
+2026-12-08 21:19:12 coins with usable candles: 506 of 506
+2026-12-08 21:19:12 REAL PUMP EDEN +116% (picked first: False)
+2026-12-08 21:19:12 REAL PUMP ZETA +140% (picked first: False)
+2026-12-08 21:19:12 REAL PUMP INIT +56% (picked first: False)
+2026-12-08 21:19:12 REAL PUMP RIVER +51% (picked first: False)
+2026-12-08 21:19:12 REAL PUMP TAKE +83% (picked first: False)
+2026-12-08 21:19:12 graded AVAAI: PARTIAL peak 18.4% dip -7.1% plan OPEN
+2026-12-08 21:19:12 graded IN: MISS peak 3.2% dip -0.8% plan OPEN
+2026-12-08 21:19:12 graded ESPORTS: MISS peak 6.1% dip -1.9% plan OPEN
+2026-12-08 21:19:12 graded MAGIC: MISS peak 2.3% dip -3.9% plan OPEN
+2026-12-08 21:19:12 graded NATGAS: MISS peak 0.4% dip -0.2% plan STOP
+2026-12-08 21:19:12 graded BABY: MISS peak 3.9% dip 0.4% plan OPEN
+2026-12-08 21:19:12 graded PAXG: MISS peak 0.9% dip -0.5% plan OPEN
+2026-12-08 21:19:12 graded XAU: MISS peak 1.0% dip -0.6% plan OPEN
+2026-12-08 21:19:12 graded NOM: MISS peak 2.0% dip -4.0% plan OPEN
+2026-12-08 21:19:12 graded PHAROS: MISS peak 10.0% dip -0.1% plan OPEN
+2026-12-08 21:19:12 graded SAPIEN: MISS peak 11.2% dip -5.1% plan OPEN
+2026-12-08 21:19:12 graded THE: MISS peak 3.9% dip -3.2% plan OPEN
+2026-12-08 21:19:12 graded ARPA: MISS peak 4.9% dip -0.4% plan OPEN
+2026-12-08 21:19:12 graded ELSA: PARTIAL peak 19.4% dip -0.1% plan OPEN
+2026-12-08 21:19:12 graded ERA: MISS peak 4.1% dip -1.6% plan OPEN
+2026-12-08 21:19:12 graded MUBARAK: MISS peak 3.0% dip -2.1% plan OPEN
+2026-12-08 21:19:12 graded FHE: PARTIAL peak 22.1% dip -2.1% plan OPEN
+2026-12-08 21:19:12 graded A: MISS peak 3.3% dip -1.9% plan OPEN
