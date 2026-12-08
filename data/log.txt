@@ -1,28 +1,3 @@
-2026-11-29 02:43:55 graded TLM: PARTIAL peak 23.3% dip -2.0% plan OPEN
-2026-11-29 02:43:55 graded BTR: MISS peak 1.2% dip -3.4% plan OPEN
-2026-11-29 02:43:55 graded REZ: MISS peak 2.5% dip -3.3% plan OPEN
-2026-11-29 02:43:55 graded KAVA: PARTIAL peak 16.7% dip -4.2% plan OPEN
-2026-11-29 02:43:55 graded BSB: MISS peak 3.0% dip -4.3% plan OPEN
-2026-11-29 02:43:55 graded BLUR: MISS peak 4.7% dip -8.9% plan OPEN
-2026-11-29 07:51:39 instruments: 505, sample ['B-CGPT_USDT', 'B-HIVE_USDT', 'B-GRIFFAIN_USDT']
-2026-11-29 07:51:39 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.511, 'l': 3.489, 'v': 2456748.8975, 'ls': 3.505, 'pc': 0.114, 'mkt': 'NATGASUSDT', 'btST': 1795918897369, 'ctRT': 1795918898483, 'skw': -3, 'mp': 3.50450012, 'efr': 0, 'bmST': 1795918898361, 'cmRT': 1795918898570}
-2026-11-29 07:56:14 coins with usable candles: 505 of 505
-2026-11-29 07:56:14 graded HEI: MISS peak 3.1% dip -7.3% plan OPEN
-2026-11-29 07:56:14 graded TA: MISS peak 5.2% dip 0.6% plan OPEN
-2026-11-29 07:56:14 graded WLFI: MISS peak 0.5% dip -2.9% plan STOP
-2026-11-29 07:56:14 graded BANK: MISS peak 1.1% dip -2.4% plan STOP
-2026-11-29 07:56:14 graded ACT: MISS peak 4.8% dip 1.3% plan OPEN
-2026-11-29 07:56:14 graded GUN: MISS peak 4.9% dip -4.0% plan OPEN
-2026-11-29 07:56:14 graded AVA: MISS peak 4.0% dip 0.5% plan OPEN
-2026-11-29 07:56:14 graded SCR: MISS peak 0.3% dip -1.5% plan OPEN
-2026-11-29 16:18:24 instruments: 505, sample ['B-ARKM_USDT', 'B-RED_USDT', 'B-DODOX_USDT']
-2026-11-29 16:18:24 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.511, 'l': 3.49, 'v': 1605211.3318, 'ls': 3.492, 'pc': -0.371, 'mkt': 'NATGASUSDT', 'btST': 1795949282009, 'ctRT': 1795949282492, 'skw': 8, 'mp': 3.49150967, 'efr': 0, 'bmST': 1795949303361, 'cmRT': 1795949303594}
-2026-11-29 16:22:54 coins with usable candles: 505 of 505
-2026-11-29 16:22:54 graded CLO: MISS peak -5.1% dip -12.5% plan STOP
-2026-11-29 16:22:54 graded POWR: MISS peak -0.5% dip -2.8% plan OPEN
-2026-11-29 16:22:54 graded THE: PARTIAL peak 16.2% dip -5.4% plan OPEN
-2026-11-29 16:22:54 graded RIF: MISS peak 9.4% dip -11.7% plan OPEN
-2026-11-29 16:22:54 graded GTC: MISS peak -1.3% dip -4.1% plan STOP
 2026-11-29 16:22:54 graded XPIN: MISS peak 8.4% dip -4.2% plan OPEN
 2026-11-29 16:22:54 graded HAEDAL: MISS peak 0.5% dip -12.3% plan OPEN
 2026-11-29 16:22:54 graded AKE: PARTIAL peak 17.2% dip -18.5% plan OPEN
@@ -273,3 +248,18 @@
 2026-12-07 19:29:06 graded WLFI: MISS peak 5.3% dip 1.4% plan OPEN
 2026-12-07 19:29:06 graded BULLA: HIT peak 61.3% dip 0.9% plan OPEN
 2026-12-07 19:29:06 graded VTHO: MISS peak 2.1% dip -0.9% plan OPEN
+2026-12-08 09:09:49 instruments: 506, sample ['B-FIGHT_USDT', 'B-MEGA_USDT', 'B-TRIA_USDT']
+2026-12-08 09:09:49 price sample B-NATGAS_USDT: {'fr': -0.00413166, 'h': 3.522, 'l': 3.397, 'v': 128943461.5316, 'ls': 3.407, 'pc': -2.851, 'mkt': 'NATGASUSDT', 'btST': 1796701187926, 'ctRT': 1796701188511, 'skw': 31, 'mp': 3.407, 'efr': -0.00230675, 'bmST': 1796701187650, 'cmRT': 1796701187748}
+2026-12-08 09:13:51 coins with usable candles: 506 of 506
+2026-12-08 09:13:51 REAL PUMP BB +63% (picked first: False)
+2026-12-08 09:13:51 REAL PUMP BLESS +84% (picked first: False)
+2026-12-08 09:13:51 REAL PUMP POWER +59% (picked first: False)
+2026-12-08 09:13:51 graded HEI: MISS peak 8.1% dip 0.2% plan OPEN
+2026-12-08 09:13:51 graded FF: MISS peak -0.1% dip -2.2% plan STOP
+2026-12-08 09:13:51 graded EVAA: MISS peak 9.4% dip -7.1% plan OPEN
+2026-12-08 09:13:51 graded ACE: MISS peak 9.1% dip -0.4% plan OPEN
+2026-12-08 09:13:51 graded LUMIA: MISS peak 5.4% dip -1.6% plan OPEN
+2026-12-08 09:13:51 graded MORPHO: MISS peak 6.1% dip -4.5% plan OPEN
+2026-12-08 09:13:51 graded CATI: MISS peak 7.7% dip -1.9% plan OPEN
+2026-12-08 09:13:51 graded LYN: PARTIAL peak 25.4% dip -3.6% plan OPEN
+2026-12-08 09:13:51 graded MEME: MISS peak 4.1% dip -1.3% plan OPEN
