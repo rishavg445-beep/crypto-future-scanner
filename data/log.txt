@@ -1,7 +1,3 @@
-2026-11-30 17:30:30 graded CFG: MISS peak 3.3% dip -4.0% plan OPEN
-2026-11-30 17:30:30 graded THE: MISS peak 7.0% dip -2.3% plan OPEN
-2026-11-30 17:30:30 graded FIGHT: HIT peak 405.3% dip -0.4% plan T1
-2026-11-30 17:30:30 graded O: MISS peak 2.4% dip -2.3% plan OPEN
 2026-11-30 17:30:30 graded ARX: MISS peak 10.1% dip -1.5% plan OPEN
 2026-11-30 17:30:30 graded LDO: MISS peak 5.9% dip -0.1% plan OPEN
 2026-11-30 17:30:30 graded RAVE: MISS peak 2.3% dip -0.5% plan OPEN
@@ -252,3 +248,17 @@
 2026-12-09 07:27:29 price sample B-NATGAS_USDT: {'fr': -0.00431195, 'h': 3.484, 'l': 3.353, 'v': 163150388.7381, 'ls': 3.376, 'pc': -0.735, 'mkt': 'NATGASUSDT', 'btST': 1796781433540, 'ctRT': 1796781434520, 'skw': 11, 'mp': 3.37616103, 'efr': -0.00195288, 'bmST': 1796781447650, 'cmRT': 17967814477
 2026-12-09 07:32:07 coins with usable candles: 506 of 506
 2026-12-09 07:32:07 REAL PUMP PORTAL +71% (picked first: False)
+2026-12-09 20:37:28 instruments: 506, sample ['B-ORDER_USDT', 'B-RENDER_USDT', 'B-TAC_USDT']
+2026-12-09 20:37:29 price sample B-NATGAS_USDT: {'fr': -0.005, 'h': 3.474, 'l': 3.309, 'v': 124914604.958, 'ls': 3.405, 'pc': -1.533, 'mkt': 'NATGASUSDT', 'btST': 1796828845616, 'ctRT': 1796828846536, 'skw': 32, 'mp': 3.405, 'efr': -0.005, 'bmST': 1796828848421, 'cmRT': 1796828848631}
+2026-12-09 20:42:20 coins with usable candles: 506 of 506
+2026-12-09 20:42:20 REAL PUMP IOTX +150% (picked first: False)
+2026-12-09 20:42:20 REAL PUMP EDEN +91% (picked first: False)
+2026-12-09 20:42:20 graded FF: MISS peak 14.4% dip -12.2% plan OPEN
+2026-12-09 20:42:20 graded KAITO: MISS peak 5.0% dip -1.7% plan OPEN
+2026-12-09 20:42:20 graded MOVR: MISS peak 0.7% dip -9.5% plan STOP
+2026-12-09 20:42:20 graded HEI: PARTIAL peak 17.7% dip -7.7% plan OPEN
+2026-12-09 20:42:20 graded DOS: MISS peak 7.8% dip -1.2% plan OPEN
+2026-12-09 20:42:20 graded ASR: MISS peak 4.4% dip -1.1% plan OPEN
+2026-12-09 20:42:20 graded ARC: MISS peak 0.6% dip -3.3% plan OPEN
+2026-12-09 20:42:20 graded HOLO: MISS peak 8.3% dip -0.2% plan OPEN
+2026-12-09 20:42:20 graded CLO: MISS peak 10.6% dip 0.2% plan OPEN
