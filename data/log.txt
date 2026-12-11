@@ -1,19 +1,3 @@
-2026-12-02 03:13:34 graded POWER: MISS peak 3.0% dip -1.1% plan OPEN
-2026-12-02 03:13:34 graded BTR: MISS peak 10.4% dip -4.0% plan OPEN
-2026-12-02 03:13:34 graded 1000CAT: MISS peak 1.1% dip -2.2% plan OPEN
-2026-12-02 03:13:34 graded FLUID: MISS peak 1.8% dip -5.4% plan OPEN
-2026-12-02 03:13:34 graded SPACE: PARTIAL peak 27.8% dip -2.4% plan OPEN
-2026-12-02 03:13:34 graded ORDER: MISS peak 0.7% dip -4.1% plan OPEN
-2026-12-02 03:13:34 graded TAC: MISS peak 5.1% dip -1.1% plan OPEN
-2026-12-02 23:08:28 instruments: 506, sample ['B-ALLO_USDT', 'B-WET_USDT', 'B-XAG_USDT']
-2026-12-02 23:08:29 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.555, 'l': 3.464, 'v': 43120283.3254, 'ls': 3.501, 'pc': -1.158, 'mkt': 'NATGASUSDT', 'btST': 1796233104828, 'ctRT': 1796233105508, 'skw': 33, 'mp': 3.50055866, 'efr': 0, 'bmST': 1796233107361, 'cmRT': 1796233107620}
-2026-12-02 23:13:00 coins with usable candles: 505 of 506
-2026-12-02 23:13:00 REAL PUMP EVAA +67% (picked first: False)
-2026-12-02 23:13:00 REAL PUMP AGT +61% (picked first: False)
-2026-12-02 23:13:00 REAL PUMP MEME +152% (picked first: False)
-2026-12-02 23:13:00 graded QTUM: MISS peak 11.4% dip -5.3% plan OPEN
-2026-12-02 23:13:00 graded GAS: MISS peak 5.1% dip -1.0% plan OPEN
-2026-12-02 23:13:00 graded ONG: MISS peak 0.2% dip -1.2% plan OPEN
 2026-12-02 23:13:00 graded AWE: MISS peak 0.4% dip -2.8% plan OPEN
 2026-12-02 23:13:00 graded ORCA: MISS peak 0.7% dip -0.3% plan OPEN
 2026-12-02 23:13:00 graded VANA: HIT peak 50.7% dip -0.4% plan OPEN
@@ -264,3 +248,23 @@
 2026-12-11 04:47:21 graded TREE: MISS peak 3.9% dip -2.1% plan OPEN
 2026-12-11 04:47:21 graded JOE: MISS peak 4.3% dip -1.2% plan OPEN
 2026-12-11 04:47:21 graded IOTA: MISS peak 0.7% dip -0.9% plan OPEN
+2026-12-11 17:39:01 instruments: 509, sample ['B-PORTAL_USDT', 'B-OPG_USDT', 'B-CTR_USDT']
+2026-12-11 17:39:01 price sample B-NATGAS_USDT: {'fr': -0.005, 'h': 3.556, 'l': 3.362, 'v': 150816285.9198, 'ls': 3.422, 'pc': 1.785, 'mkt': 'NATGASUSDT', 'btST': 1796990940184, 'ctRT': 1796990940518, 'skw': 7, 'mp': 3.42335156, 'efr': -0.005, 'bmST': 1796990940736, 'cmRT': 1796990940847}
+2026-12-11 17:43:15 coins with usable candles: 506 of 509
+2026-12-11 17:43:15 REAL PUMP EVAA +114% (picked first: False)
+2026-12-11 17:43:15 REAL PUMP PHAROS +82% (picked first: False)
+2026-12-11 17:43:15 REAL PUMP TAG +56% (picked first: False)
+2026-12-11 17:43:15 REAL PUMP BTW +87% (picked first: False)
+2026-12-11 17:43:15 REAL PUMP AT +295% (picked first: False)
+2026-12-11 17:43:15 REAL PUMP BABY +56% (picked first: False)
+2026-12-11 17:43:15 REAL PUMP BARD +55% (picked first: False)
+2026-12-11 17:43:15 graded EDGE: MISS peak 0.5% dip -1.5% plan OPEN
+2026-12-11 17:43:15 graded AGLD: MISS peak 6.2% dip -0.8% plan OPEN
+2026-12-11 17:43:15 graded KAT: MISS peak 0.2% dip -2.7% plan OPEN
+2026-12-11 17:43:15 graded SUSHI: MISS peak 3.4% dip -0.8% plan OPEN
+2026-12-11 17:43:15 graded CHIP: MISS peak 0.7% dip -2.9% plan STOP
+2026-12-11 17:43:15 graded BIO: MISS peak 1.3% dip -0.2% plan OPEN
+2026-12-11 17:43:15 graded BULLA: MISS peak 8.8% dip -9.1% plan OPEN
+2026-12-11 17:43:15 graded RIF: MISS peak 0.8% dip -1.8% plan OPEN
+2026-12-11 17:43:15 graded KOMA: MISS peak 5.4% dip -7.5% plan OPEN
+2026-12-11 17:43:15 graded SXT: MISS peak 3.4% dip -1.6% plan OPEN
