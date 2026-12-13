@@ -1,17 +1,3 @@
-2026-12-04 15:52:55 price sample B-NATGAS_USDT: {'fr': -0.00034052, 'h': 3.73, 'l': 3.459, 'v': 59727527.1121, 'ls': 3.648, 'pc': 3.725, 'mkt': 'NATGASUSDT', 'btST': 1796379768193, 'ctRT': 1796379769501, 'skw': 11, 'mp': 3.64916686, 'efr': -0.00048282, 'bmST': 1796379774649, 'cmRT': 1796379774772}
-2026-12-04 15:52:55 coins with usable candles: 0 of 0
-2026-12-05 01:17:27 instruments: 506, sample ['B-PUMP_USDT', 'B-STO_USDT', 'B-HEMI_USDT']
-2026-12-05 01:17:27 price sample B-NATGAS_USDT: {'fr': -0.00075745, 'h': 3.73, 'l': 3.547, 'v': 50719608.4295, 'ls': 3.566, 'pc': -2.622, 'mkt': 'NATGASUSDT', 'btST': 1796413642883, 'ctRT': 1796413643531, 'skw': 8, 'mp': 3.566, 'efr': -0.00111009, 'bmST': 1796413646650, 'cmRT': 1796413646808}
-2026-12-05 01:22:12 coins with usable candles: 506 of 506
-2026-12-05 01:22:12 REAL PUMP BULLA +119% (picked first: False)
-2026-12-05 01:22:12 REAL PUMP BTW +80% (picked first: False)
-2026-12-05 01:22:12 REAL PUMP STABLE +53% (picked first: True)
-2026-12-05 08:02:20 instruments: 0, sample []
-2026-12-05 08:02:20 price sample B-NATGAS_USDT: {'fr': -0.00031545, 'h': 3.713, 'l': 3.518, 'v': 48387779.9843, 'ls': 3.545, 'pc': -4.396, 'mkt': 'NATGASUSDT', 'btST': 1796437907732, 'ctRT': 1796437908509, 'skw': 35, 'mp': 3.545, 'efr': 0, 'bmST': 1796437939649, 'cmRT': 1796437939770}
-2026-12-05 08:02:20 coins with usable candles: 0 of 0
-2026-12-05 08:02:21 graded MAGMA: MISS peak 6.8% dip -1.5% plan OPEN
-2026-12-05 08:02:21 graded CKB: MISS peak 13.0% dip -1.6% plan OPEN
-2026-12-05 08:02:22 graded AIN: MISS peak 6.7% dip -4.4% plan OPEN
 2026-12-05 08:02:22 graded ALLO: MISS peak 4.2% dip -1.3% plan OPEN
 2026-12-05 08:02:22 graded TRIA: MISS peak 6.8% dip -0.2% plan OPEN
 2026-12-05 08:02:23 graded GRIFFAIN: PARTIAL peak 17.2% dip -0.6% plan OPEN
@@ -262,3 +248,17 @@
 2026-12-13 04:05:01 graded MAV: MISS peak 2.6% dip -4.1% plan OPEN
 2026-12-13 04:05:01 graded OPN: MISS peak 2.9% dip -3.3% plan OPEN
 2026-12-13 04:05:01 graded WAXP: MISS peak 0.3% dip -2.1% plan OPEN
+2026-12-13 15:35:08 instruments: 510, sample ['B-MOODENG_USDT', 'B-PRL_USDT', 'B-QTUM_USDT']
+2026-12-13 15:35:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.401, 'l': 3.367, 'v': 4993280.9651, 'ls': 3.387, 'pc': 0.534, 'mkt': 'NATGASUSDT', 'btST': 1797156239936, 'ctRT': 1797156240533, 'skw': 16, 'mp': 3.387, 'efr': 0, 'bmST': 1797156307735, 'cmRT': 1797156307843}
+2026-12-13 15:40:08 coins with usable candles: 508 of 510
+2026-12-13 15:40:08 REAL PUMP TNSR +52% (picked first: False)
+2026-12-13 15:40:08 REAL PUMP POWER +68% (picked first: False)
+2026-12-13 15:40:08 graded BTW: PARTIAL peak 43.4% dip -12.3% plan OPEN
+2026-12-13 15:40:08 graded DOOD: PARTIAL peak 17.2% dip -6.6% plan OPEN
+2026-12-13 15:40:08 graded RECALL: MISS peak 1.0% dip -4.1% plan OPEN
+2026-12-13 15:40:08 graded UB: MISS peak 8.2% dip -14.0% plan OPEN
+2026-12-13 15:40:08 graded CLO: MISS peak 2.9% dip -1.2% plan OPEN
+2026-12-13 15:40:08 graded SANTOS: MISS peak 13.1% dip -0.6% plan OPEN
+2026-12-13 15:40:08 graded HIVE: MISS peak 4.7% dip -1.2% plan OPEN
+2026-12-13 15:40:08 graded T: MISS peak 2.4% dip -0.6% plan OPEN
+2026-12-13 15:40:08 graded ROBO: MISS peak 4.3% dip -2.5% plan OPEN
