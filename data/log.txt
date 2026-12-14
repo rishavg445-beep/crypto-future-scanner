@@ -1,17 +1,3 @@
-2026-12-05 08:02:22 graded ALLO: MISS peak 4.2% dip -1.3% plan OPEN
-2026-12-05 08:02:22 graded TRIA: MISS peak 6.8% dip -0.2% plan OPEN
-2026-12-05 08:02:23 graded GRIFFAIN: PARTIAL peak 17.2% dip -0.6% plan OPEN
-2026-12-05 08:02:23 graded M: MISS peak 8.6% dip -0.9% plan OPEN
-2026-12-05 08:02:24 graded US: MISS peak 5.1% dip -1.2% plan OPEN
-2026-12-05 08:02:25 graded STABLE: PARTIAL peak 49.6% dip -2.3% plan T1
-2026-12-05 08:02:25 graded NAORIS: MISS peak 8.2% dip -1.9% plan OPEN
-2026-12-05 17:48:04 instruments: 506, sample ['B-AGT_USDT', 'B-AWE_USDT', 'B-A_USDT']
-2026-12-05 17:48:04 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.658, 'l': 3.518, 'v': 36343934.7301, 'ls': 3.541, 'pc': -1.911, 'mkt': 'NATGASUSDT', 'btST': 1796473076316, 'ctRT': 1796473077526, 'skw': -4, 'mp': 3.541, 'efr': 0, 'bmST': 1796473083649, 'cmRT': 1796473083777}
-2026-12-05 17:52:51 coins with usable candles: 506 of 506
-2026-12-05 17:52:51 REAL PUMP AGT +54% (picked first: False)
-2026-12-05 17:52:51 REAL PUMP UAI +161% (picked first: False)
-2026-12-05 17:52:51 REAL PUMP ACT +57% (picked first: False)
-2026-12-05 17:52:51 REAL PUMP O +63% (picked first: False)
 2026-12-05 17:52:51 REAL PUMP TAKE +148% (picked first: False)
 2026-12-05 17:52:51 REAL PUMP ZEREBRO +68% (picked first: False)
 2026-12-05 17:52:51 REAL PUMP MEME +60% (picked first: False)
@@ -262,3 +248,19 @@
 2026-12-13 15:40:08 graded HIVE: MISS peak 4.7% dip -1.2% plan OPEN
 2026-12-13 15:40:08 graded T: MISS peak 2.4% dip -0.6% plan OPEN
 2026-12-13 15:40:08 graded ROBO: MISS peak 4.3% dip -2.5% plan OPEN
+2026-12-14 07:32:12 instruments: 510, sample ['B-STX_USDT', 'B-ID_USDT', 'B-ARB_USDT']
+2026-12-14 07:32:12 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.409, 'l': 3.336, 'v': 16050040.2483, 'ls': 3.357, 'pc': -0.71, 'mkt': 'NATGASUSDT', 'btST': 1797213721680, 'ctRT': 1797213722507, 'skw': 39, 'mp': 3.35648823, 'efr': 0, 'bmST': 1797213731735, 'cmRT': 1797213731843}
+2026-12-14 07:37:12 coins with usable candles: 509 of 510
+2026-12-14 07:37:12 REAL PUMP INIT +58% (picked first: False)
+2026-12-14 07:37:12 REAL PUMP SKYAI +51% (picked first: False)
+2026-12-14 07:37:12 REAL PUMP TAIKO +95% (picked first: False)
+2026-12-14 07:37:12 REAL PUMP EDEN +96% (picked first: False)
+2026-12-14 07:37:13 graded TNSR: PARTIAL peak 34.9% dip -0.8% plan OPEN
+2026-12-14 07:37:13 graded MON: MISS peak -0.4% dip -4.3% plan OPEN
+2026-12-14 07:37:13 graded QNT: MISS peak 0.9% dip -2.5% plan OPEN
+2026-12-14 07:37:13 graded 1000000MOG: PARTIAL peak 44.0% dip -2.7% plan OPEN
+2026-12-14 07:37:13 graded DYM: MISS peak 5.0% dip -3.0% plan OPEN
+2026-12-14 07:37:13 graded CC: MISS peak 3.4% dip -1.6% plan OPEN
+2026-12-14 07:37:13 graded POWR: MISS peak 3.5% dip -2.2% plan OPEN
+2026-12-14 07:37:13 graded JOE: PARTIAL peak 26.5% dip -10.3% plan OPEN
+2026-12-14 07:37:13 graded USTC: MISS peak 2.2% dip -1.1% plan OPEN
