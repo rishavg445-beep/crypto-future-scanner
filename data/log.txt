@@ -1,19 +1,3 @@
-2026-12-07 02:14:32 instruments: 506, sample ['B-SXT_USDT', 'B-PORTAL_USDT', 'B-METIS_USDT']
-2026-12-07 02:14:32 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.571, 'l': 3.528, 'v': 3818576.5602, 'ls': 3.537, 'pc': -0.45, 'mkt': 'NATGASUSDT', 'btST': 1796589855979, 'ctRT': 1796589856508, 'skw': 13, 'mp': 3.5365963, 'efr': 0, 'bmST': 1796589871649, 'cmRT': 1796589871777}
-2026-12-07 02:18:41 coins with usable candles: 506 of 506
-2026-12-07 02:18:41 REAL PUMP WOO +53% (picked first: False)
-2026-12-07 02:18:41 REAL PUMP JELLYJELLY +66% (picked first: True)
-2026-12-07 02:18:41 REAL PUMP BULLA +63% (picked first: False)
-2026-12-07 02:18:41 REAL PUMP ESPORTS +112% (picked first: False)
-2026-12-07 02:18:41 REAL PUMP ERA +50% (picked first: False)
-2026-12-07 02:18:41 graded TAKE: MISS peak 10.7% dip -2.9% plan OPEN
-2026-12-07 02:18:41 graded USUAL: MISS peak 3.0% dip -3.9% plan OPEN
-2026-12-07 02:18:41 graded ZETA: PARTIAL peak 27.7% dip -6.1% plan OPEN
-2026-12-07 02:18:41 graded BIRB: MISS peak 11.0% dip -4.1% plan OPEN
-2026-12-07 02:18:41 graded CKB: HIT peak 101.6% dip -3.1% plan OPEN
-2026-12-07 02:18:41 graded ARKM: MISS peak 8.4% dip -7.3% plan OPEN
-2026-12-07 02:18:41 graded CLO: MISS peak 7.7% dip -3.7% plan OPEN
-2026-12-07 02:18:41 graded NEWT: MISS peak 7.2% dip -5.8% plan OPEN
 2026-12-07 02:18:41 graded POLYX: PARTIAL peak 19.4% dip -5.3% plan OPEN
 2026-12-07 02:18:41 graded ETC: MISS peak 9.0% dip -5.5% plan OPEN
 2026-12-07 08:12:03 instruments: 506, sample ['B-HUMA_USDT', 'B-DOS_USDT', 'B-XRP_USDT']
@@ -264,3 +248,17 @@
 2026-12-15 19:48:18 graded 1000FLOKI: MISS peak 0.6% dip -0.5% plan STOP
 2026-12-15 19:48:18 graded SKR: MISS peak 2.7% dip 1.0% plan OPEN
 2026-12-15 19:48:18 graded CLANKER: MISS peak 13.6% dip 1.7% plan OPEN
+2026-12-16 12:33:37 instruments: 507, sample ['B-BERA_USDT', 'B-BSV_USDT', 'B-DYM_USDT']
+2026-12-16 12:33:37 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.409, 'l': 3.28, 'v': 69437108.3484, 'ls': 3.397, 'pc': 1.433, 'mkt': 'NATGASUSDT', 'btST': 1797404614888, 'ctRT': 1797404615511, 'skw': -27, 'mp': 3.39778503, 'efr': 0, 'bmST': 1797404615204, 'cmRT': 1797404615637}
+2026-12-16 12:38:15 coins with usable candles: 507 of 507
+2026-12-16 12:38:15 REAL PUMP FRAX +113% (picked first: False)
+2026-12-16 12:38:15 REAL PUMP POWER +63% (picked first: False)
+2026-12-16 12:38:15 graded TST: MISS peak 2.7% dip -2.8% plan OPEN
+2026-12-16 12:38:15 graded NEWT: MISS peak 0.6% dip -1.5% plan OPEN
+2026-12-16 12:38:15 graded MASK: MISS peak 0.2% dip -1.5% plan OPEN
+2026-12-16 12:38:15 graded BASED: MISS peak 14.7% dip -6.4% plan OPEN
+2026-12-16 12:38:15 graded ACT: MISS peak 2.6% dip -13.4% plan OPEN
+2026-12-16 12:38:15 graded TOWNS: MISS peak 6.9% dip -11.4% plan OPEN
+2026-12-16 12:38:15 graded SCR: PARTIAL peak 20.4% dip -8.2% plan STOP
+2026-12-16 12:38:15 graded USUAL: MISS peak 6.7% dip -2.8% plan OPEN
+2026-12-16 12:38:15 graded CHR: MISS peak -1.3% dip -3.7% plan OPEN
