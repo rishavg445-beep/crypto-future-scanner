@@ -1,7 +1,3 @@
-2026-12-07 19:29:06 graded EUL: MISS peak -0.0% dip -5.7% plan OPEN
-2026-12-07 19:29:06 graded VANA: MISS peak 1.7% dip -0.9% plan OPEN
-2026-12-07 19:29:06 graded BIGTIME: MISS peak -1.6% dip -10.2% plan OPEN
-2026-12-07 19:29:06 graded AVAAI: HIT peak 198.6% dip 14.5% plan T1
 2026-12-07 19:29:06 graded VELVET: MISS peak 5.5% dip -3.9% plan OPEN
 2026-12-07 19:29:06 graded BSV: MISS peak 6.7% dip -0.1% plan OPEN
 2026-12-07 19:29:06 graded HOT: MISS peak 6.6% dip 0.9% plan OPEN
@@ -252,3 +248,7 @@
 2026-12-17 05:53:28 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.451, 'l': 3.311, 'v': 76264622.2006, 'ls': 3.332, 'pc': -0.715, 'mkt': 'NATGASUSDT', 'btST': 1797466971532, 'ctRT': 1797466972526, 'skw': 33, 'mp': 3.33164995, 'efr': 0, 'bmST': 1797467007204, 'cmRT': 1797467007599}
 2026-12-17 05:58:14 coins with usable candles: 507 of 508
 2026-12-17 05:58:14 REAL PUMP O +50% (picked first: False)
+2026-12-17 12:55:35 instruments: 506, sample ['B-AIOT_USDT', 'B-SPACE_USDT', 'B-A_USDT']
+2026-12-17 12:55:36 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.451, 'l': 3.286, 'v': 76735278.3776, 'ls': 3.311, 'pc': -2.417, 'mkt': 'NATGASUSDT', 'btST': 1797492313723, 'ctRT': 1797492314505, 'skw': 54, 'mp': 3.311, 'efr': 0, 'bmST': 1797492334204, 'cmRT': 1797492334599}
+2026-12-17 13:00:34 coins with usable candles: 505 of 506
+2026-12-17 13:00:34 REAL PUMP NOT +120% (picked first: False)
