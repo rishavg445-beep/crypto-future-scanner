@@ -1,7 +1,3 @@
-2026-12-07 19:29:06 graded VELVET: MISS peak 5.5% dip -3.9% plan OPEN
-2026-12-07 19:29:06 graded BSV: MISS peak 6.7% dip -0.1% plan OPEN
-2026-12-07 19:29:06 graded HOT: MISS peak 6.6% dip 0.9% plan OPEN
-2026-12-07 19:29:06 graded SONIC: MISS peak 6.6% dip -1.0% plan OPEN
 2026-12-07 19:29:06 graded ARK: MISS peak 5.2% dip -0.8% plan OPEN
 2026-12-07 19:29:06 graded PUNDIX: MISS peak 4.8% dip -1.6% plan OPEN
 2026-12-07 19:29:06 graded C: PARTIAL peak 17.0% dip -0.4% plan OPEN
@@ -252,3 +248,16 @@
 2026-12-17 12:55:36 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.451, 'l': 3.286, 'v': 76735278.3776, 'ls': 3.311, 'pc': -2.417, 'mkt': 'NATGASUSDT', 'btST': 1797492313723, 'ctRT': 1797492314505, 'skw': 54, 'mp': 3.311, 'efr': 0, 'bmST': 1797492334204, 'cmRT': 1797492334599}
 2026-12-17 13:00:34 coins with usable candles: 505 of 506
 2026-12-17 13:00:34 REAL PUMP NOT +120% (picked first: False)
+2026-12-17 20:43:39 instruments: 506, sample ['B-ELSA_USDT', 'B-MERL_USDT', 'B-FIGHT_USDT']
+2026-12-17 20:43:40 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.39, 'l': 3.124, 'v': 89214828.3961, 'ls': 3.135, 'pc': -6.696, 'mkt': 'NATGASUSDT', 'btST': 1797520418927, 'ctRT': 1797520419505, 'skw': 7, 'mp': 3.135, 'efr': 0, 'bmST': 1797520419204, 'cmRT': 1797520419605}
+2026-12-17 20:48:38 coins with usable candles: 505 of 506
+2026-12-17 20:48:38 REAL PUMP POWER +54% (picked first: False)
+2026-12-17 20:48:39 graded BEAMX: MISS peak 3.8% dip -0.7% plan OPEN
+2026-12-17 20:48:39 graded CATI: MISS peak 7.4% dip -4.1% plan OPEN
+2026-12-17 20:48:39 graded FLUID: MISS peak 6.2% dip -9.5% plan OPEN
+2026-12-17 20:48:39 graded FLOW: MISS peak 1.4% dip -4.9% plan OPEN
+2026-12-17 20:48:39 graded GENIUS: MISS peak 14.6% dip -0.3% plan OPEN
+2026-12-17 20:48:39 graded POLYX: MISS peak -0.2% dip -2.0% plan OPEN
+2026-12-17 20:48:39 graded IMX: MISS peak -2.1% dip -6.6% plan OPEN
+2026-12-17 20:48:39 graded PROM: MISS peak 7.5% dip 2.9% plan OPEN
+2026-12-17 20:48:39 graded RE: MISS peak 2.0% dip -3.4% plan OPEN
