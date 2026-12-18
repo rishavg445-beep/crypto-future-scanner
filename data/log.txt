@@ -1,6 +1,3 @@
-2026-12-08 21:19:12 REAL PUMP RIVER +51% (picked first: False)
-2026-12-08 21:19:12 REAL PUMP TAKE +83% (picked first: False)
-2026-12-08 21:19:12 graded AVAAI: PARTIAL peak 18.4% dip -7.1% plan OPEN
 2026-12-08 21:19:12 graded IN: MISS peak 3.2% dip -0.8% plan OPEN
 2026-12-08 21:19:12 graded ESPORTS: MISS peak 6.1% dip -1.9% plan OPEN
 2026-12-08 21:19:12 graded MAGIC: MISS peak 2.3% dip -3.9% plan OPEN
@@ -251,3 +248,16 @@
 2026-12-18 05:11:50 instruments: 506, sample ['B-CKB_USDT', 'B-PLUME_USDT', 'B-NIL_USDT']
 2026-12-18 05:11:50 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.38, 'l': 3.104, 'v': 99984564.6556, 'ls': 3.161, 'pc': -5.075, 'mkt': 'NATGASUSDT', 'btST': 1797550908225, 'ctRT': 1797550908500, 'skw': 40, 'mp': 3.16054341, 'efr': 0, 'bmST': 1797550909204, 'cmRT': 1797550909605}
 2026-12-18 05:16:27 coins with usable candles: 505 of 506
+2026-12-18 11:09:39 instruments: 506, sample ['B-CATI_USDT', 'B-SCR_USDT', 'B-MINA_USDT']
+2026-12-18 11:09:40 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.336, 'l': 3.104, 'v': 98994541.4272, 'ls': 3.15, 'pc': -5.491, 'mkt': 'NATGASUSDT', 'btST': 1797572373862, 'ctRT': 1797572374505, 'skw': 27, 'mp': 3.14965062, 'efr': 0, 'bmST': 1797572379205, 'cmRT': 1797572379607}
+2026-12-18 11:14:28 coins with usable candles: 505 of 506
+2026-12-18 11:14:28 REAL PUMP O +76% (picked first: False)
+2026-12-18 11:14:28 REAL PUMP BLESS +77% (picked first: False)
+2026-12-18 11:14:28 graded SAGA: MISS peak 7.7% dip -0.8% plan OPEN
+2026-12-18 11:14:28 graded LPT: MISS peak 7.7% dip 2.7% plan OPEN
+2026-12-18 11:14:28 graded CAP: MISS peak 13.5% dip -1.2% plan STOP
+2026-12-18 11:14:28 graded JASMY: PARTIAL peak 17.6% dip 0.7% plan OPEN
+2026-12-18 11:14:28 graded CTR: MISS peak 5.9% dip 0.2% plan OPEN
+2026-12-18 11:14:28 graded KAS: MISS peak 4.7% dip -1.2% plan OPEN
+2026-12-18 11:14:28 graded MIRA: MISS peak 5.7% dip 0.9% plan OPEN
+2026-12-18 11:14:28 graded FARTCOIN: MISS peak 13.3% dip -1.3% plan OPEN
