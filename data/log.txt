@@ -1,16 +1,3 @@
-2026-12-08 21:19:12 graded ERA: MISS peak 4.1% dip -1.6% plan OPEN
-2026-12-08 21:19:12 graded MUBARAK: MISS peak 3.0% dip -2.1% plan OPEN
-2026-12-08 21:19:12 graded FHE: PARTIAL peak 22.1% dip -2.1% plan OPEN
-2026-12-08 21:19:12 graded A: MISS peak 3.3% dip -1.9% plan OPEN
-2026-12-09 07:27:29 instruments: 506, sample ['B-MTL_USDT', 'B-LIT_USDT', 'B-VET_USDT']
-2026-12-09 07:27:29 price sample B-NATGAS_USDT: {'fr': -0.00431195, 'h': 3.484, 'l': 3.353, 'v': 163150388.7381, 'ls': 3.376, 'pc': -0.735, 'mkt': 'NATGASUSDT', 'btST': 1796781433540, 'ctRT': 1796781434520, 'skw': 11, 'mp': 3.37616103, 'efr': -0.00195288, 'bmST': 1796781447650, 'cmRT': 17967814477
-2026-12-09 07:32:07 coins with usable candles: 506 of 506
-2026-12-09 07:32:07 REAL PUMP PORTAL +71% (picked first: False)
-2026-12-09 20:37:28 instruments: 506, sample ['B-ORDER_USDT', 'B-RENDER_USDT', 'B-TAC_USDT']
-2026-12-09 20:37:29 price sample B-NATGAS_USDT: {'fr': -0.005, 'h': 3.474, 'l': 3.309, 'v': 124914604.958, 'ls': 3.405, 'pc': -1.533, 'mkt': 'NATGASUSDT', 'btST': 1796828845616, 'ctRT': 1796828846536, 'skw': 32, 'mp': 3.405, 'efr': -0.005, 'bmST': 1796828848421, 'cmRT': 1796828848631}
-2026-12-09 20:42:20 coins with usable candles: 506 of 506
-2026-12-09 20:42:20 REAL PUMP IOTX +150% (picked first: False)
-2026-12-09 20:42:20 REAL PUMP EDEN +91% (picked first: False)
 2026-12-09 20:42:20 graded FF: MISS peak 14.4% dip -12.2% plan OPEN
 2026-12-09 20:42:20 graded KAITO: MISS peak 5.0% dip -1.7% plan OPEN
 2026-12-09 20:42:20 graded MOVR: MISS peak 0.7% dip -9.5% plan STOP
@@ -261,3 +248,17 @@
 2026-12-18 18:39:18 graded FLUID: MISS peak 4.2% dip -4.8% plan OPEN
 2026-12-18 18:39:18 graded YB: MISS peak 2.6% dip -2.2% plan OPEN
 2026-12-18 18:39:18 graded CHIP: MISS peak 1.9% dip -3.6% plan OPEN
+2026-12-18 23:43:08 instruments: 506, sample ['B-JOE_USDT', 'B-BLUR_USDT', 'B-AIOT_USDT']
+2026-12-18 23:43:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.175, 'l': 3.092, 'v': 77559976.6779, 'ls': 3.126, 'pc': 0, 'mkt': 'NATGASUSDT', 'btST': 1797617585181, 'ctRT': 1797617585512, 'skw': 29, 'mp': 3.12588587, 'efr': 0, 'bmST': 1797617587205, 'cmRT': 1797617587634}
+2026-12-18 23:47:20 coins with usable candles: 506 of 506
+2026-12-18 23:47:20 REAL PUMP LISTA +55% (picked first: False)
+2026-12-18 23:47:20 REAL PUMP EDEN +67% (picked first: False)
+2026-12-18 23:47:21 graded CLO: MISS peak 3.3% dip -4.7% plan OPEN
+2026-12-18 23:47:21 graded AIOT: MISS peak 10.5% dip 0.1% plan OPEN
+2026-12-18 23:47:21 graded OG: MISS peak 7.3% dip 0.4% plan OPEN
+2026-12-18 23:47:21 graded ESPORTS: MISS peak -0.4% dip -5.0% plan OPEN
+2026-12-18 23:47:21 graded M: MISS peak 9.2% dip -1.7% plan OPEN
+2026-12-18 23:47:21 graded LDO: MISS peak 2.5% dip -1.8% plan OPEN
+2026-12-18 23:47:21 graded NATGAS: MISS peak 1.3% dip -1.0% plan OPEN
+2026-12-18 23:47:21 graded SFP: MISS peak 2.5% dip -3.3% plan OPEN
+2026-12-18 23:47:21 review: learning data: 154 pumps, 2345 quiet samples; weights kept (test score old 0.60, new 0.61; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -23.0 -> -23.0)
