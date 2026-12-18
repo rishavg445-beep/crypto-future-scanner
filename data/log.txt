@@ -1,16 +1,3 @@
-2026-12-08 21:19:12 graded IN: MISS peak 3.2% dip -0.8% plan OPEN
-2026-12-08 21:19:12 graded ESPORTS: MISS peak 6.1% dip -1.9% plan OPEN
-2026-12-08 21:19:12 graded MAGIC: MISS peak 2.3% dip -3.9% plan OPEN
-2026-12-08 21:19:12 graded NATGAS: MISS peak 0.4% dip -0.2% plan STOP
-2026-12-08 21:19:12 graded BABY: MISS peak 3.9% dip 0.4% plan OPEN
-2026-12-08 21:19:12 graded PAXG: MISS peak 0.9% dip -0.5% plan OPEN
-2026-12-08 21:19:12 graded XAU: MISS peak 1.0% dip -0.6% plan OPEN
-2026-12-08 21:19:12 graded NOM: MISS peak 2.0% dip -4.0% plan OPEN
-2026-12-08 21:19:12 graded PHAROS: MISS peak 10.0% dip -0.1% plan OPEN
-2026-12-08 21:19:12 graded SAPIEN: MISS peak 11.2% dip -5.1% plan OPEN
-2026-12-08 21:19:12 graded THE: MISS peak 3.9% dip -3.2% plan OPEN
-2026-12-08 21:19:12 graded ARPA: MISS peak 4.9% dip -0.4% plan OPEN
-2026-12-08 21:19:12 graded ELSA: PARTIAL peak 19.4% dip -0.1% plan OPEN
 2026-12-08 21:19:12 graded ERA: MISS peak 4.1% dip -1.6% plan OPEN
 2026-12-08 21:19:12 graded MUBARAK: MISS peak 3.0% dip -2.1% plan OPEN
 2026-12-08 21:19:12 graded FHE: PARTIAL peak 22.1% dip -2.1% plan OPEN
@@ -261,3 +248,16 @@
 2026-12-18 11:14:28 graded KAS: MISS peak 4.7% dip -1.2% plan OPEN
 2026-12-18 11:14:28 graded MIRA: MISS peak 5.7% dip 0.9% plan OPEN
 2026-12-18 11:14:28 graded FARTCOIN: MISS peak 13.3% dip -1.3% plan OPEN
+2026-12-18 18:34:43 instruments: 506, sample ['B-HYPE_USDT', 'B-HOME_USDT', 'B-TAIKO_USDT']
+2026-12-18 18:34:44 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.247, 'l': 3.092, 'v': 99378652.0574, 'ls': 3.105, 'pc': -3.661, 'mkt': 'NATGASUSDT', 'btST': 1797599082794, 'ctRT': 1797599083533, 'skw': 10, 'mp': 3.10428382, 'efr': 0, 'bmST': 1797599083204, 'cmRT': 1797599083650}
+2026-12-18 18:39:18 coins with usable candles: 505 of 506
+2026-12-18 18:39:18 REAL PUMP TAKE +53% (picked first: False)
+2026-12-18 18:39:18 REAL PUMP STAR +52% (picked first: False)
+2026-12-18 18:39:18 graded COOKIE: MISS peak 7.3% dip -4.5% plan OPEN
+2026-12-18 18:39:18 graded SOON: MISS peak 6.5% dip -1.3% plan OPEN
+2026-12-18 18:39:18 graded HMSTR: MISS peak -0.3% dip -2.2% plan OPEN
+2026-12-18 18:39:18 graded DOGS: MISS peak 3.0% dip -3.8% plan OPEN
+2026-12-18 18:39:18 graded AVNT: MISS peak 3.8% dip -4.2% plan OPEN
+2026-12-18 18:39:18 graded FLUID: MISS peak 4.2% dip -4.8% plan OPEN
+2026-12-18 18:39:18 graded YB: MISS peak 2.6% dip -2.2% plan OPEN
+2026-12-18 18:39:18 graded CHIP: MISS peak 1.9% dip -3.6% plan OPEN
