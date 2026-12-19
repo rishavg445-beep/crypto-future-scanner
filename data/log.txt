@@ -1,11 +1,3 @@
-2026-12-10 11:24:06 graded Q: MISS peak 0.8% dip -4.4% plan OPEN
-2026-12-10 11:24:06 graded FRAX: MISS peak 6.1% dip -1.6% plan OPEN
-2026-12-10 11:24:06 graded ZETA: MISS peak 11.7% dip -7.9% plan OPEN
-2026-12-10 11:24:06 graded FLUID: MISS peak 1.9% dip -3.5% plan OPEN
-2026-12-10 11:24:06 graded FET: MISS peak 2.2% dip -10.0% plan STOP
-2026-12-10 11:24:06 graded OPEN: MISS peak 4.6% dip -1.1% plan OPEN
-2026-12-11 04:42:05 instruments: 508, sample ['B-SKR_USDT', 'B-SQD_USDT', 'B-BIRB_USDT']
-2026-12-11 04:42:05 price sample B-NATGAS_USDT: {'fr': -0.005, 'h': 3.553, 'l': 3.278, 'v': 126080181.6583, 'ls': 3.537, 'pc': 3.877, 'mkt': 'NATGASUSDT', 'btST': 1796944322217, 'ctRT': 1796944322543, 'skw': 4, 'mp': 3.537, 'efr': -0.005, 'bmST': 1796944323736, 'cmRT': 1796944323862}
 2026-12-11 04:47:21 coins with usable candles: 506 of 508
 2026-12-11 04:47:21 REAL PUMP UMA +73% (picked first: False)
 2026-12-11 04:47:21 REAL PUMP POWER +159% (picked first: False)
@@ -256,3 +248,15 @@
 2026-12-19 07:01:01 graded GRIFFAIN: MISS peak 3.9% dip -1.7% plan OPEN
 2026-12-19 07:01:01 graded DRIFT: PARTIAL peak 22.0% dip -0.1% plan OPEN
 2026-12-19 07:01:01 graded AERO: MISS peak 6.6% dip -1.4% plan OPEN
+2026-12-19 13:40:45 instruments: 506, sample ['B-MAV_USDT', 'B-XVG_USDT', 'B-YGG_USDT']
+2026-12-19 13:40:45 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.154, 'l': 3.097, 'v': 65848563.2809, 'ls': 3.122, 'pc': 0.321, 'mkt': 'NATGASUSDT', 'btST': 1797667811035, 'ctRT': 1797667811504, 'skw': 31, 'mp': 3.12152182, 'efr': 0, 'bmST': 1797667844204, 'cmRT': 1797667844652}
+2026-12-19 13:45:34 coins with usable candles: 506 of 506
+2026-12-19 13:45:34 graded NMR: MISS peak 5.1% dip -2.3% plan OPEN
+2026-12-19 13:45:34 graded BAN: PARTIAL peak 17.2% dip -0.4% plan OPEN
+2026-12-19 13:45:34 graded BEAMX: PARTIAL peak 19.1% dip -1.7% plan OPEN
+2026-12-19 13:45:34 graded STAR: PARTIAL peak 32.7% dip -1.8% plan OPEN
+2026-12-19 13:45:34 graded XPIN: MISS peak 11.2% dip -1.2% plan OPEN
+2026-12-19 13:45:34 graded IO: MISS peak 5.1% dip -3.1% plan OPEN
+2026-12-19 13:45:34 graded SPELL: MISS peak 12.1% dip -2.3% plan OPEN
+2026-12-19 13:45:34 graded SONIC: MISS peak 4.8% dip -1.9% plan OPEN
+2026-12-19 13:45:34 graded BTW: MISS peak 4.8% dip -6.7% plan OPEN
