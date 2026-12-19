@@ -1,15 +1,3 @@
-2026-12-10 11:24:06 graded NMR: PARTIAL peak 15.6% dip -4.4% plan OPEN
-2026-12-10 11:24:06 graded LPT: MISS peak 3.2% dip -1.3% plan OPEN
-2026-12-10 11:24:06 graded SOMI: MISS peak 7.2% dip -0.9% plan OPEN
-2026-12-10 11:24:06 graded LINEA: MISS peak 1.1% dip -7.2% plan OPEN
-2026-12-10 11:24:06 graded PROVE: MISS peak 5.0% dip -0.2% plan OPEN
-2026-12-10 11:24:06 graded APR: MISS peak 9.5% dip -2.4% plan OPEN
-2026-12-10 11:24:06 graded NATGAS: MISS peak 0.5% dip -1.1% plan OPEN
-2026-12-10 11:24:06 graded SAGA: PARTIAL peak 23.8% dip -2.4% plan OPEN
-2026-12-10 11:24:06 graded SAPIEN: PARTIAL peak 20.0% dip -2.9% plan OPEN
-2026-12-10 11:24:06 graded KAT: PARTIAL peak 31.6% dip -1.0% plan OPEN
-2026-12-10 11:24:06 graded BMT: MISS peak 13.2% dip -1.3% plan OPEN
-2026-12-10 11:24:06 graded BSV: MISS peak 1.8% dip -0.8% plan OPEN
 2026-12-10 11:24:06 graded Q: MISS peak 0.8% dip -4.4% plan OPEN
 2026-12-10 11:24:06 graded FRAX: MISS peak 6.1% dip -1.6% plan OPEN
 2026-12-10 11:24:06 graded ZETA: MISS peak 11.7% dip -7.9% plan OPEN
@@ -260,3 +248,11 @@
 2026-12-19 03:48:25 graded BEAT: MISS peak 6.0% dip -1.2% plan OPEN
 2026-12-19 03:48:25 graded ONE: MISS peak 13.9% dip -2.3% plan OPEN
 2026-12-19 03:48:25 graded JELLYJELLY: MISS peak 10.8% dip -7.9% plan OPEN
+2026-12-19 06:56:10 instruments: 506, sample ['B-UNI_USDT', 'B-4_USDT', 'B-BEAT_USDT']
+2026-12-19 06:56:11 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.164, 'l': 3.092, 'v': 77354479.0984, 'ls': 3.125, 'pc': -1.17, 'mkt': 'NATGASUSDT', 'btST': 1797643563375, 'ctRT': 1797643564511, 'skw': 43, 'mp': 3.1243344, 'efr': 0, 'bmST': 1797643570204, 'cmRT': 1797643570626}
+2026-12-19 07:01:01 coins with usable candles: 506 of 506
+2026-12-19 07:01:01 graded BLESS: PARTIAL peak 42.1% dip -0.3% plan OPEN
+2026-12-19 07:01:01 graded SKY: MISS peak 0.9% dip -1.3% plan OPEN
+2026-12-19 07:01:01 graded GRIFFAIN: MISS peak 3.9% dip -1.7% plan OPEN
+2026-12-19 07:01:01 graded DRIFT: PARTIAL peak 22.0% dip -0.1% plan OPEN
+2026-12-19 07:01:01 graded AERO: MISS peak 6.6% dip -1.4% plan OPEN
