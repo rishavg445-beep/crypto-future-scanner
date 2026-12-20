@@ -1,15 +1,3 @@
-2026-12-13 15:40:08 graded UB: MISS peak 8.2% dip -14.0% plan OPEN
-2026-12-13 15:40:08 graded CLO: MISS peak 2.9% dip -1.2% plan OPEN
-2026-12-13 15:40:08 graded SANTOS: MISS peak 13.1% dip -0.6% plan OPEN
-2026-12-13 15:40:08 graded HIVE: MISS peak 4.7% dip -1.2% plan OPEN
-2026-12-13 15:40:08 graded T: MISS peak 2.4% dip -0.6% plan OPEN
-2026-12-13 15:40:08 graded ROBO: MISS peak 4.3% dip -2.5% plan OPEN
-2026-12-14 07:32:12 instruments: 510, sample ['B-STX_USDT', 'B-ID_USDT', 'B-ARB_USDT']
-2026-12-14 07:32:12 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.409, 'l': 3.336, 'v': 16050040.2483, 'ls': 3.357, 'pc': -0.71, 'mkt': 'NATGASUSDT', 'btST': 1797213721680, 'ctRT': 1797213722507, 'skw': 39, 'mp': 3.35648823, 'efr': 0, 'bmST': 1797213731735, 'cmRT': 1797213731843}
-2026-12-14 07:37:12 coins with usable candles: 509 of 510
-2026-12-14 07:37:12 REAL PUMP INIT +58% (picked first: False)
-2026-12-14 07:37:12 REAL PUMP SKYAI +51% (picked first: False)
-2026-12-14 07:37:12 REAL PUMP TAIKO +95% (picked first: False)
 2026-12-14 07:37:12 REAL PUMP EDEN +96% (picked first: False)
 2026-12-14 07:37:13 graded TNSR: PARTIAL peak 34.9% dip -0.8% plan OPEN
 2026-12-14 07:37:13 graded MON: MISS peak -0.4% dip -4.3% plan OPEN
@@ -260,3 +248,18 @@
 2026-12-21 01:01:17 graded XTZ: MISS peak 1.1% dip -0.5% plan OPEN
 2026-12-21 01:01:17 graded SFP: MISS peak 1.7% dip -1.5% plan OPEN
 2026-12-21 01:01:17 graded AR: MISS peak 4.5% dip -2.7% plan OPEN
+2026-12-21 05:12:56 instruments: 506, sample ['B-MOCA_USDT', 'B-ALCH_USDT', 'B-LIGHT_USDT']
+2026-12-21 05:12:57 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.153, 'l': 3.082, 'v': 9895186.582, 'ls': 3.088, 'pc': -1.342, 'mkt': 'NATGASUSDT', 'btST': 1797810170938, 'ctRT': 1797810171519, 'skw': 37, 'mp': 3.08762636, 'efr': 0, 'bmST': 1797810176204, 'cmRT': 1797810176581}
+2026-12-21 05:17:05 coins with usable candles: 506 of 506
+2026-12-21 05:17:05 graded APR: PARTIAL peak 19.3% dip -6.2% plan OPEN
+2026-12-21 05:17:05 graded GRIFFAIN: PARTIAL peak 17.6% dip -1.7% plan OPEN
+2026-12-21 05:17:05 graded INIT: MISS peak 11.6% dip -27.9% plan OPEN
+2026-12-21 05:17:05 graded API3: MISS peak 2.6% dip 0.8% plan OPEN
+2026-12-21 05:17:05 graded FHE: MISS peak 6.4% dip -8.0% plan OPEN
+2026-12-21 05:17:05 graded VET: MISS peak 14.7% dip -2.1% plan OPEN
+2026-12-21 05:17:05 graded SONIC: MISS peak 5.3% dip -5.8% plan OPEN
+2026-12-21 05:17:05 graded SOMI: MISS peak 0.0% dip -3.4% plan STOP
+2026-12-21 05:17:05 graded BARD: MISS peak 11.7% dip 0.1% plan OPEN
+2026-12-21 05:17:05 graded MMT: MISS peak 10.3% dip -0.9% plan OPEN
+2026-12-21 05:17:05 graded GENIUS: MISS peak 0.7% dip 0.1% plan STOP
+2026-12-21 05:17:05 graded CTR: PARTIAL peak 16.3% dip -4.4% plan OPEN
