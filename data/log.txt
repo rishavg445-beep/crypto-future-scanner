@@ -1,15 +1,3 @@
-2026-12-12 11:33:04 graded NOT: MISS peak 6.5% dip -1.2% plan OPEN
-2026-12-12 11:33:04 graded SIREN: MISS peak 6.0% dip -0.1% plan OPEN
-2026-12-13 04:00:43 instruments: 510, sample ['B-GLM_USDT', 'B-XRP_USDT', 'B-ETC_USDT']
-2026-12-13 04:00:43 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.448, 'l': 3.351, 'v': 16761703.4053, 'ls': 3.39, 'pc': -1.137, 'mkt': 'NATGASUSDT', 'btST': 1797114622577, 'ctRT': 1797114623549, 'skw': 2, 'mp': 3.39, 'efr': 0, 'bmST': 1797114642736, 'cmRT': 1797114642844}
-2026-12-13 04:05:01 coins with usable candles: 508 of 510
-2026-12-13 04:05:01 REAL PUMP DYM +57% (picked first: False)
-2026-12-13 04:05:01 graded BABY: MISS peak 5.8% dip 1.3% plan OPEN
-2026-12-13 04:05:01 graded BLUR: MISS peak 4.7% dip -0.2% plan OPEN
-2026-12-13 04:05:01 graded BREV: MISS peak 4.0% dip -1.7% plan OPEN
-2026-12-13 04:05:01 graded BERA: MISS peak 7.4% dip -2.2% plan OPEN
-2026-12-13 04:05:01 graded SOLV: MISS peak 2.9% dip -4.1% plan OPEN
-2026-12-13 04:05:01 graded GPS: MISS peak 4.5% dip -2.7% plan OPEN
 2026-12-13 04:05:01 graded DIA: MISS peak -0.4% dip -3.2% plan OPEN
 2026-12-13 04:05:01 graded MAV: MISS peak 2.6% dip -4.1% plan OPEN
 2026-12-13 04:05:01 graded OPN: MISS peak 2.9% dip -3.3% plan OPEN
@@ -260,3 +248,15 @@
 2026-12-20 14:03:00 graded B2: MISS peak 1.0% dip -0.6% plan OPEN
 2026-12-20 14:03:00 graded XNY: MISS peak 1.3% dip 0.0% plan STOP
 2026-12-20 14:03:00 graded CHILLGUY: MISS peak 2.3% dip -0.7% plan OPEN
+2026-12-20 20:50:16 instruments: 506, sample ['B-H_USDT', 'B-CROSS_USDT', 'B-B_USDT']
+2026-12-20 20:50:16 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.148, 'l': 3.096, 'v': 4384383.258, 'ls': 3.142, 'pc': 0.576, 'mkt': 'NATGASUSDT', 'btST': 1797779990087, 'ctRT': 1797779990528, 'skw': 46, 'mp': 3.14151205, 'efr': 0, 'bmST': 1797780015204, 'cmRT': 1797780015647}
+2026-12-20 20:54:22 coins with usable candles: 506 of 506
+2026-12-20 20:54:22 REAL PUMP SKYAI +76% (picked first: False)
+2026-12-20 20:54:22 graded SOON: MISS peak 1.4% dip -1.2% plan OPEN
+2026-12-20 20:54:22 graded AWE: MISS peak 0.7% dip -1.1% plan OPEN
+2026-12-20 20:54:22 graded HANA: PARTIAL peak 21.3% dip 0.6% plan OPEN
+2026-12-20 20:54:22 graded AVA: MISS peak 2.9% dip -3.5% plan OPEN
+2026-12-20 20:54:22 graded MORPHO: MISS peak 6.1% dip -0.3% plan OPEN
+2026-12-20 20:54:22 graded IRYS: MISS peak 10.3% dip -2.4% plan OPEN
+2026-12-20 20:54:22 graded TRUST: MISS peak 5.5% dip -2.8% plan OPEN
+2026-12-20 20:54:22 graded NIGHT: MISS peak 1.9% dip 0.1% plan OPEN
