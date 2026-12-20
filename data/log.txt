@@ -1,13 +1,3 @@
-2026-12-11 17:43:15 graded EDGE: MISS peak 0.5% dip -1.5% plan OPEN
-2026-12-11 17:43:15 graded AGLD: MISS peak 6.2% dip -0.8% plan OPEN
-2026-12-11 17:43:15 graded KAT: MISS peak 0.2% dip -2.7% plan OPEN
-2026-12-11 17:43:15 graded SUSHI: MISS peak 3.4% dip -0.8% plan OPEN
-2026-12-11 17:43:15 graded CHIP: MISS peak 0.7% dip -2.9% plan STOP
-2026-12-11 17:43:15 graded BIO: MISS peak 1.3% dip -0.2% plan OPEN
-2026-12-11 17:43:15 graded BULLA: MISS peak 8.8% dip -9.1% plan OPEN
-2026-12-11 17:43:15 graded RIF: MISS peak 0.8% dip -1.8% plan OPEN
-2026-12-11 17:43:15 graded KOMA: MISS peak 5.4% dip -7.5% plan OPEN
-2026-12-11 17:43:15 graded SXT: MISS peak 3.4% dip -1.6% plan OPEN
 2026-12-12 11:28:56 instruments: 509, sample ['B-HAEDAL_USDT', 'B-G_USDT', 'B-EIGEN_USDT']
 2026-12-12 11:28:57 price sample B-NATGAS_USDT: {'fr': -1.962e-05, 'h': 3.553, 'l': 3.373, 'v': 134968087.9969, 'ls': 3.376, 'pc': -3.9, 'mkt': 'NATGASUSDT', 'btST': 1797055121537, 'ctRT': 1797055122534, 'skw': 6, 'mp': 3.37696701, 'efr': 0, 'bmST': 1797055135735, 'cmRT': 1797055135869}
 2026-12-12 11:33:04 coins with usable candles: 506 of 509
@@ -258,3 +248,14 @@
 2026-12-20 03:57:07 graded ACU: MISS peak -0.0% dip -1.2% plan OPEN
 2026-12-20 03:57:07 graded IOTA: MISS peak 7.0% dip 0.6% plan OPEN
 2026-12-20 03:57:07 graded SNX: MISS peak 2.9% dip -1.0% plan OPEN
+2026-12-20 07:31:30 instruments: 506, sample ['B-ORDER_USDT', 'B-BMT_USDT', 'B-BTW_USDT']
+2026-12-20 07:31:31 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.135, 'l': 3.114, 'v': 3278611.9989, 'ls': 3.128, 'pc': 0.192, 'mkt': 'NATGASUSDT', 'btST': 1797732040874, 'ctRT': 1797732041525, 'skw': 23, 'mp': 3.12848399, 'efr': 0, 'bmST': 1797732089204, 'cmRT': 1797732089624}
+2026-12-20 07:36:28 coins with usable candles: 506 of 506
+2026-12-20 07:36:29 graded GALA: MISS peak 2.1% dip -6.3% plan OPEN
+2026-12-20 07:36:29 graded VIRTUAL: MISS peak 8.3% dip -1.0% plan OPEN
+2026-12-20 07:36:29 graded GENIUS: MISS peak 2.8% dip -2.5% plan OPEN
+2026-12-20 07:36:29 graded MMT: PARTIAL peak 48.8% dip -2.8% plan OPEN
+2026-12-20 07:36:29 graded COW: MISS peak 2.4% dip -1.6% plan OPEN
+2026-12-20 07:36:29 graded MET: MISS peak 5.2% dip -1.0% plan OPEN
+2026-12-20 07:36:29 graded JCT: MISS peak 4.3% dip -1.4% plan OPEN
+2026-12-20 07:36:29 graded XAN: MISS peak 2.0% dip -0.5% plan OPEN
