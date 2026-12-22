@@ -1,14 +1,3 @@
-2026-12-16 12:38:15 graded TOWNS: MISS peak 6.9% dip -11.4% plan OPEN
-2026-12-16 12:38:15 graded SCR: PARTIAL peak 20.4% dip -8.2% plan STOP
-2026-12-16 12:38:15 graded USUAL: MISS peak 6.7% dip -2.8% plan OPEN
-2026-12-16 12:38:15 graded CHR: MISS peak -1.3% dip -3.7% plan OPEN
-2026-12-16 23:38:46 instruments: 508, sample ['B-LAB_USDT', 'B-BANANAS31_USDT', 'B-TURTLE_USDT']
-2026-12-16 23:38:46 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.451, 'l': 3.31, 'v': 76386195.1661, 'ls': 3.328, 'pc': -0.09, 'mkt': 'NATGASUSDT', 'btST': 1797444517756, 'ctRT': 1797444518511, 'skw': 8, 'mp': 3.32772166, 'efr': 0, 'bmST': 1797444525204, 'cmRT': 1797444525658}
-2026-12-16 23:43:24 coins with usable candles: 507 of 508
-2026-12-16 23:43:24 REAL PUMP CLO +136% (picked first: False)
-2026-12-16 23:43:24 REAL PUMP LYN +74% (picked first: False)
-2026-12-16 23:43:24 graded BANK: MISS peak 8.1% dip -10.1% plan OPEN
-2026-12-16 23:43:24 graded IDOL: PARTIAL peak 19.9% dip -8.8% plan OPEN
 2026-12-16 23:43:24 graded ZIL: MISS peak 3.9% dip -11.7% plan OPEN
 2026-12-16 23:43:25 graded CHILLGUY: MISS peak 1.6% dip -8.5% plan STOP
 2026-12-16 23:43:25 graded MEME: MISS peak 2.6% dip -3.4% plan OPEN
@@ -259,3 +248,11 @@
 2026-12-22 09:33:30 graded FOGO: MISS peak 13.4% dip -6.0% plan OPEN
 2026-12-22 09:33:30 graded CHILLGUY: MISS peak 0.5% dip -5.0% plan OPEN
 2026-12-22 09:33:30 graded TWT: MISS peak 4.9% dip -1.3% plan OPEN
+2026-12-22 17:20:45 instruments: 506, sample ['B-BTW_USDT', 'B-ARIA_USDT', 'B-ARX_USDT']
+2026-12-22 17:20:46 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.252, 'l': 3.051, 'v': 116801272.0379, 'ls': 3.244, 'pc': 4.747, 'mkt': 'NATGASUSDT', 'btST': 1797940244586, 'ctRT': 1797940245572, 'skw': 55, 'mp': 3.24438511, 'efr': 0, 'bmST': 1797940244824, 'cmRT': 1797940244939}
+2026-12-22 17:25:23 coins with usable candles: 506 of 506
+2026-12-22 17:25:23 REAL PUMP SKYAI +148% (picked first: False)
+2026-12-22 17:25:23 REAL PUMP BMT +57% (picked first: False)
+2026-12-22 17:25:23 graded BLUR: MISS peak 0.1% dip -5.4% plan STOP
+2026-12-22 17:25:23 graded BIGTIME: MISS peak 2.5% dip -1.3% plan STOP
+2026-12-22 17:25:23 graded CELR: MISS peak 1.6% dip -1.8% plan OPEN
