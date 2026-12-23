@@ -1,15 +1,3 @@
-2026-12-18 11:14:28 coins with usable candles: 505 of 506
-2026-12-18 11:14:28 REAL PUMP O +76% (picked first: False)
-2026-12-18 11:14:28 REAL PUMP BLESS +77% (picked first: False)
-2026-12-18 11:14:28 graded SAGA: MISS peak 7.7% dip -0.8% plan OPEN
-2026-12-18 11:14:28 graded LPT: MISS peak 7.7% dip 2.7% plan OPEN
-2026-12-18 11:14:28 graded CAP: MISS peak 13.5% dip -1.2% plan STOP
-2026-12-18 11:14:28 graded JASMY: PARTIAL peak 17.6% dip 0.7% plan OPEN
-2026-12-18 11:14:28 graded CTR: MISS peak 5.9% dip 0.2% plan OPEN
-2026-12-18 11:14:28 graded KAS: MISS peak 4.7% dip -1.2% plan OPEN
-2026-12-18 11:14:28 graded MIRA: MISS peak 5.7% dip 0.9% plan OPEN
-2026-12-18 11:14:28 graded FARTCOIN: MISS peak 13.3% dip -1.3% plan OPEN
-2026-12-18 18:34:43 instruments: 506, sample ['B-HYPE_USDT', 'B-HOME_USDT', 'B-TAIKO_USDT']
 2026-12-18 18:34:44 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.247, 'l': 3.092, 'v': 99378652.0574, 'ls': 3.105, 'pc': -3.661, 'mkt': 'NATGASUSDT', 'btST': 1797599082794, 'ctRT': 1797599083533, 'skw': 10, 'mp': 3.10428382, 'efr': 0, 'bmST': 1797599083204, 'cmRT': 1797599083650}
 2026-12-18 18:39:18 coins with usable candles: 505 of 506
 2026-12-18 18:39:18 REAL PUMP TAKE +53% (picked first: False)
@@ -260,3 +248,16 @@
 2026-12-23 21:27:31 graded FORM: MISS peak 4.9% dip -7.8% plan OPEN
 2026-12-23 21:27:31 graded ZKC: MISS peak 11.8% dip -0.5% plan OPEN
 2026-12-23 21:27:31 graded STO: MISS peak 5.6% dip -7.1% plan OPEN
+2026-12-24 02:55:00 instruments: 506, sample ['B-JST_USDT', 'B-HAEDAL_USDT', 'B-BSV_USDT']
+2026-12-24 02:55:00 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.219, 'l': 3.143, 'v': 48076589.4164, 'ls': 3.194, 'pc': 0.409, 'mkt': 'NATGASUSDT', 'btST': 1798061082286, 'ctRT': 1798061083514, 'skw': 2, 'mp': 3.19460527, 'efr': 0, 'bmST': 1798061099824, 'cmRT': 1798061099936}
+2026-12-24 02:59:37 coins with usable candles: 506 of 506
+2026-12-24 02:59:37 REAL PUMP Q +51% (picked first: False)
+2026-12-24 02:59:37 graded MIRA: MISS peak 3.4% dip 0.4% plan OPEN
+2026-12-24 02:59:37 graded C98: MISS peak 5.4% dip -0.4% plan OPEN
+2026-12-24 02:59:37 graded LAYER: MISS peak 7.6% dip 0.4% plan OPEN
+2026-12-24 02:59:37 graded MEME: MISS peak 4.7% dip -4.5% plan OPEN
+2026-12-24 02:59:37 graded TURBO: MISS peak 8.0% dip 1.3% plan OPEN
+2026-12-24 02:59:37 graded ZORA: MISS peak 3.4% dip 0.3% plan OPEN
+2026-12-24 02:59:37 graded GALA: MISS peak 11.3% dip -1.1% plan OPEN
+2026-12-24 02:59:37 graded ACE: MISS peak 3.9% dip 0.2% plan OPEN
+2026-12-24 02:59:37 graded C: PARTIAL peak 20.6% dip 0.8% plan OPEN
