@@ -1,15 +1,3 @@
-2026-12-19 03:48:25 coins with usable candles: 506 of 506
-2026-12-19 03:48:25 REAL PUMP MMT +52% (picked first: False)
-2026-12-19 03:48:25 graded FIL: MISS peak 1.6% dip -0.3% plan OPEN
-2026-12-19 03:48:25 graded EIGEN: MISS peak 3.6% dip -6.1% plan OPEN
-2026-12-19 03:48:25 graded WLD: MISS peak 2.7% dip -4.1% plan OPEN
-2026-12-19 03:48:25 graded ZIL: PARTIAL peak 21.9% dip -1.3% plan OPEN
-2026-12-19 03:48:25 graded PROM: MISS peak 7.6% dip -3.1% plan OPEN
-2026-12-19 03:48:25 graded BEAT: MISS peak 6.0% dip -1.2% plan OPEN
-2026-12-19 03:48:25 graded ONE: MISS peak 13.9% dip -2.3% plan OPEN
-2026-12-19 03:48:25 graded JELLYJELLY: MISS peak 10.8% dip -7.9% plan OPEN
-2026-12-19 06:56:10 instruments: 506, sample ['B-UNI_USDT', 'B-4_USDT', 'B-BEAT_USDT']
-2026-12-19 06:56:11 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.164, 'l': 3.092, 'v': 77354479.0984, 'ls': 3.125, 'pc': -1.17, 'mkt': 'NATGASUSDT', 'btST': 1797643563375, 'ctRT': 1797643564511, 'skw': 43, 'mp': 3.1243344, 'efr': 0, 'bmST': 1797643570204, 'cmRT': 1797643570626}
 2026-12-19 07:01:01 coins with usable candles: 506 of 506
 2026-12-19 07:01:01 graded BLESS: PARTIAL peak 42.1% dip -0.3% plan OPEN
 2026-12-19 07:01:01 graded SKY: MISS peak 0.9% dip -1.3% plan OPEN
@@ -260,3 +248,16 @@
 2026-12-24 16:18:02 graded ARK: MISS peak 4.1% dip -0.6% plan OPEN
 2026-12-24 16:18:02 graded AGT: MISS peak 11.6% dip -6.1% plan OPEN
 2026-12-24 16:18:02 graded WET: MISS peak 10.7% dip -0.5% plan OPEN
+2026-12-24 23:20:13 instruments: 506, sample ['B-XMR_USDT', 'B-SKR_USDT', 'B-ZEC_USDT']
+2026-12-24 23:20:15 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.2, 'l': 3.061, 'v': 58156700.063, 'ls': 3.124, 'pc': -1.295, 'mkt': 'NATGASUSDT', 'btST': 1798134610882, 'ctRT': 1798134611541, 'skw': 9, 'mp': 3.124, 'efr': 0, 'bmST': 1798134613824, 'cmRT': 1798134613950}
+2026-12-24 23:24:59 coins with usable candles: 506 of 506
+2026-12-24 23:24:59 graded OPG: MISS peak 14.8% dip -1.8% plan OPEN
+2026-12-24 23:24:59 graded RVN: MISS peak 7.4% dip -3.6% plan OPEN
+2026-12-24 23:24:59 graded SLP: MISS peak 7.0% dip -0.4% plan OPEN
+2026-12-24 23:24:59 graded AVAAI: MISS peak 2.7% dip -1.0% plan OPEN
+2026-12-24 23:24:59 graded AZTEC: MISS peak 5.6% dip -0.1% plan OPEN
+2026-12-24 23:24:59 graded BROCCOLI714: MISS peak 7.1% dip -1.7% plan OPEN
+2026-12-24 23:24:59 graded YGG: MISS peak 2.0% dip -2.1% plan OPEN
+2026-12-24 23:24:59 graded BSB: MISS peak 8.2% dip -0.1% plan OPEN
+2026-12-24 23:24:59 graded BANANA: MISS peak 0.8% dip -6.6% plan OPEN
+2026-12-24 23:25:00 review: learning data: 170 pumps, 2500 quiet samples; weights kept (test score old 0.60, new 0.61; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -35.0 -> -35.0)
