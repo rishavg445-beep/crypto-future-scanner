@@ -1,16 +1,3 @@
-2026-12-18 18:34:44 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.247, 'l': 3.092, 'v': 99378652.0574, 'ls': 3.105, 'pc': -3.661, 'mkt': 'NATGASUSDT', 'btST': 1797599082794, 'ctRT': 1797599083533, 'skw': 10, 'mp': 3.10428382, 'efr': 0, 'bmST': 1797599083204, 'cmRT': 1797599083650}
-2026-12-18 18:39:18 coins with usable candles: 505 of 506
-2026-12-18 18:39:18 REAL PUMP TAKE +53% (picked first: False)
-2026-12-18 18:39:18 REAL PUMP STAR +52% (picked first: False)
-2026-12-18 18:39:18 graded COOKIE: MISS peak 7.3% dip -4.5% plan OPEN
-2026-12-18 18:39:18 graded SOON: MISS peak 6.5% dip -1.3% plan OPEN
-2026-12-18 18:39:18 graded HMSTR: MISS peak -0.3% dip -2.2% plan OPEN
-2026-12-18 18:39:18 graded DOGS: MISS peak 3.0% dip -3.8% plan OPEN
-2026-12-18 18:39:18 graded AVNT: MISS peak 3.8% dip -4.2% plan OPEN
-2026-12-18 18:39:18 graded FLUID: MISS peak 4.2% dip -4.8% plan OPEN
-2026-12-18 18:39:18 graded YB: MISS peak 2.6% dip -2.2% plan OPEN
-2026-12-18 18:39:18 graded CHIP: MISS peak 1.9% dip -3.6% plan OPEN
-2026-12-18 23:43:08 instruments: 506, sample ['B-JOE_USDT', 'B-BLUR_USDT', 'B-AIOT_USDT']
 2026-12-18 23:43:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.175, 'l': 3.092, 'v': 77559976.6779, 'ls': 3.126, 'pc': 0, 'mkt': 'NATGASUSDT', 'btST': 1797617585181, 'ctRT': 1797617585512, 'skw': 29, 'mp': 3.12588587, 'efr': 0, 'bmST': 1797617587205, 'cmRT': 1797617587634}
 2026-12-18 23:47:20 coins with usable candles: 506 of 506
 2026-12-18 23:47:20 REAL PUMP LISTA +55% (picked first: False)
@@ -261,3 +248,18 @@
 2026-12-24 02:59:37 graded GALA: MISS peak 11.3% dip -1.1% plan OPEN
 2026-12-24 02:59:37 graded ACE: MISS peak 3.9% dip 0.2% plan OPEN
 2026-12-24 02:59:37 graded C: PARTIAL peak 20.6% dip 0.8% plan OPEN
+2026-12-24 08:17:52 instruments: 506, sample ['B-ENA_USDT', 'B-MERL_USDT', 'B-W_USDT']
+2026-12-24 08:17:52 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.219, 'l': 3.143, 'v': 44110861.2279, 'ls': 3.153, 'pc': 0.095, 'mkt': 'NATGASUSDT', 'btST': 1798080465022, 'ctRT': 1798080465544, 'skw': 5, 'mp': 3.15231121, 'efr': 0, 'bmST': 1798080470824, 'cmRT': 1798080470952}
+2026-12-24 08:22:03 coins with usable candles: 506 of 506
+2026-12-24 08:22:03 REAL PUMP BTW +68% (picked first: False)
+2026-12-24 08:22:03 REAL PUMP GRIFFAIN +54% (picked first: False)
+2026-12-24 08:22:03 graded TOWNS: PARTIAL peak 36.4% dip -2.4% plan OPEN
+2026-12-24 08:22:03 graded BSV: MISS peak 1.1% dip -2.9% plan OPEN
+2026-12-24 08:22:03 graded 1000XEC: MISS peak 0.1% dip -2.5% plan OPEN
+2026-12-24 08:22:03 graded CHZ: MISS peak 3.3% dip -0.6% plan OPEN
+2026-12-24 08:22:03 graded KAS: MISS peak 4.5% dip -2.3% plan OPEN
+2026-12-24 08:22:03 graded COOKIE: MISS peak 2.1% dip -1.9% plan OPEN
+2026-12-24 08:22:03 graded DASH: MISS peak -0.3% dip -1.9% plan OPEN
+2026-12-24 08:22:03 graded SOMI: MISS peak 13.5% dip -1.1% plan OPEN
+2026-12-24 08:22:03 graded MINA: MISS peak 0.7% dip -1.0% plan OPEN
+2026-12-24 08:22:03 graded ZEN: MISS peak 0.1% dip -1.0% plan OPEN
