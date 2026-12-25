@@ -1,6 +1,3 @@
-2026-12-19 19:58:24 graded ARX: PARTIAL peak 26.0% dip 0.9% plan OPEN
-2026-12-19 19:58:24 graded CVC: MISS peak 9.1% dip 0.4% plan OPEN
-2026-12-19 19:58:24 graded PARTI: MISS peak 8.4% dip -2.4% plan OPEN
 2026-12-20 00:41:08 instruments: 506, sample ['B-FIGHT_USDT', 'B-1000CAT_USDT', 'B-GOAT_USDT']
 2026-12-20 00:41:09 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.142, 'l': 3.11, 'v': 12271259.5995, 'ls': 3.131, 'pc': 0.16, 'mkt': 'NATGASUSDT', 'btST': 1797707464226, 'ctRT': 1797707464529, 'skw': 23, 'mp': 3.1305552, 'efr': 0, 'bmST': 1797707468204, 'cmRT': 1797707468597}
 2026-12-20 00:45:50 coins with usable candles: 506 of 506
@@ -251,3 +248,16 @@
 2026-12-25 08:44:11 instruments: 506, sample ['B-WAXP_USDT', 'B-QNT_USDT', 'B-MINA_USDT']
 2026-12-25 08:44:11 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.186, 'l': 3.061, 'v': 50818324.6839, 'ls': 3.09, 'pc': -1.874, 'mkt': 'NATGASUSDT', 'btST': 1798168418948, 'ctRT': 1798168419558, 'skw': 20, 'mp': 3.09047969, 'efr': 0, 'bmST': 1798168450824, 'cmRT': 1798168450953}
 2026-12-25 08:48:46 coins with usable candles: 506 of 506
+2026-12-25 16:22:26 instruments: 506, sample ['B-ZBT_USDT', 'B-BLUAI_USDT', 'B-ALPINE_USDT']
+2026-12-25 16:22:26 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.139, 'l': 3.061, 'v': 37532761.3748, 'ls': 3.102, 'pc': -0.064, 'mkt': 'NATGASUSDT', 'btST': 1798195918177, 'ctRT': 1798195918513, 'skw': 8, 'mp': 3.1015801, 'efr': 0, 'bmST': 1798195944823, 'cmRT': 1798195944938}
+2026-12-25 16:26:39 coins with usable candles: 506 of 506
+2026-12-25 16:26:39 REAL PUMP ESPORTS +69% (picked first: True)
+2026-12-25 16:26:39 graded Q: MISS peak 7.5% dip -4.2% plan OPEN
+2026-12-25 16:26:39 graded MEW: MISS peak -4.5% dip -8.9% plan OPEN
+2026-12-25 16:26:39 graded KNC: MISS peak 1.5% dip -2.1% plan OPEN
+2026-12-25 16:26:39 graded 4: PARTIAL peak 34.2% dip -3.2% plan OPEN
+2026-12-25 16:26:39 graded SOMI: MISS peak 3.3% dip -0.8% plan OPEN
+2026-12-25 16:26:39 graded DATAIP: MISS peak 4.9% dip -2.0% plan OPEN
+2026-12-25 16:26:39 graded GMX: MISS peak 4.9% dip -0.4% plan OPEN
+2026-12-25 16:26:39 graded ME: MISS peak 3.7% dip -0.3% plan OPEN
+2026-12-25 16:26:39 graded GAS: MISS peak 4.0% dip -1.5% plan OPEN
