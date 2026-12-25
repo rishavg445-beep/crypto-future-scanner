@@ -1,14 +1,3 @@
-2026-12-19 13:45:34 graded XPIN: MISS peak 11.2% dip -1.2% plan OPEN
-2026-12-19 13:45:34 graded IO: MISS peak 5.1% dip -3.1% plan OPEN
-2026-12-19 13:45:34 graded SPELL: MISS peak 12.1% dip -2.3% plan OPEN
-2026-12-19 13:45:34 graded SONIC: MISS peak 4.8% dip -1.9% plan OPEN
-2026-12-19 13:45:34 graded BTW: MISS peak 4.8% dip -6.7% plan OPEN
-2026-12-19 19:53:57 instruments: 506, sample ['B-XNY_USDT', 'B-Q_USDT', 'B-BARD_USDT']
-2026-12-19 19:53:57 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.154, 'l': 3.11, 'v': 34323313.4417, 'ls': 3.123, 'pc': -0.763, 'mkt': 'NATGASUSDT', 'btST': 1797690220462, 'ctRT': 1797690221517, 'skw': 3, 'mp': 3.123, 'efr': 0, 'bmST': 1797690236204, 'cmRT': 1797690236621}
-2026-12-19 19:58:23 coins with usable candles: 506 of 506
-2026-12-19 19:58:24 graded RE: MISS peak 5.0% dip -2.6% plan OPEN
-2026-12-19 19:58:24 graded WCT: MISS peak 4.1% dip -1.1% plan OPEN
-2026-12-19 19:58:24 graded KAVA: MISS peak 9.8% dip -1.6% plan OPEN
 2026-12-19 19:58:24 graded ARX: PARTIAL peak 26.0% dip 0.9% plan OPEN
 2026-12-19 19:58:24 graded CVC: MISS peak 9.1% dip 0.4% plan OPEN
 2026-12-19 19:58:24 graded PARTI: MISS peak 8.4% dip -2.4% plan OPEN
@@ -259,3 +248,6 @@
 2026-12-25 04:41:03 graded C: MISS peak 7.0% dip -4.1% plan OPEN
 2026-12-25 04:41:03 graded DOLO: MISS peak 10.1% dip -1.2% plan OPEN
 2026-12-25 04:41:03 graded PUMP: PARTIAL peak 15.6% dip 0.3% plan OPEN
+2026-12-25 08:44:11 instruments: 506, sample ['B-WAXP_USDT', 'B-QNT_USDT', 'B-MINA_USDT']
+2026-12-25 08:44:11 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.186, 'l': 3.061, 'v': 50818324.6839, 'ls': 3.09, 'pc': -1.874, 'mkt': 'NATGASUSDT', 'btST': 1798168418948, 'ctRT': 1798168419558, 'skw': 20, 'mp': 3.09047969, 'efr': 0, 'bmST': 1798168450824, 'cmRT': 1798168450953}
+2026-12-25 08:48:46 coins with usable candles: 506 of 506
