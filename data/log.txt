@@ -1,16 +1,3 @@
-2026-12-20 00:41:08 instruments: 506, sample ['B-FIGHT_USDT', 'B-1000CAT_USDT', 'B-GOAT_USDT']
-2026-12-20 00:41:09 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.142, 'l': 3.11, 'v': 12271259.5995, 'ls': 3.131, 'pc': 0.16, 'mkt': 'NATGASUSDT', 'btST': 1797707464226, 'ctRT': 1797707464529, 'skw': 23, 'mp': 3.1305552, 'efr': 0, 'bmST': 1797707468204, 'cmRT': 1797707468597}
-2026-12-20 00:45:50 coins with usable candles: 506 of 506
-2026-12-20 03:52:58 instruments: 506, sample ['B-ICNT_USDT', 'B-GRASS_USDT', 'B-ACT_USDT']
-2026-12-20 03:52:58 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.135, 'l': 3.11, 'v': 5054414.2654, 'ls': 3.128, 'pc': 0.064, 'mkt': 'NATGASUSDT', 'btST': 1797718928622, 'ctRT': 1797718929528, 'skw': 51, 'mp': 3.12848417, 'efr': 0, 'bmST': 1797718978204, 'cmRT': 1797718978617}
-2026-12-20 03:57:06 coins with usable candles: 506 of 506
-2026-12-20 03:57:07 graded NAORIS: MISS peak 5.3% dip -2.2% plan OPEN
-2026-12-20 03:57:07 graded TAKE: MISS peak 10.9% dip -13.5% plan OPEN
-2026-12-20 03:57:07 graded ON: MISS peak 0.8% dip -3.6% plan OPEN
-2026-12-20 03:57:07 graded BICO: MISS peak 1.2% dip -0.9% plan OPEN
-2026-12-20 03:57:07 graded ACU: MISS peak -0.0% dip -1.2% plan OPEN
-2026-12-20 03:57:07 graded IOTA: MISS peak 7.0% dip 0.6% plan OPEN
-2026-12-20 03:57:07 graded SNX: MISS peak 2.9% dip -1.0% plan OPEN
 2026-12-20 07:31:30 instruments: 506, sample ['B-ORDER_USDT', 'B-BMT_USDT', 'B-BTW_USDT']
 2026-12-20 07:31:31 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.135, 'l': 3.114, 'v': 3278611.9989, 'ls': 3.128, 'pc': 0.192, 'mkt': 'NATGASUSDT', 'btST': 1797732040874, 'ctRT': 1797732041525, 'skw': 23, 'mp': 3.12848399, 'efr': 0, 'bmST': 1797732089204, 'cmRT': 1797732089624}
 2026-12-20 07:36:28 coins with usable candles: 506 of 506
@@ -261,3 +248,14 @@
 2026-12-25 16:26:39 graded GMX: MISS peak 4.9% dip -0.4% plan OPEN
 2026-12-25 16:26:39 graded ME: MISS peak 3.7% dip -0.3% plan OPEN
 2026-12-25 16:26:39 graded GAS: MISS peak 4.0% dip -1.5% plan OPEN
+2026-12-25 23:22:08 instruments: 506, sample ['B-WAL_USDT', 'B-B2_USDT', 'B-SKYAI_USDT']
+2026-12-25 23:22:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.133, 'l': 3.08, 'v': 10935827.2955, 'ls': 3.097, 'pc': -0.864, 'mkt': 'NATGASUSDT', 'btST': 1798220978497, 'ctRT': 1798220979562, 'skw': 0, 'mp': 3.097, 'efr': 0, 'bmST': 1798221126824, 'cmRT': 1798221126955}
+2026-12-25 23:26:25 coins with usable candles: 506 of 506
+2026-12-25 23:26:25 REAL PUMP CATI +55% (picked first: False)
+2026-12-25 23:26:25 graded BMT: MISS peak 6.5% dip -7.4% plan OPEN
+2026-12-25 23:26:25 graded ARPA: PARTIAL peak 19.2% dip -5.2% plan OPEN
+2026-12-25 23:26:25 graded ON: MISS peak 1.3% dip -5.9% plan OPEN
+2026-12-25 23:26:25 graded PROVE: MISS peak 2.5% dip -0.6% plan OPEN
+2026-12-25 23:26:25 graded JOE: MISS peak 1.9% dip -1.8% plan OPEN
+2026-12-25 23:26:25 graded IN: MISS peak 4.8% dip -2.4% plan OPEN
+2026-12-25 23:26:25 review: learning data: 172 pumps, 2500 quiet samples; weights kept (test score old 0.61, new 0.62; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -35.0 -> -35.0)
