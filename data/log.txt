@@ -1,15 +1,3 @@
-2026-12-21 00:56:41 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.152, 'l': 3.096, 'v': 4925945.706, 'ls': 3.144, 'pc': 0.447, 'mkt': 'NATGASUSDT', 'btST': 1797794782425, 'ctRT': 1797794783516, 'skw': 38, 'mp': 3.144, 'efr': 0, 'bmST': 1797794800204, 'cmRT': 1797794800605}
-2026-12-21 01:01:17 coins with usable candles: 506 of 506
-2026-12-21 01:01:17 REAL PUMP INIT +55% (picked first: True)
-2026-12-21 01:01:17 graded RESOLV: PARTIAL peak 39.1% dip -11.4% plan OPEN
-2026-12-21 01:01:17 graded WOO: MISS peak 4.7% dip -6.6% plan STOP
-2026-12-21 01:01:17 graded BANANA: MISS peak 0.9% dip -3.5% plan OPEN
-2026-12-21 01:01:17 graded BLUAI: PARTIAL peak 17.1% dip -1.1% plan OPEN
-2026-12-21 01:01:17 graded BIRB: MISS peak 6.8% dip -6.2% plan OPEN
-2026-12-21 01:01:17 graded XTZ: MISS peak 1.1% dip -0.5% plan OPEN
-2026-12-21 01:01:17 graded SFP: MISS peak 1.7% dip -1.5% plan OPEN
-2026-12-21 01:01:17 graded AR: MISS peak 4.5% dip -2.7% plan OPEN
-2026-12-21 05:12:56 instruments: 506, sample ['B-MOCA_USDT', 'B-ALCH_USDT', 'B-LIGHT_USDT']
 2026-12-21 05:12:57 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.153, 'l': 3.082, 'v': 9895186.582, 'ls': 3.088, 'pc': -1.342, 'mkt': 'NATGASUSDT', 'btST': 1797810170938, 'ctRT': 1797810171519, 'skw': 37, 'mp': 3.08762636, 'efr': 0, 'bmST': 1797810176204, 'cmRT': 1797810176581}
 2026-12-21 05:17:05 coins with usable candles: 506 of 506
 2026-12-21 05:17:05 graded APR: PARTIAL peak 19.3% dip -6.2% plan OPEN
@@ -260,3 +248,13 @@
 2026-12-26 15:57:14 graded GALA: MISS peak 0.9% dip -2.7% plan OPEN
 2026-12-26 15:57:14 graded HIVE: MISS peak 1.4% dip -0.1% plan OPEN
 2026-12-26 15:57:14 graded ORDI: MISS peak 1.8% dip -1.0% plan OPEN
+2026-12-26 22:24:21 instruments: 506, sample ['B-G_USDT', 'B-GOAT_USDT', 'B-XNY_USDT']
+2026-12-26 22:24:21 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.084, 'v': 4698255.7071, 'ls': 3.089, 'pc': -0.065, 'mkt': 'NATGASUSDT', 'btST': 1798303872020, 'ctRT': 1798303872548, 'skw': -4, 'mp': 3.08850151, 'efr': 0, 'bmST': 1798304059823, 'cmRT': 1798304059952}
+2026-12-26 22:28:31 coins with usable candles: 506 of 506
+2026-12-26 22:28:31 graded RED: MISS peak 3.1% dip -2.2% plan OPEN
+2026-12-26 22:28:31 graded SLX: MISS peak -0.1% dip -1.6% plan STOP
+2026-12-26 22:28:31 graded HMSTR: MISS peak 2.3% dip -3.0% plan OPEN
+2026-12-26 22:28:31 graded JTO: MISS peak -0.2% dip -4.0% plan OPEN
+2026-12-26 22:28:31 graded FIDA: MISS peak 0.4% dip -0.7% plan OPEN
+2026-12-26 22:28:31 graded TUT: MISS peak 1.7% dip -0.9% plan OPEN
+2026-12-26 22:28:31 graded G: MISS peak 7.5% dip -0.9% plan OPEN
