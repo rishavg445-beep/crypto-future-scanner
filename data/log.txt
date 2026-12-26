@@ -1,13 +1,3 @@
-2026-12-21 05:12:57 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.153, 'l': 3.082, 'v': 9895186.582, 'ls': 3.088, 'pc': -1.342, 'mkt': 'NATGASUSDT', 'btST': 1797810170938, 'ctRT': 1797810171519, 'skw': 37, 'mp': 3.08762636, 'efr': 0, 'bmST': 1797810176204, 'cmRT': 1797810176581}
-2026-12-21 05:17:05 coins with usable candles: 506 of 506
-2026-12-21 05:17:05 graded APR: PARTIAL peak 19.3% dip -6.2% plan OPEN
-2026-12-21 05:17:05 graded GRIFFAIN: PARTIAL peak 17.6% dip -1.7% plan OPEN
-2026-12-21 05:17:05 graded INIT: MISS peak 11.6% dip -27.9% plan OPEN
-2026-12-21 05:17:05 graded API3: MISS peak 2.6% dip 0.8% plan OPEN
-2026-12-21 05:17:05 graded FHE: MISS peak 6.4% dip -8.0% plan OPEN
-2026-12-21 05:17:05 graded VET: MISS peak 14.7% dip -2.1% plan OPEN
-2026-12-21 05:17:05 graded SONIC: MISS peak 5.3% dip -5.8% plan OPEN
-2026-12-21 05:17:05 graded SOMI: MISS peak 0.0% dip -3.4% plan STOP
 2026-12-21 05:17:05 graded BARD: MISS peak 11.7% dip 0.1% plan OPEN
 2026-12-21 05:17:05 graded MMT: MISS peak 10.3% dip -0.9% plan OPEN
 2026-12-21 05:17:05 graded GENIUS: MISS peak 0.7% dip 0.1% plan STOP
@@ -258,3 +248,14 @@
 2026-12-26 22:28:31 graded FIDA: MISS peak 0.4% dip -0.7% plan OPEN
 2026-12-26 22:28:31 graded TUT: MISS peak 1.7% dip -0.9% plan OPEN
 2026-12-26 22:28:31 graded G: MISS peak 7.5% dip -0.9% plan OPEN
+2026-12-27 02:29:24 instruments: 506, sample ['B-CHIP_USDT', 'B-ETH_USDT', 'B-XRP_USDT']
+2026-12-27 02:29:24 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.084, 'v': 3102317.7187, 'ls': 3.09, 'pc': -0.419, 'mkt': 'NATGASUSDT', 'btST': 1798318748994, 'ctRT': 1798318749509, 'skw': -4, 'mp': 3.08950243, 'efr': 0, 'bmST': 1798318762823, 'cmRT': 1798318762930}
+2026-12-27 02:33:54 coins with usable candles: 506 of 506
+2026-12-27 02:33:54 graded AT: PARTIAL peak 22.7% dip -0.6% plan OPEN
+2026-12-27 02:33:54 graded H: MISS peak 5.2% dip -2.2% plan OPEN
+2026-12-27 02:33:54 graded RECALL: MISS peak 8.4% dip -14.3% plan OPEN
+2026-12-27 02:33:54 graded AIO: MISS peak 2.7% dip -0.4% plan OPEN
+2026-12-27 02:33:54 graded LQTY: MISS peak 1.7% dip -0.2% plan OPEN
+2026-12-27 02:33:54 graded DOGS: MISS peak 1.7% dip -0.9% plan OPEN
+2026-12-27 02:33:54 graded BAN: MISS peak 2.9% dip -1.9% plan OPEN
+2026-12-27 02:33:54 graded XAI: MISS peak 4.8% dip 0.2% plan OPEN
