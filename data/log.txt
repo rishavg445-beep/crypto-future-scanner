@@ -1,16 +1,3 @@
-2026-12-20 20:50:16 instruments: 506, sample ['B-H_USDT', 'B-CROSS_USDT', 'B-B_USDT']
-2026-12-20 20:50:16 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.148, 'l': 3.096, 'v': 4384383.258, 'ls': 3.142, 'pc': 0.576, 'mkt': 'NATGASUSDT', 'btST': 1797779990087, 'ctRT': 1797779990528, 'skw': 46, 'mp': 3.14151205, 'efr': 0, 'bmST': 1797780015204, 'cmRT': 1797780015647}
-2026-12-20 20:54:22 coins with usable candles: 506 of 506
-2026-12-20 20:54:22 REAL PUMP SKYAI +76% (picked first: False)
-2026-12-20 20:54:22 graded SOON: MISS peak 1.4% dip -1.2% plan OPEN
-2026-12-20 20:54:22 graded AWE: MISS peak 0.7% dip -1.1% plan OPEN
-2026-12-20 20:54:22 graded HANA: PARTIAL peak 21.3% dip 0.6% plan OPEN
-2026-12-20 20:54:22 graded AVA: MISS peak 2.9% dip -3.5% plan OPEN
-2026-12-20 20:54:22 graded MORPHO: MISS peak 6.1% dip -0.3% plan OPEN
-2026-12-20 20:54:22 graded IRYS: MISS peak 10.3% dip -2.4% plan OPEN
-2026-12-20 20:54:22 graded TRUST: MISS peak 5.5% dip -2.8% plan OPEN
-2026-12-20 20:54:22 graded NIGHT: MISS peak 1.9% dip 0.1% plan OPEN
-2026-12-21 00:56:40 instruments: 506, sample ['B-A_USDT', 'B-HYPE_USDT', 'B-MEW_USDT']
 2026-12-21 00:56:41 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.152, 'l': 3.096, 'v': 4925945.706, 'ls': 3.144, 'pc': 0.447, 'mkt': 'NATGASUSDT', 'btST': 1797794782425, 'ctRT': 1797794783516, 'skw': 38, 'mp': 3.144, 'efr': 0, 'bmST': 1797794800204, 'cmRT': 1797794800605}
 2026-12-21 01:01:17 coins with usable candles: 506 of 506
 2026-12-21 01:01:17 REAL PUMP INIT +55% (picked first: True)
@@ -261,3 +248,15 @@
 2026-12-26 08:43:52 graded PHAROS: MISS peak 5.4% dip -0.1% plan OPEN
 2026-12-26 08:43:52 graded CAP: MISS peak 14.9% dip -0.7% plan OPEN
 2026-12-26 08:43:52 graded DRIFT: MISS peak 3.4% dip 0.4% plan OPEN
+2026-12-26 15:52:57 instruments: 506, sample ['B-ETH_USDT', 'B-MAV_USDT', 'B-DRIFT_USDT']
+2026-12-26 15:52:57 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.086, 'v': 6747168.7413, 'ls': 3.095, 'pc': -0.161, 'mkt': 'NATGASUSDT', 'btST': 1798280447215, 'ctRT': 1798280447531, 'skw': 2, 'mp': 3.095, 'efr': 0, 'bmST': 1798280575823, 'cmRT': 1798280575952}
+2026-12-26 15:57:14 coins with usable candles: 506 of 506
+2026-12-26 15:57:14 graded PLAY: PARTIAL peak 32.9% dip 0.3% plan OPEN
+2026-12-26 15:57:14 graded BAT: MISS peak 9.2% dip -2.0% plan OPEN
+2026-12-26 15:57:14 graded POWR: MISS peak 1.6% dip -3.5% plan OPEN
+2026-12-26 15:57:14 graded POLYX: MISS peak 1.5% dip -1.2% plan OPEN
+2026-12-26 15:57:14 graded AEVO: MISS peak 2.4% dip -2.3% plan OPEN
+2026-12-26 15:57:14 graded STEEM: MISS peak 4.2% dip -1.2% plan OPEN
+2026-12-26 15:57:14 graded GALA: MISS peak 0.9% dip -2.7% plan OPEN
+2026-12-26 15:57:14 graded HIVE: MISS peak 1.4% dip -0.1% plan OPEN
+2026-12-26 15:57:14 graded ORDI: MISS peak 1.8% dip -1.0% plan OPEN
