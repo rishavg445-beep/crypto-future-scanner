@@ -1,12 +1,3 @@
-2026-12-22 04:42:35 graded DODOX: MISS peak -2.8% dip -6.5% plan STOP
-2026-12-22 04:42:35 graded 1000LUNC: MISS peak -0.8% dip -3.1% plan STOP
-2026-12-22 04:42:35 graded C: MISS peak 2.2% dip -5.8% plan OPEN
-2026-12-22 04:42:35 graded LUNA2: MISS peak -0.9% dip -6.4% plan STOP
-2026-12-22 04:42:35 graded USTC: MISS peak -0.6% dip -3.8% plan OPEN
-2026-12-22 04:42:35 graded ASTER: MISS peak 0.1% dip -1.2% plan OPEN
-2026-12-22 04:42:35 graded CROSS: MISS peak 2.2% dip -1.7% plan OPEN
-2026-12-22 04:42:35 graded GTC: MISS peak 7.2% dip -4.9% plan OPEN
-2026-12-22 09:29:04 instruments: 506, sample ['B-DIA_USDT', 'B-PIXEL_USDT', 'B-TRX_USDT']
 2026-12-22 09:29:04 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.175, 'l': 3.048, 'v': 114222500.2641, 'ls': 3.155, 'pc': 2.203, 'mkt': 'NATGASUSDT', 'btST': 1797911933716, 'ctRT': 1797911934533, 'skw': 3, 'mp': 3.15506397, 'efr': 0, 'bmST': 1797911943204, 'cmRT': 1797911943614}
 2026-12-22 09:33:30 coins with usable candles: 506 of 506
 2026-12-22 09:33:30 graded RARE: MISS peak 4.3% dip -2.3% plan STOP
@@ -257,3 +248,13 @@
 2026-12-27 21:03:24 graded AIGENSYN: MISS peak -3.8% dip -10.9% plan STOP
 2026-12-27 21:03:24 graded ERA: MISS peak 1.9% dip -5.1% plan OPEN
 2026-12-27 21:03:24 graded OGN: MISS peak -2.5% dip -4.8% plan STOP
+2026-12-28 02:18:37 instruments: 506, sample ['B-POWR_USDT', 'B-APE_USDT', 'B-TIA_USDT']
+2026-12-28 02:18:37 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.09, 'l': 3.061, 'v': 4474282.9202, 'ls': 3.07, 'pc': -0.615, 'mkt': 'NATGASUSDT', 'btST': 1798404475413, 'ctRT': 1798404476550, 'skw': -6, 'mp': 3.07046623, 'efr': 0, 'bmST': 1798404515824, 'cmRT': 1798404515935}
+2026-12-28 02:22:40 coins with usable candles: 506 of 506
+2026-12-28 02:22:40 graded DYM: MISS peak 14.4% dip -1.9% plan OPEN
+2026-12-28 02:22:40 graded ID: MISS peak 7.9% dip -4.6% plan OPEN
+2026-12-28 02:22:40 graded COW: MISS peak 3.9% dip -4.8% plan OPEN
+2026-12-28 02:22:40 graded SYN: MISS peak 2.3% dip -2.8% plan OPEN
+2026-12-28 02:22:40 graded SAHARA: PARTIAL peak 23.7% dip -2.7% plan OPEN
+2026-12-28 02:22:40 graded BLESS: PARTIAL peak 21.3% dip -6.1% plan OPEN
+2026-12-28 02:22:40 graded CHIP: MISS peak 4.2% dip -2.2% plan OPEN
