@@ -1,12 +1,3 @@
-2026-12-21 11:31:14 graded CLANKER: MISS peak 0.7% dip -2.7% plan OPEN
-2026-12-21 21:21:21 instruments: 506, sample ['B-SAPIEN_USDT', 'B-LINEA_USDT', 'B-TAKE_USDT']
-2026-12-21 21:21:21 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.153, 'l': 3.048, 'v': 90200583.9162, 'ls': 3.122, 'pc': -0.731, 'mkt': 'NATGASUSDT', 'btST': 1797868246038, 'ctRT': 1797868246511, 'skw': -3, 'mp': 3.122, 'efr': 0, 'bmST': 1797868280204, 'cmRT': 1797868280621}
-2026-12-21 21:27:07 coins with usable candles: 506 of 506
-2026-12-21 21:27:07 REAL PUMP BTW +61% (picked first: True)
-2026-12-21 21:27:07 REAL PUMP HOME +175% (picked first: False)
-2026-12-21 21:27:07 graded EGLD: MISS peak -0.1% dip -4.1% plan OPEN
-2026-12-21 21:27:07 graded BNT: MISS peak 1.2% dip -0.9% plan OPEN
-2026-12-21 21:27:07 graded JCT: MISS peak 1.0% dip -4.5% plan OPEN
 2026-12-21 21:27:07 graded STBL: MISS peak -1.3% dip -5.1% plan STOP
 2026-12-21 21:27:07 graded PLAY: MISS peak 1.7% dip -3.0% plan OPEN
 2026-12-21 21:27:07 graded EIGEN: MISS peak 2.8% dip -1.8% plan OPEN
@@ -257,3 +248,17 @@
 2026-12-27 06:31:48 graded IDOL: PARTIAL peak 17.0% dip -1.4% plan OPEN
 2026-12-27 06:31:48 graded USUAL: MISS peak 1.1% dip -0.5% plan OPEN
 2026-12-27 06:31:48 graded BTW: MISS peak 0.9% dip -3.2% plan OPEN
+2026-12-27 12:55:06 instruments: 506, sample ['B-XNY_USDT', 'B-SAPIEN_USDT', 'B-TA_USDT']
+2026-12-27 12:55:07 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.102, 'l': 3.079, 'v': 2710024.7869, 'ls': 3.08, 'pc': -0.709, 'mkt': 'NATGASUSDT', 'btST': 1798356160455, 'ctRT': 1798356161533, 'skw': 27, 'mp': 3.08, 'efr': 0, 'bmST': 1798356306824, 'cmRT': 1798356306951}
+2026-12-27 12:59:30 coins with usable candles: 506 of 506
+2026-12-27 12:59:30 REAL PUMP MAGMA +98% (picked first: False)
+2026-12-27 12:59:30 graded MOCA: MISS peak 4.3% dip -2.4% plan OPEN
+2026-12-27 12:59:30 graded ME: MISS peak 12.0% dip -6.0% plan OPEN
+2026-12-27 12:59:30 graded T: MISS peak 4.0% dip -1.7% plan OPEN
+2026-12-27 12:59:30 graded WET: MISS peak 0.6% dip -1.7% plan OPEN
+2026-12-27 12:59:30 graded RONIN: MISS peak 0.8% dip -0.6% plan OPEN
+2026-12-27 12:59:30 graded ZKC: MISS peak 8.8% dip -2.3% plan OPEN
+2026-12-27 12:59:30 graded ORCA: MISS peak 8.9% dip -0.1% plan OPEN
+2026-12-27 12:59:30 graded AUCTION: MISS peak 1.3% dip -1.0% plan OPEN
+2026-12-27 12:59:30 graded ORDER: MISS peak 5.3% dip 0.6% plan STOP
+2026-12-27 12:59:30 graded CARV: MISS peak 3.0% dip -2.2% plan OPEN
