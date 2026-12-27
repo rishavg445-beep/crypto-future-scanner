@@ -1,14 +1,3 @@
-2026-12-21 05:17:05 graded BARD: MISS peak 11.7% dip 0.1% plan OPEN
-2026-12-21 05:17:05 graded MMT: MISS peak 10.3% dip -0.9% plan OPEN
-2026-12-21 05:17:05 graded GENIUS: MISS peak 0.7% dip 0.1% plan STOP
-2026-12-21 05:17:05 graded CTR: PARTIAL peak 16.3% dip -4.4% plan OPEN
-2026-12-21 11:26:47 instruments: 506, sample ['B-LTC_USDT', 'B-NEWT_USDT', 'B-BREV_USDT']
-2026-12-21 11:26:47 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.153, 'l': 3.076, 'v': 16058333.8259, 'ls': 3.088, 'pc': -1.184, 'mkt': 'NATGASUSDT', 'btST': 1797832595565, 'ctRT': 1797832596529, 'skw': 49, 'mp': 3.08757683, 'efr': 0, 'bmST': 1797832605204, 'cmRT': 1797832605638}
-2026-12-21 11:31:14 coins with usable candles: 506 of 506
-2026-12-21 11:31:14 graded DYDX: MISS peak -0.4% dip -2.8% plan OPEN
-2026-12-21 11:31:14 graded 0G: MISS peak 7.5% dip -1.8% plan STOP
-2026-12-21 11:31:14 graded BTW: MISS peak 2.2% dip -4.9% plan STOP
-2026-12-21 11:31:14 graded TRUTH: MISS peak 1.7% dip -3.0% plan STOP
 2026-12-21 11:31:14 graded CLANKER: MISS peak 0.7% dip -2.7% plan OPEN
 2026-12-21 21:21:21 instruments: 506, sample ['B-SAPIEN_USDT', 'B-LINEA_USDT', 'B-TAKE_USDT']
 2026-12-21 21:21:21 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.153, 'l': 3.048, 'v': 90200583.9162, 'ls': 3.122, 'pc': -0.731, 'mkt': 'NATGASUSDT', 'btST': 1797868246038, 'ctRT': 1797868246511, 'skw': -3, 'mp': 3.122, 'efr': 0, 'bmST': 1797868280204, 'cmRT': 1797868280621}
@@ -259,3 +248,12 @@
 2026-12-27 02:33:54 graded DOGS: MISS peak 1.7% dip -0.9% plan OPEN
 2026-12-27 02:33:54 graded BAN: MISS peak 2.9% dip -1.9% plan OPEN
 2026-12-27 02:33:54 graded XAI: MISS peak 4.8% dip 0.2% plan OPEN
+2026-12-27 06:27:07 instruments: 506, sample ['B-GOAT_USDT', 'B-FIGHT_USDT', 'B-BIRB_USDT']
+2026-12-27 06:27:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.108, 'l': 3.081, 'v': 2671864.8656, 'ls': 3.082, 'pc': -0.741, 'mkt': 'NATGASUSDT', 'btST': 1798332840051, 'ctRT': 1798332840535, 'skw': -2, 'mp': 3.08243214, 'efr': 0, 'bmST': 1798333026824, 'cmRT': 1798333026935}
+2026-12-27 06:31:48 coins with usable candles: 506 of 506
+2026-12-27 06:31:48 graded GUN: MISS peak 7.0% dip -0.6% plan OPEN
+2026-12-27 06:31:48 graded PIXEL: MISS peak 8.0% dip -2.5% plan OPEN
+2026-12-27 06:31:48 graded LIT: MISS peak 1.6% dip -0.8% plan OPEN
+2026-12-27 06:31:48 graded IDOL: PARTIAL peak 17.0% dip -1.4% plan OPEN
+2026-12-27 06:31:48 graded USUAL: MISS peak 1.1% dip -0.5% plan OPEN
+2026-12-27 06:31:48 graded BTW: MISS peak 0.9% dip -3.2% plan OPEN
