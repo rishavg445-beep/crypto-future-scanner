@@ -1,11 +1,3 @@
-2026-12-22 17:20:45 instruments: 506, sample ['B-BTW_USDT', 'B-ARIA_USDT', 'B-ARX_USDT']
-2026-12-22 17:20:46 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.252, 'l': 3.051, 'v': 116801272.0379, 'ls': 3.244, 'pc': 4.747, 'mkt': 'NATGASUSDT', 'btST': 1797940244586, 'ctRT': 1797940245572, 'skw': 55, 'mp': 3.24438511, 'efr': 0, 'bmST': 1797940244824, 'cmRT': 1797940244939}
-2026-12-22 17:25:23 coins with usable candles: 506 of 506
-2026-12-22 17:25:23 REAL PUMP SKYAI +148% (picked first: False)
-2026-12-22 17:25:23 REAL PUMP BMT +57% (picked first: False)
-2026-12-22 17:25:23 graded BLUR: MISS peak 0.1% dip -5.4% plan STOP
-2026-12-22 17:25:23 graded BIGTIME: MISS peak 2.5% dip -1.3% plan STOP
-2026-12-22 17:25:23 graded CELR: MISS peak 1.6% dip -1.8% plan OPEN
 2026-12-23 00:58:49 instruments: 506, sample ['B-1000000MOG_USDT', 'B-DRIFT_USDT', 'B-BAN_USDT']
 2026-12-23 00:58:49 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.252, 'l': 3.126, 'v': 96164388.7245, 'ls': 3.184, 'pc': 1.111, 'mkt': 'NATGASUSDT', 'btST': 1797967726957, 'ctRT': 1797967727532, 'skw': 22, 'mp': 3.1835021, 'efr': 0, 'bmST': 1797967728824, 'cmRT': 1797967728956}
 2026-12-23 01:03:40 coins with usable candles: 506 of 506
@@ -256,3 +248,19 @@
 2026-12-28 06:58:35 graded TAO: MISS peak 1.7% dip -3.7% plan OPEN
 2026-12-28 06:58:35 graded TNSR: MISS peak 0.7% dip -4.4% plan OPEN
 2026-12-28 06:58:35 graded INX: MISS peak 6.5% dip -0.6% plan OPEN
+2026-12-28 15:29:08 instruments: 507, sample ['B-DOS_USDT', 'B-POWR_USDT', 'B-M_USDT']
+2026-12-28 15:29:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.08, 'l': 2.898, 'v': 29787043.9737, 'ls': 2.915, 'pc': -5.265, 'mkt': 'NATGASUSDT', 'btST': 1798451926692, 'ctRT': 1798451927513, 'skw': -4, 'mp': 2.91452193, 'efr': 0, 'bmST': 1798451947824, 'cmRT': 1798451947932}
+2026-12-28 15:33:36 coins with usable candles: 506 of 507
+2026-12-28 15:33:36 graded BIGTIME: PARTIAL peak 25.9% dip -0.9% plan OPEN
+2026-12-28 15:33:36 graded CFG: MISS peak 1.8% dip -2.8% plan OPEN
+2026-12-28 15:33:36 graded AWE: MISS peak 0.2% dip -2.5% plan OPEN
+2026-12-28 15:33:36 graded LPT: MISS peak 0.7% dip -0.9% plan STOP
+2026-12-28 15:33:36 graded AIXBT: MISS peak 2.0% dip -2.0% plan OPEN
+2026-12-28 15:33:36 graded GRT: MISS peak 1.9% dip -1.0% plan OPEN
+2026-12-28 15:33:36 graded GMT: MISS peak 1.7% dip 0.2% plan OPEN
+2026-12-28 15:33:36 graded BEL: MISS peak 13.6% dip -11.7% plan OPEN
+2026-12-28 15:33:36 graded PROM: MISS peak 7.0% dip -0.7% plan OPEN
+2026-12-28 15:33:36 graded BEAT: MISS peak 10.3% dip -2.9% plan OPEN
+2026-12-28 15:33:36 graded HOLO: MISS peak 12.8% dip -3.7% plan OPEN
+2026-12-28 15:33:36 graded DEEP: MISS peak 1.7% dip -1.5% plan OPEN
+2026-12-28 15:33:36 graded 1000CAT: MISS peak -0.1% dip -0.9% plan STOP
