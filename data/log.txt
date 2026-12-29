@@ -1,17 +1,3 @@
-2026-12-23 21:27:31 graded ZKC: MISS peak 11.8% dip -0.5% plan OPEN
-2026-12-23 21:27:31 graded STO: MISS peak 5.6% dip -7.1% plan OPEN
-2026-12-24 02:55:00 instruments: 506, sample ['B-JST_USDT', 'B-HAEDAL_USDT', 'B-BSV_USDT']
-2026-12-24 02:55:00 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.219, 'l': 3.143, 'v': 48076589.4164, 'ls': 3.194, 'pc': 0.409, 'mkt': 'NATGASUSDT', 'btST': 1798061082286, 'ctRT': 1798061083514, 'skw': 2, 'mp': 3.19460527, 'efr': 0, 'bmST': 1798061099824, 'cmRT': 1798061099936}
-2026-12-24 02:59:37 coins with usable candles: 506 of 506
-2026-12-24 02:59:37 REAL PUMP Q +51% (picked first: False)
-2026-12-24 02:59:37 graded MIRA: MISS peak 3.4% dip 0.4% plan OPEN
-2026-12-24 02:59:37 graded C98: MISS peak 5.4% dip -0.4% plan OPEN
-2026-12-24 02:59:37 graded LAYER: MISS peak 7.6% dip 0.4% plan OPEN
-2026-12-24 02:59:37 graded MEME: MISS peak 4.7% dip -4.5% plan OPEN
-2026-12-24 02:59:37 graded TURBO: MISS peak 8.0% dip 1.3% plan OPEN
-2026-12-24 02:59:37 graded ZORA: MISS peak 3.4% dip 0.3% plan OPEN
-2026-12-24 02:59:37 graded GALA: MISS peak 11.3% dip -1.1% plan OPEN
-2026-12-24 02:59:37 graded ACE: MISS peak 3.9% dip 0.2% plan OPEN
 2026-12-24 02:59:37 graded C: PARTIAL peak 20.6% dip 0.8% plan OPEN
 2026-12-24 08:17:52 instruments: 506, sample ['B-ENA_USDT', 'B-MERL_USDT', 'B-W_USDT']
 2026-12-24 08:17:52 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.219, 'l': 3.143, 'v': 44110861.2279, 'ls': 3.153, 'pc': 0.095, 'mkt': 'NATGASUSDT', 'btST': 1798080465022, 'ctRT': 1798080465544, 'skw': 5, 'mp': 3.15231121, 'efr': 0, 'bmST': 1798080470824, 'cmRT': 1798080470952}
@@ -262,3 +248,9 @@
 2026-12-29 18:26:27 graded PRL: MISS peak 11.2% dip -0.5% plan OPEN
 2026-12-29 18:26:27 graded HOLO: MISS peak 14.2% dip -0.1% plan OPEN
 2026-12-29 18:26:27 graded PENGU: MISS peak 4.5% dip -0.4% plan OPEN
+2026-12-30 02:22:26 instruments: 507, sample ['B-ZEREBRO_USDT', 'B-CELO_USDT', 'B-SOPH_USDT']
+2026-12-30 02:22:26 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.811, 'l': 2.713, 'v': 53745884.7435, 'ls': 2.789, 'pc': 1.234, 'mkt': 'NATGASUSDT', 'btST': 1798577542635, 'ctRT': 1798577543517, 'skw': 38, 'mp': 2.78989024, 'efr': 0, 'bmST': 1798577545444, 'cmRT': 1798577545624}
+2026-12-30 02:26:36 coins with usable candles: 506 of 507
+2026-12-30 02:26:36 REAL PUMP ICNT +63% (picked first: True)
+2026-12-30 02:26:36 REAL PUMP CETUS +59% (picked first: False)
+2026-12-30 02:26:36 REAL PUMP PLAY +85% (picked first: False)
