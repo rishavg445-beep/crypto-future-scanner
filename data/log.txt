@@ -1,19 +1,3 @@
-2026-12-24 23:24:59 graded SLP: MISS peak 7.0% dip -0.4% plan OPEN
-2026-12-24 23:24:59 graded AVAAI: MISS peak 2.7% dip -1.0% plan OPEN
-2026-12-24 23:24:59 graded AZTEC: MISS peak 5.6% dip -0.1% plan OPEN
-2026-12-24 23:24:59 graded BROCCOLI714: MISS peak 7.1% dip -1.7% plan OPEN
-2026-12-24 23:24:59 graded YGG: MISS peak 2.0% dip -2.1% plan OPEN
-2026-12-24 23:24:59 graded BSB: MISS peak 8.2% dip -0.1% plan OPEN
-2026-12-24 23:24:59 graded BANANA: MISS peak 0.8% dip -6.6% plan OPEN
-2026-12-24 23:25:00 review: learning data: 170 pumps, 2500 quiet samples; weights kept (test score old 0.60, new 0.61; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -35.0 -> -35.0)
-2026-12-25 04:36:55 instruments: 506, sample ['B-DOS_USDT', 'B-LISTA_USDT', 'B-COAI_USDT']
-2026-12-25 04:36:55 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.196, 'l': 3.061, 'v': 54223717.9172, 'ls': 3.1, 'pc': -2.882, 'mkt': 'NATGASUSDT', 'btST': 1798153601315, 'ctRT': 1798153602559, 'skw': 18, 'mp': 3.10067394, 'efr': 0, 'bmST': 1798153613824, 'cmRT': 1798153613932}
-2026-12-25 04:41:03 coins with usable candles: 506 of 506
-2026-12-25 04:41:03 graded TLM: MISS peak 2.2% dip -0.2% plan OPEN
-2026-12-25 04:41:03 graded MAV: MISS peak 7.3% dip -2.2% plan OPEN
-2026-12-25 04:41:03 graded CYBER: PARTIAL peak 17.3% dip -1.4% plan OPEN
-2026-12-25 04:41:03 graded FLOW: PARTIAL peak 15.1% dip -1.4% plan OPEN
-2026-12-25 04:41:03 graded ANKR: MISS peak 5.1% dip -0.6% plan OPEN
 2026-12-25 04:41:03 graded C: MISS peak 7.0% dip -4.1% plan OPEN
 2026-12-25 04:41:03 graded DOLO: MISS peak 10.1% dip -1.2% plan OPEN
 2026-12-25 04:41:03 graded PUMP: PARTIAL peak 15.6% dip 0.3% plan OPEN
@@ -264,3 +248,18 @@
 2026-12-30 23:23:57 graded MEME: MISS peak 2.4% dip -1.3% plan OPEN
 2026-12-30 23:23:57 graded CC: MISS peak 6.2% dip -9.5% plan OPEN
 2026-12-30 23:23:57 review: learning data: 193 pumps, 2500 quiet samples; weights kept (test score old 0.68, new 0.68; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -50.0 -> -50.0)
+2026-12-31 05:19:58 instruments: 507, sample ['B-1000PEPE_USDT', 'B-BROCCOLI714_USDT', 'B-BULLA_USDT']
+2026-12-31 05:19:59 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.805, 'l': 2.693, 'v': 71423288.4675, 'ls': 2.77, 'pc': -1.142, 'mkt': 'NATGASUSDT', 'btST': 1798674596175, 'ctRT': 1798674596513, 'skw': -3, 'mp': 2.77, 'efr': 0, 'bmST': 1798674597445, 'cmRT': 1798674597623}
+2026-12-31 05:24:30 coins with usable candles: 507 of 507
+2026-12-31 05:24:30 REAL PUMP MAGMA +145% (picked first: False)
+2026-12-31 05:24:30 REAL PUMP ENJ +76% (picked first: False)
+2026-12-31 05:24:30 graded YB: PARTIAL peak 32.4% dip -4.1% plan OPEN
+2026-12-31 05:24:30 graded CETUS: PARTIAL peak 44.5% dip -1.3% plan OPEN
+2026-12-31 05:24:30 graded LIT: MISS peak 10.8% dip -3.3% plan OPEN
+2026-12-31 05:24:30 graded SAGA: MISS peak 8.7% dip -4.1% plan OPEN
+2026-12-31 05:24:30 graded HYPE: MISS peak 2.7% dip -0.3% plan OPEN
+2026-12-31 05:24:30 graded BASED: MISS peak 0.8% dip -6.5% plan STOP
+2026-12-31 05:24:30 graded AVNT: PARTIAL peak 16.0% dip -3.5% plan OPEN
+2026-12-31 05:24:30 graded CTSI: MISS peak 6.3% dip -0.9% plan OPEN
+2026-12-31 05:24:30 graded HAEDAL: PARTIAL peak 16.2% dip -4.4% plan OPEN
+2026-12-31 05:24:30 graded GENIUS: MISS peak 11.2% dip -7.2% plan OPEN
