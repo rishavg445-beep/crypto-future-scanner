@@ -1,12 +1,3 @@
-2026-12-25 16:26:39 graded DATAIP: MISS peak 4.9% dip -2.0% plan OPEN
-2026-12-25 16:26:39 graded GMX: MISS peak 4.9% dip -0.4% plan OPEN
-2026-12-25 16:26:39 graded ME: MISS peak 3.7% dip -0.3% plan OPEN
-2026-12-25 16:26:39 graded GAS: MISS peak 4.0% dip -1.5% plan OPEN
-2026-12-25 23:22:08 instruments: 506, sample ['B-WAL_USDT', 'B-B2_USDT', 'B-SKYAI_USDT']
-2026-12-25 23:22:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.133, 'l': 3.08, 'v': 10935827.2955, 'ls': 3.097, 'pc': -0.864, 'mkt': 'NATGASUSDT', 'btST': 1798220978497, 'ctRT': 1798220979562, 'skw': 0, 'mp': 3.097, 'efr': 0, 'bmST': 1798221126824, 'cmRT': 1798221126955}
-2026-12-25 23:26:25 coins with usable candles: 506 of 506
-2026-12-25 23:26:25 REAL PUMP CATI +55% (picked first: False)
-2026-12-25 23:26:25 graded BMT: MISS peak 6.5% dip -7.4% plan OPEN
 2026-12-25 23:26:25 graded ARPA: PARTIAL peak 19.2% dip -5.2% plan OPEN
 2026-12-25 23:26:25 graded ON: MISS peak 1.3% dip -5.9% plan OPEN
 2026-12-25 23:26:25 graded PROVE: MISS peak 2.5% dip -0.6% plan OPEN
@@ -257,3 +248,16 @@
 2026-12-31 12:30:07 graded PREDICT: MISS peak 6.3% dip -1.9% plan OPEN
 2026-12-31 12:30:07 graded WIF: MISS peak 7.3% dip -0.8% plan OPEN
 2026-12-31 12:30:07 graded FF: MISS peak 3.1% dip -6.2% plan OPEN
+2026-12-31 21:00:23 instruments: 507, sample ['B-1000PEPE_USDT', 'B-OPEN_USDT', 'B-SKY_USDT']
+2026-12-31 21:00:24 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.787, 'l': 2.605, 'v': 81219713.6211, 'ls': 2.655, 'pc': -3.243, 'mkt': 'NATGASUSDT', 'btST': 1798731021371, 'ctRT': 1798731022522, 'skw': -4, 'mp': 2.65601273, 'efr': 0, 'bmST': 1798731022445, 'cmRT': 1798731022676}
+2026-12-31 21:04:46 coins with usable candles: 507 of 507
+2026-12-31 21:04:46 REAL PUMP STAR +105% (picked first: False)
+2026-12-31 21:04:46 REAL PUMP TRUTH +54% (picked first: False)
+2026-12-31 21:04:46 graded TAO: MISS peak 1.1% dip -3.4% plan OPEN
+2026-12-31 21:04:46 graded M: MISS peak 2.7% dip -1.1% plan STOP
+2026-12-31 21:04:46 graded DASH: MISS peak 14.0% dip -3.9% plan OPEN
+2026-12-31 21:04:46 graded ARKM: PARTIAL peak 23.2% dip -0.1% plan OPEN
+2026-12-31 21:04:46 graded KGEN: PARTIAL peak 20.6% dip -5.3% plan OPEN
+2026-12-31 21:04:46 graded ZEN: MISS peak 13.5% dip -2.5% plan OPEN
+2026-12-31 21:04:46 graded ACT: MISS peak 14.6% dip -2.0% plan OPEN
+2026-12-31 21:04:46 graded PRL: PARTIAL peak 17.6% dip -3.4% plan OPEN
