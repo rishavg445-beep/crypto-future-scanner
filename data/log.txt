@@ -1,16 +1,3 @@
-2026-12-25 23:26:25 graded ARPA: PARTIAL peak 19.2% dip -5.2% plan OPEN
-2026-12-25 23:26:25 graded ON: MISS peak 1.3% dip -5.9% plan OPEN
-2026-12-25 23:26:25 graded PROVE: MISS peak 2.5% dip -0.6% plan OPEN
-2026-12-25 23:26:25 graded JOE: MISS peak 1.9% dip -1.8% plan OPEN
-2026-12-25 23:26:25 graded IN: MISS peak 4.8% dip -2.4% plan OPEN
-2026-12-25 23:26:25 review: learning data: 172 pumps, 2500 quiet samples; weights kept (test score old 0.61, new 0.62; need +0.03); stop/target changed to stop 5 x ATR, T1 4.0 R (total R -35.0 -> -35.0)
-2026-12-26 04:34:41 instruments: 506, sample ['B-TAIKO_USDT', 'B-ARK_USDT', 'B-SQD_USDT']
-2026-12-26 04:34:41 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.08, 'v': 8724827.5583, 'ls': 3.108, 'pc': 0.129, 'mkt': 'NATGASUSDT', 'btST': 1798239768846, 'ctRT': 1798239769515, 'skw': 38, 'mp': 3.10849004, 'efr': 0, 'bmST': 1798239879824, 'cmRT': 1798239879935}
-2026-12-26 04:38:45 coins with usable candles: 506 of 506
-2026-12-26 04:38:45 graded CELO: MISS peak 1.9% dip -1.0% plan OPEN
-2026-12-26 04:38:45 graded BABY: MISS peak 2.3% dip -2.6% plan OPEN
-2026-12-26 04:38:45 graded VELVET: MISS peak 3.9% dip -3.5% plan OPEN
-2026-12-26 04:38:45 graded ZIL: MISS peak 2.7% dip -2.9% plan OPEN
 2026-12-26 04:38:45 graded CHIP: MISS peak 4.8% dip -4.3% plan OPEN
 2026-12-26 04:38:45 graded ESPORTS: PARTIAL peak 33.5% dip -20.9% plan STOP
 2026-12-26 04:38:45 graded CETUS: MISS peak 2.0% dip -3.5% plan OPEN
@@ -261,3 +248,17 @@
 2026-12-31 21:04:46 graded ZEN: MISS peak 13.5% dip -2.5% plan OPEN
 2026-12-31 21:04:46 graded ACT: MISS peak 14.6% dip -2.0% plan OPEN
 2026-12-31 21:04:46 graded PRL: PARTIAL peak 17.6% dip -3.4% plan OPEN
+2027-01-01 03:29:14 instruments: 507, sample ['B-1000PEPE_USDT', 'B-EIGEN_USDT', 'B-WOO_USDT']
+2027-01-01 03:29:14 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.787, 'l': 2.605, 'v': 86604911.6011, 'ls': 2.702, 'pc': -2.314, 'mkt': 'NATGASUSDT', 'btST': 1798754343577, 'ctRT': 1798754344513, 'skw': 31, 'mp': 2.70160426, 'efr': 0, 'bmST': 1798754353445, 'cmRT': 1798754353611}
+2027-01-01 03:33:40 coins with usable candles: 507 of 507
+2027-01-01 03:33:40 REAL PUMP C98 +77% (picked first: False)
+2027-01-01 03:33:40 REAL PUMP TNSR +77% (picked first: False)
+2027-01-01 03:33:40 REAL PUMP TRIA +94% (picked first: False)
+2027-01-01 03:33:40 graded NAORIS: MISS peak 2.0% dip -9.2% plan OPEN
+2027-01-01 03:33:40 graded USDC: MISS peak 0.0% dip -0.0% plan OPEN
+2027-01-01 03:33:40 graded MANA: MISS peak 8.3% dip -0.8% plan OPEN
+2027-01-01 03:33:40 graded COW: PARTIAL peak 16.0% dip -2.0% plan OPEN
+2027-01-01 03:33:40 graded ROSE: MISS peak 9.7% dip -4.4% plan OPEN
+2027-01-01 03:33:40 graded POPCAT: PARTIAL peak 28.6% dip -2.3% plan OPEN
+2027-01-01 03:33:40 graded OG: MISS peak 7.3% dip -1.8% plan OPEN
+2027-01-01 03:33:40 graded BERA: MISS peak 2.4% dip -3.8% plan OPEN
