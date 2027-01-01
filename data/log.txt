@@ -1,12 +1,3 @@
-2026-12-26 08:43:52 graded SIREN: MISS peak 6.7% dip -3.9% plan OPEN
-2026-12-26 08:43:52 graded PHAROS: MISS peak 5.4% dip -0.1% plan OPEN
-2026-12-26 08:43:52 graded CAP: MISS peak 14.9% dip -0.7% plan OPEN
-2026-12-26 08:43:52 graded DRIFT: MISS peak 3.4% dip 0.4% plan OPEN
-2026-12-26 15:52:57 instruments: 506, sample ['B-ETH_USDT', 'B-MAV_USDT', 'B-DRIFT_USDT']
-2026-12-26 15:52:57 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.086, 'v': 6747168.7413, 'ls': 3.095, 'pc': -0.161, 'mkt': 'NATGASUSDT', 'btST': 1798280447215, 'ctRT': 1798280447531, 'skw': 2, 'mp': 3.095, 'efr': 0, 'bmST': 1798280575823, 'cmRT': 1798280575952}
-2026-12-26 15:57:14 coins with usable candles: 506 of 506
-2026-12-26 15:57:14 graded PLAY: PARTIAL peak 32.9% dip 0.3% plan OPEN
-2026-12-26 15:57:14 graded BAT: MISS peak 9.2% dip -2.0% plan OPEN
 2026-12-26 15:57:14 graded POWR: MISS peak 1.6% dip -3.5% plan OPEN
 2026-12-26 15:57:14 graded POLYX: MISS peak 1.5% dip -1.2% plan OPEN
 2026-12-26 15:57:14 graded AEVO: MISS peak 2.4% dip -2.3% plan OPEN
@@ -257,3 +248,20 @@
 2027-01-01 08:30:36 graded PORTAL: MISS peak 2.7% dip -0.7% plan OPEN
 2027-01-01 08:30:36 graded SAND: MISS peak 2.1% dip -0.5% plan OPEN
 2027-01-01 08:30:36 graded VET: MISS peak 2.8% dip -0.9% plan OPEN
+2027-01-01 17:00:03 instruments: 507, sample ['B-1000PEPE_USDT', 'B-HUMA_USDT', 'B-ERA_USDT']
+2027-01-01 17:00:04 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.736, 'l': 2.605, 'v': 81951650.9136, 'ls': 2.676, 'pc': -1.762, 'mkt': 'NATGASUSDT', 'btST': 1798802997453, 'ctRT': 1798802998528, 'skw': 26, 'mp': 2.67623693, 'efr': 0, 'bmST': 1798803003445, 'cmRT': 1798803003631}
+2027-01-01 17:04:16 coins with usable candles: 507 of 507
+2027-01-01 17:04:16 REAL PUMP BAN +56% (picked first: False)
+2027-01-01 17:04:16 REAL PUMP MAGMA +59% (picked first: False)
+2027-01-01 17:04:16 REAL PUMP STAR +62% (picked first: False)
+2027-01-01 17:04:16 REAL PUMP US +58% (picked first: False)
+2027-01-01 17:04:16 REAL PUMP BICO +78% (picked first: False)
+2027-01-01 17:04:16 graded SAFE: MISS peak 2.1% dip -3.7% plan OPEN
+2027-01-01 17:04:16 graded ZKP: MISS peak 7.0% dip -4.9% plan OPEN
+2027-01-01 17:04:16 graded AVNT: MISS peak 1.3% dip -1.1% plan OPEN
+2027-01-01 17:04:16 graded TURBO: PARTIAL peak 23.7% dip -2.3% plan OPEN
+2027-01-01 17:04:16 graded ZK: MISS peak 1.2% dip -2.6% plan OPEN
+2027-01-01 17:04:16 graded BANANAS31: MISS peak 1.7% dip -2.9% plan OPEN
+2027-01-01 17:04:16 graded THETA: MISS peak 1.6% dip -2.1% plan STOP
+2027-01-01 17:04:16 graded CKB: MISS peak 4.8% dip -2.9% plan OPEN
+2027-01-01 17:04:16 graded PEOPLE: MISS peak 3.6% dip -0.5% plan OPEN
