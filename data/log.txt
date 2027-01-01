@@ -1,17 +1,3 @@
-2026-12-26 04:38:45 graded CHIP: MISS peak 4.8% dip -4.3% plan OPEN
-2026-12-26 04:38:45 graded ESPORTS: PARTIAL peak 33.5% dip -20.9% plan STOP
-2026-12-26 04:38:45 graded CETUS: MISS peak 2.0% dip -3.5% plan OPEN
-2026-12-26 04:38:45 graded FLOCK: MISS peak 6.8% dip -1.1% plan OPEN
-2026-12-26 04:38:45 graded ALLO: MISS peak 1.6% dip -4.1% plan OPEN
-2026-12-26 08:39:49 instruments: 506, sample ['B-1000FLOKI_USDT', 'B-MEW_USDT', 'B-F_USDT']
-2026-12-26 08:39:49 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.08, 'v': 8877107.7044, 'ls': 3.104, 'pc': 0.421, 'mkt': 'NATGASUSDT', 'btST': 1798254584645, 'ctRT': 1798254585521, 'skw': 36, 'mp': 3.10446461, 'efr': 0, 'bmST': 1798254587824, 'cmRT': 1798254587932}
-2026-12-26 08:43:52 coins with usable candles: 506 of 506
-2026-12-26 08:43:52 graded CTR: MISS peak 5.7% dip -2.5% plan OPEN
-2026-12-26 08:43:52 graded SOLV: MISS peak -0.0% dip -2.4% plan OPEN
-2026-12-26 08:43:52 graded FLOW: MISS peak 0.7% dip -1.6% plan OPEN
-2026-12-26 08:43:52 graded CHILLGUY: MISS peak 7.1% dip 2.8% plan OPEN
-2026-12-26 08:43:52 graded JELLYJELLY: MISS peak 6.6% dip -2.0% plan OPEN
-2026-12-26 08:43:52 graded POPCAT: MISS peak 2.4% dip -0.8% plan OPEN
 2026-12-26 08:43:52 graded SIREN: MISS peak 6.7% dip -3.9% plan OPEN
 2026-12-26 08:43:52 graded PHAROS: MISS peak 5.4% dip -0.1% plan OPEN
 2026-12-26 08:43:52 graded CAP: MISS peak 14.9% dip -0.7% plan OPEN
@@ -262,3 +248,12 @@
 2027-01-01 03:33:40 graded POPCAT: PARTIAL peak 28.6% dip -2.3% plan OPEN
 2027-01-01 03:33:40 graded OG: MISS peak 7.3% dip -1.8% plan OPEN
 2027-01-01 03:33:40 graded BERA: MISS peak 2.4% dip -3.8% plan OPEN
+2027-01-01 08:25:52 instruments: 507, sample ['B-B_USDT', 'B-1000PEPE_USDT', 'B-CAKE_USDT']
+2027-01-01 08:25:52 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.776, 'l': 2.605, 'v': 90456073.0405, 'ls': 2.679, 'pc': -3.355, 'mkt': 'NATGASUSDT', 'btST': 1798772145859, 'ctRT': 1798772146531, 'skw': 15, 'mp': 2.67935782, 'efr': 0, 'bmST': 1798772151445, 'cmRT': 1798772151647}
+2027-01-01 08:30:36 coins with usable candles: 507 of 507
+2027-01-01 08:30:36 graded TRUTH: MISS peak 15.0% dip -4.6% plan OPEN
+2027-01-01 08:30:36 graded CTSI: MISS peak 8.0% dip -1.3% plan OPEN
+2027-01-01 08:30:36 graded SCR: MISS peak 3.8% dip -0.2% plan STOP
+2027-01-01 08:30:36 graded PORTAL: MISS peak 2.7% dip -0.7% plan OPEN
+2027-01-01 08:30:36 graded SAND: MISS peak 2.1% dip -0.5% plan OPEN
+2027-01-01 08:30:36 graded VET: MISS peak 2.8% dip -0.9% plan OPEN
