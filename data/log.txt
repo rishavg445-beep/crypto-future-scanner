@@ -1,20 +1,3 @@
-2026-12-26 15:57:14 graded POWR: MISS peak 1.6% dip -3.5% plan OPEN
-2026-12-26 15:57:14 graded POLYX: MISS peak 1.5% dip -1.2% plan OPEN
-2026-12-26 15:57:14 graded AEVO: MISS peak 2.4% dip -2.3% plan OPEN
-2026-12-26 15:57:14 graded STEEM: MISS peak 4.2% dip -1.2% plan OPEN
-2026-12-26 15:57:14 graded GALA: MISS peak 0.9% dip -2.7% plan OPEN
-2026-12-26 15:57:14 graded HIVE: MISS peak 1.4% dip -0.1% plan OPEN
-2026-12-26 15:57:14 graded ORDI: MISS peak 1.8% dip -1.0% plan OPEN
-2026-12-26 22:24:21 instruments: 506, sample ['B-G_USDT', 'B-GOAT_USDT', 'B-XNY_USDT']
-2026-12-26 22:24:21 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.084, 'v': 4698255.7071, 'ls': 3.089, 'pc': -0.065, 'mkt': 'NATGASUSDT', 'btST': 1798303872020, 'ctRT': 1798303872548, 'skw': -4, 'mp': 3.08850151, 'efr': 0, 'bmST': 1798304059823, 'cmRT': 1798304059952}
-2026-12-26 22:28:31 coins with usable candles: 506 of 506
-2026-12-26 22:28:31 graded RED: MISS peak 3.1% dip -2.2% plan OPEN
-2026-12-26 22:28:31 graded SLX: MISS peak -0.1% dip -1.6% plan STOP
-2026-12-26 22:28:31 graded HMSTR: MISS peak 2.3% dip -3.0% plan OPEN
-2026-12-26 22:28:31 graded JTO: MISS peak -0.2% dip -4.0% plan OPEN
-2026-12-26 22:28:31 graded FIDA: MISS peak 0.4% dip -0.7% plan OPEN
-2026-12-26 22:28:31 graded TUT: MISS peak 1.7% dip -0.9% plan OPEN
-2026-12-26 22:28:31 graded G: MISS peak 7.5% dip -0.9% plan OPEN
 2026-12-27 02:29:24 instruments: 506, sample ['B-CHIP_USDT', 'B-ETH_USDT', 'B-XRP_USDT']
 2026-12-27 02:29:24 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.084, 'v': 3102317.7187, 'ls': 3.09, 'pc': -0.419, 'mkt': 'NATGASUSDT', 'btST': 1798318748994, 'ctRT': 1798318749509, 'skw': -4, 'mp': 3.08950243, 'efr': 0, 'bmST': 1798318762823, 'cmRT': 1798318762930}
 2026-12-27 02:33:54 coins with usable candles: 506 of 506
@@ -265,3 +248,15 @@
 2027-01-01 17:04:16 graded THETA: MISS peak 1.6% dip -2.1% plan STOP
 2027-01-01 17:04:16 graded CKB: MISS peak 4.8% dip -2.9% plan OPEN
 2027-01-01 17:04:16 graded PEOPLE: MISS peak 3.6% dip -0.5% plan OPEN
+2027-01-02 01:39:17 instruments: 507, sample ['B-1000PEPE_USDT', 'B-ZAMA_USDT', 'B-ID_USDT']
+2027-01-02 01:39:17 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.705, 'l': 2.67, 'v': 28851361.5258, 'ls': 2.674, 'pc': -0.853, 'mkt': 'NATGASUSDT', 'btST': 1798834138359, 'ctRT': 1798834139523, 'skw': -7, 'mp': 2.67448967, 'efr': 0, 'bmST': 1798834156445, 'cmRT': 1798834156596}
+2027-01-02 01:43:40 coins with usable candles: 507 of 507
+2027-01-02 01:43:40 REAL PUMP M +59% (picked first: False)
+2027-01-02 01:43:40 graded PROVE: MISS peak 1.0% dip -1.9% plan OPEN
+2027-01-02 01:43:40 graded BULLA: MISS peak 3.4% dip -3.1% plan OPEN
+2027-01-02 01:43:40 graded NATGAS: MISS peak 1.8% dip 0.1% plan OPEN
+2027-01-02 01:43:40 graded SIGN: MISS peak 3.9% dip -2.2% plan OPEN
+2027-01-02 01:43:40 graded TAC: MISS peak 3.5% dip -1.7% plan OPEN
+2027-01-02 01:43:40 graded SPELL: PARTIAL peak 24.6% dip -2.1% plan OPEN
+2027-01-02 01:43:40 graded XAG: MISS peak -0.2% dip -1.3% plan OPEN
+2027-01-02 01:43:40 graded KOMA: PARTIAL peak 18.5% dip -5.5% plan OPEN
