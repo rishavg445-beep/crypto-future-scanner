@@ -1,15 +1,3 @@
-2026-12-27 02:29:24 instruments: 506, sample ['B-CHIP_USDT', 'B-ETH_USDT', 'B-XRP_USDT']
-2026-12-27 02:29:24 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.113, 'l': 3.084, 'v': 3102317.7187, 'ls': 3.09, 'pc': -0.419, 'mkt': 'NATGASUSDT', 'btST': 1798318748994, 'ctRT': 1798318749509, 'skw': -4, 'mp': 3.08950243, 'efr': 0, 'bmST': 1798318762823, 'cmRT': 1798318762930}
-2026-12-27 02:33:54 coins with usable candles: 506 of 506
-2026-12-27 02:33:54 graded AT: PARTIAL peak 22.7% dip -0.6% plan OPEN
-2026-12-27 02:33:54 graded H: MISS peak 5.2% dip -2.2% plan OPEN
-2026-12-27 02:33:54 graded RECALL: MISS peak 8.4% dip -14.3% plan OPEN
-2026-12-27 02:33:54 graded AIO: MISS peak 2.7% dip -0.4% plan OPEN
-2026-12-27 02:33:54 graded LQTY: MISS peak 1.7% dip -0.2% plan OPEN
-2026-12-27 02:33:54 graded DOGS: MISS peak 1.7% dip -0.9% plan OPEN
-2026-12-27 02:33:54 graded BAN: MISS peak 2.9% dip -1.9% plan OPEN
-2026-12-27 02:33:54 graded XAI: MISS peak 4.8% dip 0.2% plan OPEN
-2026-12-27 06:27:07 instruments: 506, sample ['B-GOAT_USDT', 'B-FIGHT_USDT', 'B-BIRB_USDT']
 2026-12-27 06:27:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.108, 'l': 3.081, 'v': 2671864.8656, 'ls': 3.082, 'pc': -0.741, 'mkt': 'NATGASUSDT', 'btST': 1798332840051, 'ctRT': 1798332840535, 'skw': -2, 'mp': 3.08243214, 'efr': 0, 'bmST': 1798333026824, 'cmRT': 1798333026935}
 2026-12-27 06:31:48 coins with usable candles: 506 of 506
 2026-12-27 06:31:48 graded GUN: MISS peak 7.0% dip -0.6% plan OPEN
@@ -260,3 +248,14 @@
 2027-01-02 01:43:40 graded SPELL: PARTIAL peak 24.6% dip -2.1% plan OPEN
 2027-01-02 01:43:40 graded XAG: MISS peak -0.2% dip -1.3% plan OPEN
 2027-01-02 01:43:40 graded KOMA: PARTIAL peak 18.5% dip -5.5% plan OPEN
+2027-01-02 06:51:38 instruments: 507, sample ['B-WOO_USDT', 'B-1000PEPE_USDT', 'B-1000LUNC_USDT']
+2027-01-02 06:51:38 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.721, 'l': 2.67, 'v': 29080410.2961, 'ls': 2.703, 'pc': 0.595, 'mkt': 'NATGASUSDT', 'btST': 1798852858391, 'ctRT': 1798852859499, 'skw': -4, 'mp': 2.703, 'efr': 0, 'bmST': 1798852896445, 'cmRT': 1798852896661}
+2027-01-02 06:56:04 coins with usable candles: 507 of 507
+2027-01-02 06:56:04 graded TST: MISS peak 1.5% dip -1.9% plan OPEN
+2027-01-02 06:56:04 graded SONIC: MISS peak 3.4% dip -0.9% plan OPEN
+2027-01-02 06:56:04 graded BNT: MISS peak 1.6% dip -0.1% plan OPEN
+2027-01-02 06:56:04 graded DRIFT: PARTIAL peak 16.1% dip -1.0% plan OPEN
+2027-01-02 06:56:04 graded TA: MISS peak 2.2% dip -4.2% plan OPEN
+2027-01-02 06:56:04 graded XPIN: MISS peak 2.4% dip -1.3% plan OPEN
+2027-01-02 06:56:04 graded EDU: MISS peak 7.3% dip -0.1% plan OPEN
+2027-01-02 06:56:04 graded XVS: MISS peak 2.2% dip -1.0% plan OPEN
