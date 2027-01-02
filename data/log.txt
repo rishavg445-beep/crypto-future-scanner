@@ -1,14 +1,3 @@
-2026-12-27 06:27:08 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.108, 'l': 3.081, 'v': 2671864.8656, 'ls': 3.082, 'pc': -0.741, 'mkt': 'NATGASUSDT', 'btST': 1798332840051, 'ctRT': 1798332840535, 'skw': -2, 'mp': 3.08243214, 'efr': 0, 'bmST': 1798333026824, 'cmRT': 1798333026935}
-2026-12-27 06:31:48 coins with usable candles: 506 of 506
-2026-12-27 06:31:48 graded GUN: MISS peak 7.0% dip -0.6% plan OPEN
-2026-12-27 06:31:48 graded PIXEL: MISS peak 8.0% dip -2.5% plan OPEN
-2026-12-27 06:31:48 graded LIT: MISS peak 1.6% dip -0.8% plan OPEN
-2026-12-27 06:31:48 graded IDOL: PARTIAL peak 17.0% dip -1.4% plan OPEN
-2026-12-27 06:31:48 graded USUAL: MISS peak 1.1% dip -0.5% plan OPEN
-2026-12-27 06:31:48 graded BTW: MISS peak 0.9% dip -3.2% plan OPEN
-2026-12-27 12:55:06 instruments: 506, sample ['B-XNY_USDT', 'B-SAPIEN_USDT', 'B-TA_USDT']
-2026-12-27 12:55:07 price sample B-NATGAS_USDT: {'fr': 0, 'h': 3.102, 'l': 3.079, 'v': 2710024.7869, 'ls': 3.08, 'pc': -0.709, 'mkt': 'NATGASUSDT', 'btST': 1798356160455, 'ctRT': 1798356161533, 'skw': 27, 'mp': 3.08, 'efr': 0, 'bmST': 1798356306824, 'cmRT': 1798356306951}
-2026-12-27 12:59:30 coins with usable candles: 506 of 506
 2026-12-27 12:59:30 REAL PUMP MAGMA +98% (picked first: False)
 2026-12-27 12:59:30 graded MOCA: MISS peak 4.3% dip -2.4% plan OPEN
 2026-12-27 12:59:30 graded ME: MISS peak 12.0% dip -6.0% plan OPEN
@@ -259,3 +248,16 @@
 2027-01-02 06:56:04 graded XPIN: MISS peak 2.4% dip -1.3% plan OPEN
 2027-01-02 06:56:04 graded EDU: MISS peak 7.3% dip -0.1% plan OPEN
 2027-01-02 06:56:04 graded XVS: MISS peak 2.2% dip -1.0% plan OPEN
+2027-01-02 13:35:20 instruments: 507, sample ['B-PIXEL_USDT', 'B-1000PEPE_USDT', 'B-JST_USDT']
+2027-01-02 13:35:20 price sample B-NATGAS_USDT: {'fr': 0, 'h': 2.756, 'l': 2.67, 'v': 26095980.2192, 'ls': 2.732, 'pc': 2.016, 'mkt': 'NATGASUSDT', 'btST': 1798877108597, 'ctRT': 1798877109516, 'skw': 17, 'mp': 2.73153769, 'efr': 0, 'bmST': 1798877119445, 'cmRT': 1798877119649}
+2027-01-02 13:39:39 coins with usable candles: 507 of 507
+2027-01-02 13:39:39 REAL PUMP AVNT +52% (picked first: False)
+2027-01-02 13:39:39 REAL PUMP SKYAI +54% (picked first: False)
+2027-01-02 13:39:39 graded OPG: MISS peak 0.3% dip -4.1% plan OPEN
+2027-01-02 13:39:39 graded FLUID: PARTIAL peak 23.7% dip -2.5% plan OPEN
+2027-01-02 13:39:39 graded TAIKO: MISS peak 0.5% dip -0.5% plan OPEN
+2027-01-02 13:39:39 graded S: MISS peak 1.4% dip -2.5% plan OPEN
+2027-01-02 13:39:39 graded KMNO: MISS peak 0.6% dip -1.3% plan OPEN
+2027-01-02 13:39:39 graded MIRA: MISS peak 0.9% dip -1.3% plan OPEN
+2027-01-02 13:39:39 graded RIF: MISS peak 5.6% dip -0.4% plan OPEN
+2027-01-02 13:39:39 graded XTZ: MISS peak 1.3% dip -2.3% plan OPEN
